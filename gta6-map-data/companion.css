@@ -11,3 +11,12 @@
 section a{color:#a6ded1}section{overflow-wrap:anywhere}#sync{display:block;padding:.5rem 0}
 .cutoff-row input{flex-shrink:0}.cutoff-row button{margin-bottom:.5rem}summary{padding:.6rem 0}
 @media(max-width:720px){#map{height:37dvh}header span{display:none}section{padding-bottom:calc(1rem + env(safe-area-inset-bottom))}.actions{flex-wrap:wrap}}
+#secrets{border:1px solid #687692;background:#1c2836;border-radius:10px;padding:.65rem;margin:1rem 0;overflow-wrap:anywhere}
+#secrets summary{color:#c7c3ff;font-weight:bold}
+#secrets select,#secrets button,#egg-search{width:100%;max-width:100%;min-height:44px;margin:.25rem 0}
+#secrets label{display:flex;align-items:center;gap:.5rem;min-height:44px}
+#secrets input[type=checkbox]{width:20px;height:20px;flex:none}
+#secrets a,#secrets b{display:block;margin:.75rem 0;color:#aedfd7}
+#secrets p{font-size:.96rem}
+#egg-search{padding:.6rem;font:inherit}
+.mystery-pin{display:grid;place-items:center;border-radius:50%;background:#c7b5ff;color:#201736;border:2px solid #241d32;font:bold 22px system-ui}

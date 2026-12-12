@@ -274,8 +274,8 @@ const detours = [
   [
     'side-project-rumba',
     18,
-    'Volte a Jose depois de investigar os bunkers.',
-    'easter-egg-149',
+    'No complexo de Big Pine, volte à sala de controle e use o segundo botão.',
+    'hidden-package-112',
     'side-president-russos-bunkers',
   ],
   [

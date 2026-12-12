@@ -3,6 +3,7 @@ const byId = (id) => document.getElementById(id);
 const points = new Map(mapPoints.map((p) => [p[0], p]));
 attachReferences();
 const categories = {
+  easteregg: 'Easter eggs',
   card: 'Cartas',
   flamingo: 'Flamingos',
   magazine: 'Revistas e livros',
@@ -158,7 +159,7 @@ function drawCategory() {
     });
     const marker = L.marker([y, x], {
       icon,
-      title: items.length > 1 ? items.length + ' · ' + categories[key] : name,
+      title: items.length > 1 ? items.length + ' · ' + categories[key] : key === 'easteregg' ? 'Easter egg' : name,
       zIndexOffset: -500,
     }).addTo(layer);
     marker.bindPopup(() => {
@@ -166,6 +167,12 @@ function drawCategory() {
       el.className = 'item-list';
       for (const item of items) {
         const button = document.createElement('button');
+        if (key === 'easteregg') {
+          button.textContent = (checked.has(item[0]) ? '✓ ' : '') + 'Abrir pista · #' + hiddenGuide.number(item[0]);
+          button.onclick = () => hiddenGuide.showEgg(item[0]);
+          el.append(button);
+          continue;
+        }
         button.textContent = (checked.has(item[0]) ? '✓ Desmarcar · ' : 'Coletar · ') + item[2];
         button.onclick = () => record(item[0], !checked.has(item[0]));
         el.append(button);
@@ -242,6 +249,11 @@ function renderDeadlines() {
     label.append(check, document.createTextNode(r.title + (r.edition ? ' · Ultimate' : '')));
     line.append(label);
     line.append(element('p', r.action));
+    if(typeof mysteryRoutes !== 'undefined' && mysteryRoutes.some(q=>q.side===r.id)){
+      const guideButton=element('button','Abrir passo a passo secreto');
+      guideButton.onclick=()=>hiddenGuide.open(r.id);
+      line.append(guideButton);
+    }
     const source = element('a', 'Fonte');
     source.href = r.reference || cutoffSources[r.source];
     source.target = '_blank';
@@ -319,6 +331,14 @@ function renderDeadlines() {
         ? 'Última missão do capítulo ' + review.chapter
         : 'Fim do capítulo ' + review.chapter + ' se aproximando';
       notice.append(element('strong', heading));
+      if (typeof mysteryRoutes !== 'undefined') {
+        const extras = mysteryRoutes.filter(r=>!r.side && r.chapter===review.chapter && !checked.has('mystery/'+r.id+'/'+(r.steps.length-1)));
+        if (extras.length) {
+          const reviewButton=element('button','Rever mistérios opcionais · '+extras.length);
+          reviewButton.onclick=()=>hiddenGuide.openRoute(extras[0].id);
+          notice.append(reviewButton);
+        }
+      }
       const instruction =
         state.cursor <= review.exit
           ? 'Confira a lista antes de ' + gateLabels[chapterExits[review.chapter]] + '.'
@@ -567,6 +587,7 @@ function render(center = true) {
     m?.id === '1-3' ? 'Paradas sugeridas antes de continuar' : info.stops ? 'Paradas do roteiro' : '';
   byId('warning').hidden = !info.warning;
   byId('warning').textContent = info.warning || '';
+  if (typeof hiddenGuide !== "undefined") hiddenGuide.draw();
   renderGoals();
   renderDeadlines();
   byId('next').disabled = !m || hasOpenDeadline();

@@ -116,6 +116,18 @@ vm.runInContext(
   `
 assert.equal(new Set(detours.map(d=>d[0])).size,sidequests.length);
 assert.equal(goals.length,35);
+assert.equal(mysteryRoutes.length,6);
+assert.equal(Object.keys(eggIndex).length,244);
+for(const id of Object.keys(eggIndex))assert.equal(points.get(id)[1],"easteregg");
+for(const r of mysteryRoutes){
+ if(r.side)assert.ok(sidequests.find(q=>q.id===r.side));
+ for(const [pin,place,action,alternative] of r.steps){
+   if(pin)assert.ok(points.has(pin),pin);
+   if(alternative)assert.ok(points.has(alternative),alternative);
+   assert.ok(place&&action);
+ }
+}
+console.log("Secret routes",mysteryRoutes.length,"steps",mysteryRoutes.flatMap(r=>r.steps).length,"atlas points",Object.keys(eggIndex).length);
 for(const q of sidequests){
  assert.ok(q.number&&q.hint,q.title);
  assert.ok(!q.poi||points.has(q.poi),q.title);
@@ -142,6 +154,7 @@ for(const ultimate of [true,false]){
  }
 }
 const prev={checked:['a'],totals:[1],cursor:3,ultimate:false};
+assert.equal(JSON.stringify(mergeProgress(prev,prev,prev)),JSON.stringify(snapshot(prev)));
 const joined=mergeProgress(prev,{...prev,checked:['b']},{...prev,checked:['a','c'],cursor:4});
 assert.equal(joined.checked.join(','),'b,c');
 assert.equal(joined.cursor,4);

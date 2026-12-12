@@ -9,8 +9,8 @@ let running = false;
 function snapshot(s) {
   return {
     cursor: s.cursor,
-    checked: [...s.checked].sort(),
     ultimate: !!s.ultimate,
+    checked: [...s.checked].sort(),
     totals: [...(s.totals || [])],
   };
 }

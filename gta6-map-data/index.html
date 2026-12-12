@@ -4,7 +4,17 @@
 <body><header><b>LEONIDA</b><span>Companion de campanha</span><a href="atlas.html">Atlas completo ↗</a></header>
 <main><div id="map" aria-label="Mapa interativo de Leonida"></div><section>
 <small id="chapter"></small><h1 id="title"></h1><progress id="bar" value="0" max="91"></progress><p id="count"></p>
-<aside id="exit-notice" hidden></aside><p id="summary"></p><button id="locate"></button><p id="instruction"></p><aside id="warning" hidden></aside><div id="deadlines"></div><div id="stops"></div>
+<aside id="exit-notice" hidden></aside><p id="summary"></p><button id="locate"></button><p id="instruction"></p><aside id="warning" hidden></aside><details id="secrets"><summary id="mystery-title">Missões secretas e easter eggs</summary>
+<p>Capítulos sugeridos para visita. As secundárias já cadastradas usam a mesma marcação. Curiosidades não bloqueiam a história.</p>
+<select id="mystery-select" aria-label="Escolher roteiro secreto"></select>
+<div id="mystery-body"></div><button id="mystery-return">Voltar à missão</button><button id="mystery-all"></button>
+<details><summary>Easter eggs perto da missão</summary>
+<p>Ordem por distância em linha reta do pino da missão. Sem pino, vale a ordem do atlas. Alguns pontos fazem parte do mesmo mistério. Pistas originais em inglês ou espanhol quando não há tradução.</p>
+<label><input type="checkbox" id="egg-pending" checked> Só os que faltam</label>
+<label><input type="checkbox" id="egg-reveal"> Mostrar nomes e buscar com spoilers</label>
+<input id="egg-search" type="search" hidden placeholder="Nome, pista ou região" aria-label="Pesquisar easter eggs">
+<p id="egg-total"></p><select id="egg-select" aria-label="Escolher ponto"></select><div id="egg-body"></div></details></details>
+<div id="deadlines"></div><div id="stops"></div>
 <p class="actions"><button id="next">Concluir e avançar</button><button id="undo">Desfazer</button></p>
 <details><summary>Explorar colecionáveis</summary><p>Selecione uma categoria e toque nos pontos para registrar a coleta. Os pinos incluem capítulos futuros.</p><select id="category" aria-label="Categoria de colecionáveis"></select><p id="collected"></p></details>
 <details><summary id="goal-title"></summary>
@@ -12,4 +22,4 @@
 <div id="goal-list"></div><a href="https://www.powerpyx.com/gta-6-100-completion-checklist-guide/" target="_blank" rel="noopener">Critérios de conclusão</a></details>
 <button id="replan">Recalcular paradas</button> <small id="sync" role="status"></small>
 <small id="status" role="status"></small></section></main>
-<script src="leaflet.js"></script><script src="map-icons.js"></script><script src="map-points.js"></script><script src="campaign.js"></script><script src="missables.js"></script><script src="sidequests.js"></script><script src="core.js"></script><script src="itinerary.js"></script><script src="companion.js"></script><script src="tracker.js"></script><script src="sync.js"></script><script>render()</script></body></html>
+<script src="leaflet.js"></script><script src="map-icons.js"></script><script src="map-points.js"></script><script src="campaign.js"></script><script src="missables.js"></script><script src="sidequests.js"></script><script src="core.js"></script><script src="itinerary.js"></script><script src="companion.js"></script><script src="tracker.js"></script><script src="egg-index.js"></script><script src="secrets.js"></script><script src="sync.js"></script><script>render()</script></body></html>

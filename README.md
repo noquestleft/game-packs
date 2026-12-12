@@ -24,3 +24,18 @@ The pack includes no player state, account credentials or personalized map corre
 - [Dawnwalker atlas](https://dawnwalkergameguide.wiki/map), [region outlines](https://dawnwalker.org/maps/vale-sangora) and [walkthrough](https://www.powerpyx.com/the-blood-of-dawnwalker-walkthrough-all-quests/). The guided campaign contains 163 steps. Individual source references are preserved in the campaign.
 - [Gator Map](https://gatormap.com/), [mission list](https://www.pcgamer.com/games/grand-theft-auto/gta-6-mission-list/) and [completion checklist](https://www.powerpyx.com/gta-6-100-completion-checklist-guide/). The 91 mission cards and 100 editorial side entries include approximate locations and stages. These are not a guarantee of full in-game completion.
 - Leaflet 1.9.4 is distributed under its [BSD license](LEAFLET-LICENSE.txt). Third-party map, game and guide materials retain their respective rights. Redistribution permissions remain unverified. Do not include these snapshots in public builds.
+
+## Leonida secrets
+
+Open **Missões secretas e easter eggs** below the mission summary. Six guided routes cover 34 steps. The chapter labels are editorial recommendations unless the guide identifies a prerequisite. The tower and lighthouse routes and the Lake Bonner investigation are optional. The other three use the existing side mission completion keys. Checking an atlas point records a visit separately from completing a route.
+
+The 244 atlas entries are individual points, including overlapping clues and multiple stages of a single event. Sorting uses straight-line distance from the current mission reference, which may be approximate. Reveal original names to search the raw atlas notes. Some notes are in Spanish or English and some points only have a location. Rebuild the local index with `node gta6-map-data/build-egg-index.cjs` after updating the atlas.
+
+The walkthrough sources below contain spoilers. Coordinates come from the private Gator Map snapshot. Controls, triggers and time windows have not been verified on a console.
+
+- [Tower sequence](https://www.guiasgta6.com/en/easter-eggs/gta-6-vice-city-portal-tommy-vercetti/)
+- [Kelly County encounter](https://gtavicecityhub.com/missions/ufo-abduction)
+- [Lighthouse](https://www.videogameschronicle.com/guide/gta-6-cursed-knife-ghost-ship-easter-egg-walkthrough/)
+- [Lake Bonner](https://gtadojo.com/guides/how-to-find-killer-karen)
+- [Jose and the two bunkers](https://www.windowscentral.com/gaming/how-to-start-and-complete-the-gta-6-presidential-bunker-and-brainwashing-secret-mission-to-get-a-permanent-max-focus-boost)
+- [Project Rumba](https://www.gtafinder.com/gta-6/guides/presidential-bunker)

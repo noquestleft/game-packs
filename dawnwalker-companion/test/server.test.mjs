@@ -1,0 +1,63 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import { Server } from 'node:http';
+import { Readable } from 'node:stream';
+import { mkdtempSync, cpSync, rmSync, mkdirSync, copyFileSync } from 'node:fs';
+import { tmpdir } from 'node:os';
+import { join } from 'node:path';
+import { pathToFileURL } from 'node:url';
+
+test('API isolada carrega mapa, valida importação, persiste custo e posição e desfaz',async t=>{
+  const root=mkdtempSync(join(tmpdir(),'companion-test-'));
+  t.after(()=>rmSync(root,{recursive:true,force:true}));
+  for(const file of ['lib','server.mjs','campaigns']) cpSync(new URL('../'+file,import.meta.url),join(root,file),{recursive:true});
+  mkdirSync(join(root,'data'));
+  for(const file of ['map.json','regions.json']) copyFileSync(new URL('../data/'+file,import.meta.url),join(root,'data',file));
+  const listen=t.mock.method(Server.prototype,'listen',function(){return this});
+  await import(pathToFileURL(join(root,'server.mjs')));
+  const server=listen.mock.calls[0].this;
+  listen.mock.restore();
+  const handler=server.listeners('request')[0];
+  async function api(url,body,status=200){
+    const request=Readable.from(body ? [Buffer.from(JSON.stringify(body))]:[]);
+    request.url='/api/'+url;
+    request.headers={host:'localhost',cookie:'dawnguard='+encodeURIComponent(process.env.DAWNPIN??'')};
+    request.method=body?'POST':'GET';
+    let result;
+    await handler(request,{writeHead(code){assert.equal(code,status)}, end(data){result=JSON.parse(data)}});
+    return result;
+  }
+  const campaign='vale-sangora-pt-br';
+  await api('active',{id:campaign});
+  const map=await api('map');
+  assert.equal(map.markers.length,1802);
+  assert(map.regions.every(r=>r.polygons.length));
+  await api('campaigns',{id:'../fora',title:'Teste',steps:[null]},422);
+  const first=await api('state');
+  assert.equal(first.campaign.id,campaign);
+  assert.equal(first.revealLimit,2);
+  const places=first.campaign.steps.flatMap(step=>step.places ?? []);
+  assert.equal(places.length,366);
+  assert.deepEqual(new Set(places),new Set(map.markers.filter(m=>m.layer==='places').map(m=>m.id)));
+  const placeId=places[0];
+  await api('state/place',{placeId,visited:true});
+  assert.deepEqual((await api('state')).state.visited,[placeId]);
+  await api('state/place',{placeId:'invalid',visited:true},422);
+  assert.deepEqual((await api('state/place',{placeId,visited:false})).visited,[]);
+  const stepId=first.current.id;
+  await api('positions',{id:stepId,x:101,y:202});
+  assert.equal((await api('state')).current.x,101);
+  const done=await api('state/complete',{stepId,segments:5});
+  assert.equal(done.state.clock.segment,5);
+  assert.equal(done.current.id,first.next.id);
+  assert.equal((await api('state/undo',{})).current.id,stepId);
+
+  const saved=await api('state/notes',{campaign,group:'items',stepId,index:0,value:'teste'});
+  assert.equal(saved.state.items[stepId+'/0'],'teste');
+  await api('state/skip',{campaign,stepId,revision:saved.state.revision-1},409);
+  assert.equal((await api('state')).current.id,stepId);
+  const alternate=await api('state/notes',{campaign,group:'choices',stepId:'vale-10-01',index:0,value:'Solo'});
+  assert.equal(alternate.campaign.steps.at(-1).quest,'A Lone Wolf’s Hunt');
+  await api('state/notes',{campaign,group:'choices',stepId:'vale-10-01',index:0,value:'Crake'},422);
+  assert.equal((await api('state/reset',{})).campaign.steps.at(-1).quest,first.campaign.steps.at(-1).quest);
+});

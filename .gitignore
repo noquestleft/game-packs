@@ -1,0 +1,10 @@
+.DS_Store
+.env*
+node_modules/
+**/data/state-*.json
+**/data/positions.json
+**/data/settings.json
+**/backups/
+**/progress.json
+*.tmp
+*.log

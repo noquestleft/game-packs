@@ -1,0 +1,6675 @@
+{
+ "quests": [
+  {
+   "slug": "withering-away",
+   "name": {
+    "en": "Withering Away",
+    "zh": "Withering Away"
+   },
+   "kind": "prologue",
+   "phase": "day",
+   "cost": 2,
+   "region": {
+    "en": "Laslea Glen",
+    "zh": "Laslea Glen"
+   },
+   "giver": {
+    "en": "Pieter",
+    "zh": "Pieter"
+   },
+   "summary": {
+    "en": "Collect Anca’s herbs, return home and prepare the exact recipe before Mass.",
+    "zh": "取 Anca 的药草，返家按准确配方配药并在 Mass 前喂服。"
+   },
+   "note": {
+    "en": "Page-Turner can branch off this if you stay with Anca when it rains (+1 segment).",
+    "zh": "若下雨时留下来陪 Anca，会岔出 Page-Turner（+1 段）。"
+   },
+   "source": {
+    "en": "PC Gamer prologue order, Sep 2026",
+    "zh": "PC Gamer 序章路线，2026年9月"
+   }
+  },
+  {
+   "slug": "live-bait",
+   "name": {
+    "en": "Live Bait",
+    "zh": "Live Bait"
+   },
+   "kind": "prologue",
+   "phase": "day",
+   "cost": 1,
+   "region": {
+    "en": "Laslea Glen",
+    "zh": "Laslea Glen"
+   },
+   "giver": {
+    "en": "Yanna",
+    "zh": "Yanna"
+   },
+   "summary": {
+    "en": "Escort the siblings, set up four rods and bait the hooks; tag is an extra activity.",
+    "zh": "护送弟妹、安置四支鱼竿并装饵；追逐游戏是额外活动。"
+   },
+   "note": {
+    "en": "PC Gamer puts this in morning slot 1 of the optimal Blood Mass setup.",
+    "zh": "PC Gamer 把它放在最优 Blood Mass 准备的上午第 1 格。"
+   },
+   "source": {
+    "en": "PC Gamer / IGN prologue",
+    "zh": "PC Gamer / IGN 序章"
+   }
+  },
+  {
+   "slug": "dead-drop",
+   "name": {
+    "en": "Dead Drop",
+    "zh": "Dead Drop"
+   },
+   "kind": "prologue",
+   "phase": "day",
+   "cost": 1,
+   "region": {
+    "en": "Laslea Glen",
+    "zh": "Laslea Glen"
+   },
+   "giver": {
+    "en": "Laslea",
+    "zh": "Laslea"
+   },
+   "summary": {
+    "en": "Follow fresh grave-side tracks to a marked fallen tree and its hidden stash.",
+    "zh": "沿墓旁新脚印找到带标记倒树和隐藏物资。"
+   },
+   "note": {
+    "en": "Disappears when the Blood Mass hits. Nothing later in the game behaves this way.",
+    "zh": "Blood Mass 一到就会消失。后面没有任务会这样整体作废。"
+   },
+   "source": {
+    "en": "IGN walkthrough table",
+    "zh": "IGN 流程表"
+   }
+  },
+  {
+   "slug": "blasphemy",
+   "name": {
+    "en": "Blasphemy",
+    "zh": "Blasphemy"
+   },
+   "kind": "prologue",
+   "phase": "day",
+   "cost": 1,
+   "region": {
+    "en": "Laslea Centre",
+    "zh": "Laslea Centre"
+   },
+   "giver": {
+    "en": "Gremla",
+    "zh": "Gremla"
+   },
+   "summary": {
+    "en": "Investigate the damaged loom, identify the banner thief and resolve the return with Gremla.",
+    "zh": "调查坏织机、找出挂毯窃贼并向 Gremla 处理归还。"
+   },
+   "note": {
+    "en": "PC Gamer parks this in afternoon slot 6.",
+    "zh": "PC Gamer 把它放在下午第 6 格。"
+   },
+   "source": {
+    "en": "PC Gamer / IGN",
+    "zh": "PC Gamer / IGN"
+   }
+  },
+  {
+   "slug": "deep-down",
+   "name": {
+    "en": "Deep Down",
+    "zh": "Deep Down"
+   },
+   "kind": "prologue",
+   "phase": "day",
+   "cost": 1,
+   "region": {
+    "en": "Laslea Gate fields",
+    "zh": "Laslea 城门田野"
+   },
+   "giver": {
+    "en": "Gavril",
+    "zh": "Gavril"
+   },
+   "summary": {
+    "en": "Find Lazar early, inspect the tomb murals, recover the bracers and leave through the guardian’s hall.",
+    "zh": "尽早找到 Lazar，调查墓室壁画、取护腕，再穿守卫大厅离开。"
+   },
+   "note": {
+    "en": "Do not skip if you want an early weapon and XP before the Mass.",
+    "zh": "想在 Mass 前拿到武器和经验，不要跳过。"
+   },
+   "source": {
+    "en": "IGN / PC Gamer",
+    "zh": "IGN / PC Gamer"
+   }
+  },
+  {
+   "slug": "enter-not",
+   "name": {
+    "en": "Enter Not",
+    "zh": "Enter Not"
+   },
+   "kind": "prologue",
+   "phase": "any",
+   "cost": 0,
+   "region": {
+    "en": "Northwest forest house",
+    "zh": "西北森林弃屋"
+   },
+   "giver": {
+    "en": "Exploration",
+    "zh": "探索"
+   },
+   "summary": {
+    "en": "Enter the boarded house through its roof, collect the figurine and return it to the church.",
+    "zh": "由屋顶进入封门弃屋，取小像并归还教堂。"
+   },
+   "note": {
+    "en": "Free content. Take it between priced jobs.",
+    "zh": "免费内容。插在花钱的差事之间做。"
+   },
+   "source": {
+    "en": "PC Gamer",
+    "zh": "PC Gamer"
+   }
+  },
+  {
+   "slug": "on-the-run",
+   "name": {
+    "en": "On the Run",
+    "zh": "On the Run"
+   },
+   "kind": "prologue",
+   "phase": "day",
+   "cost": 2,
+   "region": {
+    "en": "South of Laslea Centre",
+    "zh": "Laslea Centre 以南"
+   },
+   "giver": {
+    "en": "Iorgu",
+    "zh": "Iorgu"
+   },
+   "summary": {
+    "en": "Track Iorgu’s escaped pig, take it back from Kuno and return it with an apple or a chase.",
+    "zh": "追踪 Iorgu 逃走的猪，从 Kuno 处带回，用苹果引导或追赶返家。"
+   },
+   "note": {
+    "en": "Not on PC Gamer's tight Mass route. Budget it only if you have leftover morning.",
+    "zh": "不在 PC Gamer 的紧凑 Mass 路线上。只有上午有剩余再排。"
+   },
+   "source": {
+    "en": "PC Gamer quest table",
+    "zh": "PC Gamer 任务表"
+   }
+  },
+  {
+   "slug": "someone-needs-a-lesson",
+   "name": {
+    "en": "Someone Needs a Lesson",
+    "zh": "Someone Needs a Lesson"
+   },
+   "kind": "prologue",
+   "phase": "day",
+   "cost": 1,
+   "region": {
+    "en": "Laslea",
+    "zh": "Laslea"
+   },
+   "giver": {
+    "en": "Vasil",
+    "zh": "Vasil"
+   },
+   "summary": {
+    "en": "Catch Vasil and decide how to respond when his father intervenes.",
+    "zh": "追上 Vasil，在他父亲介入时决定如何回应。"
+   },
+   "note": {
+    "en": "Optional. Opening it can still time out individual objectives.",
+    "zh": "可选。一旦接了，个别目标仍可能超时。"
+   },
+   "source": {
+    "en": "PC Gamer / Polygon",
+    "zh": "PC Gamer / Polygon"
+   }
+  },
+  {
+   "slug": "like-father-like-son",
+   "name": {
+    "en": "Like Father, Like Son",
+    "zh": "Like Father, Like Son"
+   },
+   "kind": "prologue",
+   "phase": "day",
+   "cost": 1,
+   "region": {
+    "en": "Laslea",
+    "zh": "Laslea"
+   },
+   "giver": {
+    "en": "Family",
+    "zh": "家人"
+   },
+   "summary": {
+    "en": "Follow Pieter to the practice yard and keep the option to finish errands afterward.",
+    "zh": "跟 Pieter 去训练场，并保留战后继续做差事的选择。"
+   },
+   "note": {
+    "en": "The Charge manual is why this earns a slot on a tight calendar.",
+    "zh": "Charge 技能书是它能挤进紧凑日历的原因。"
+   },
+   "source": {
+    "en": "PC Gamer / IGN",
+    "zh": "PC Gamer / IGN"
+   }
+  },
+  {
+   "slug": "if-a-tree-falls",
+   "name": {
+    "en": "If a Tree Falls in a Forest",
+    "zh": "If a Tree Falls in a Forest"
+   },
+   "kind": "prologue",
+   "phase": "day",
+   "cost": 1,
+   "region": {
+    "en": "Laslea woods",
+    "zh": "Laslea 林子"
+   },
+   "giver": {
+    "en": "Exploration",
+    "zh": "探索"
+   },
+   "summary": {
+    "en": "Follow a fallen tree’s patrol trail, collect the orders and report to the elderman.",
+    "zh": "沿倒树旁巡逻足迹取命令，再回报村长。"
+   },
+   "note": {
+    "en": "Pair with Enter Not. Both are cheap.",
+    "zh": "和 Enter Not 一起做，都很便宜。"
+   },
+   "source": {
+    "en": "IGN / PC Gamer",
+    "zh": "IGN / PC Gamer"
+   }
+  },
+  {
+   "slug": "into-the-den",
+   "name": {
+    "en": "Into the Den",
+    "zh": "Into the Den"
+   },
+   "kind": "prologue",
+   "phase": "day",
+   "cost": 1,
+   "region": {
+    "en": "Laslea",
+    "zh": "Laslea"
+   },
+   "giver": {
+    "en": "Local",
+    "zh": "村民"
+   },
+   "summary": {
+    "en": "Find the bear-den letter, then excavate the marked stone inside the logging hut.",
+    "zh": "取熊穴书信，再到伐木小屋挖带标记石板。"
+   },
+   "note": {
+    "en": "Optional combat. Do not open it if you are already over budget before Mass.",
+    "zh": "可选战斗。Mass 前已经超预算就别接。"
+   },
+   "source": {
+    "en": "PC Gamer / PC Gamer quest hub",
+    "zh": "PC Gamer"
+   }
+  },
+  {
+   "slug": "page-turner",
+   "name": {
+    "en": "Page-Turner",
+    "zh": "Page-Turner"
+   },
+   "kind": "prologue",
+   "phase": "day",
+   "cost": 1,
+   "region": {
+    "en": "Laslea",
+    "zh": "Laslea"
+   },
+   "giver": {
+    "en": "Anca",
+    "zh": "Anca"
+   },
+   "summary": {
+    "en": "Stay for Anca’s Latin lesson and help retrieve the herbs damaged by the storm.",
+    "zh": "留下听 Anca 的拉丁课，并帮忙抢救暴风雨中的药草。"
+   },
+   "note": {
+    "en": "Skip if you need Deep Down's sword more than Anca's afternoon.",
+    "zh": "如果更需要 Deep Down 的剑，而不是 Anca 的下午，就跳过。"
+   },
+   "source": {
+    "en": "PC Gamer",
+    "zh": "PC Gamer"
+   }
+  },
+  {
+   "slug": "smoke-and-ashes",
+   "name": {
+    "en": "Smoke and Ashes",
+    "zh": "Smoke and Ashes"
+   },
+   "kind": "main",
+   "phase": "day",
+   "cost": 2,
+   "region": {
+    "en": "Laslea / valley",
+    "zh": "Laslea / 山谷"
+   },
+   "giver": {
+    "en": "Journal",
+    "zh": "Journal"
+   },
+   "summary": {
+    "en": "Day 1 spine after the prologue. IGN: 150 XP plus Burning Blood and Astral Communication spells. This is the first retail-month hex unlock most players see.",
+    "zh": "序章后的第 1 日主线。IGN：150 XP，以及 Burning Blood 和 Astral Communication。多数人第一次拿到零售月 hex。"
+   },
+   "note": {
+    "en": "Do this before dumping Day 1 nights into random camps.",
+    "zh": "在把第 1 日夜晚砸进随机营地之前先做这个。"
+   },
+   "source": {
+    "en": "IGN Day 1 walkthrough",
+    "zh": "IGN 第 1 日流程"
+   }
+  },
+  {
+   "slug": "from-above",
+   "name": {
+    "en": "From Above",
+    "zh": "From Above"
+   },
+   "kind": "poi",
+   "phase": "night",
+   "cost": 1,
+   "region": {
+    "en": "Briar Sloughs",
+    "zh": "Briar Sloughs"
+   },
+   "giver": {
+    "en": "Scouting",
+    "zh": "侦察"
+   },
+   "summary": {
+    "en": "Unlocks Briar Sloughs points of interest. Climbing scouting towers is night-gated: you need Shadowstep / Planeshift.",
+    "zh": "解锁 Briar Sloughs 兴趣点。侦察塔只能夜晚爬：需要 Shadowstep / Planeshift。"
+   },
+   "note": {
+    "en": "GameSpot: Church Tower in Laslea is the first climb after you have vampire traversal.",
+    "zh": "GameSpot：Laslea 教堂塔是有吸血鬼位移后的第一座。"
+   },
+   "source": {
+    "en": "IGN Day 1 / GameSpot towers",
+    "zh": "IGN / GameSpot"
+   }
+  },
+  {
+   "slug": "a-deal-with-the-devil",
+   "name": {
+    "en": "A Deal with the Devil",
+    "zh": "A Deal with the Devil"
+   },
+   "kind": "court",
+   "phase": "any",
+   "cost": 3,
+   "region": {
+    "en": "Shrike's Crag",
+    "zh": "Shrike's Crag"
+   },
+   "giver": {
+    "en": "Brencis",
+    "zh": "Brencis"
+   },
+   "summary": {
+    "en": "A late Court invitation with consequential choices. Keep a separate save before the meeting.",
+    "zh": "宫廷后期的重要会面邀请。会面前保留独立存档。"
+   },
+   "note": {
+    "en": "Trap or opening. Manual save. This is not a free conversation.",
+    "zh": "陷阱或开口。手动存档。这不是免费对话。"
+   },
+   "source": {
+    "en": "DawnwalkerDB journal / Fextralife endings",
+    "zh": "DawnwalkerDB / Fextralife"
+   }
+  },
+  {
+   "slug": "a-lone-wolfs-hunt",
+   "name": {
+    "en": "A Lone Wolf's Hunt",
+    "zh": "A Lone Wolf's Hunt"
+   },
+   "kind": "main",
+   "phase": "any",
+   "cost": 4,
+   "region": {
+    "en": "Greifberg Castle",
+    "zh": "Greifberg Castle"
+   },
+   "giver": {
+    "en": "Coen",
+    "zh": "Coen"
+   },
+   "summary": {
+    "en": "An independent finale approach. Prepare equipment and preserve an open-world save.",
+    "zh": "独立终局入口。整备装备并保留开放世界存档。"
+   },
+   "note": {
+    "en": "Polygon: the final boss can be fought immediately and will destroy you.",
+    "zh": "Polygon：可以立刻打最终 Boss，然后会被打爆。"
+   },
+   "source": {
+    "en": "DawnwalkerDB / designer comments",
+    "zh": "DawnwalkerDB / 设计师访谈"
+   }
+  },
+  {
+   "slug": "a-monk-and-a-saint",
+   "name": {
+    "en": "A Monk and a Saint",
+    "zh": "A Monk and a Saint"
+   },
+   "kind": "main",
+   "phase": "any",
+   "cost": 4,
+   "region": {
+    "en": "The Middens / Svartrau",
+    "zh": "The Middens / Svartrau"
+   },
+   "giver": {
+    "en": "Anca / Albertus",
+    "zh": "Anca / Albertus"
+   },
+   "summary": {
+    "en": "Investigate the cathedral, identify the correct grave and recover the missing sword piece.",
+    "zh": "调查教堂、辨认正确墓穴并取得缺失的剑部件。"
+   },
+   "note": {
+    "en": "Long. Budget several days. This is a weapon for Brencis, not a side errand.",
+    "zh": "很长。要排好几天。这是打 Brencis 的武器，不是支线跑腿。"
+   },
+   "source": {
+    "en": "Method.gg / DawnwalkerDB",
+    "zh": "Method.gg / DawnwalkerDB"
+   }
+  },
+  {
+   "slug": "the-guilded-gauntlet",
+   "name": {
+    "en": "The Guilded Gauntlet",
+    "zh": "The Guilded Gauntlet"
+   },
+   "kind": "court",
+   "phase": "any",
+   "cost": 3,
+   "region": {
+    "en": "Ambrus operations",
+    "zh": "Ambrus 势力范围"
+   },
+   "giver": {
+    "en": "Ambrus",
+    "zh": "Ambrus"
+   },
+   "summary": {
+    "en": "Fill Ambrus's anger by hitting camps and blood drives. Method.gg: 12 of 15 possible Ambrus quests unlocks a duel. Drinking his blood can grant Scarlet Shield.",
+    "zh": "打营地和献血点填满 Ambrus 的怒气。Method.gg：15 条里做 12 条会解锁决斗。吸他的血可能拿到 Scarlet Shield。"
+   },
+   "note": {
+    "en": "One of three officer meters. Beat all three and Brencis comes out.",
+    "zh": "三个军官怒气条之一。三个都打完，Brencis 会出来。"
+   },
+   "source": {
+    "en": "Method.gg",
+    "zh": "Method.gg"
+   }
+  },
+  {
+   "slug": "bakirs-headhunters",
+   "name": {
+    "en": "Defeat Bakir's Headhunters",
+    "zh": "Defeat Bakir's Headhunters"
+   },
+   "kind": "court",
+   "phase": "any",
+   "cost": 3,
+   "region": {
+    "en": "Bakir camps",
+    "zh": "Bakir 营地"
+   },
+   "giver": {
+    "en": "Bakir",
+    "zh": "Bakir"
+   },
+   "summary": {
+    "en": "Polygon's clock example: a 3-segment camp clear on day 11 night with 4 pips left leaves 1 pip before day 12. Bakir is the Warmonger officer.",
+    "zh": "Polygon 的时钟例子：第 11 日夜晚还剩 4 格时，清这个 3 段营地会在第 12 日前留下 1 格。Bakir 是 Warmonger 军官。"
+   },
+   "note": {
+    "en": "Use the hourglass on the prompt. Do not assume every camp is this cheap.",
+    "zh": "看提示上的沙漏。不要假设每个营地都这么便宜。"
+   },
+   "source": {
+    "en": "Polygon time system / Bandai footage",
+    "zh": "Polygon 时间系统 / 万代实机"
+   }
+  },
+  {
+   "slug": "a-heros-end",
+   "name": {
+    "en": "A Hero's End",
+    "zh": "A Hero's End"
+   },
+   "kind": "court",
+   "phase": "any",
+   "cost": 2,
+   "region": {
+    "en": "Svartrau Carpenter Row",
+    "zh": "Svartrau Carpenter Row"
+   },
+   "giver": {
+    "en": "Ruins",
+    "zh": "遗迹"
+   },
+   "summary": {
+    "en": "Abandoned building on Carpenter Row, ancient ruins underneath. DawnwalkerDB: 6 objectives. GameSpot also has a Father Florin \"Hero's End\" guide.",
+    "zh": "Carpenter Row 的弃楼，下面是古代遗迹。DawnwalkerDB：6 个目标。GameSpot 也有 Father Florin 的 Hero's End 指南。"
+   },
+   "note": {
+    "en": "Svartrau content. Vendors are daytime; ruins may want night traversal.",
+    "zh": "Svartrau 内容。商人在白天；遗迹可能要夜晚位移。"
+   },
+   "source": {
+    "en": "DawnwalkerDB / GameSpot",
+    "zh": "DawnwalkerDB / GameSpot"
+   }
+  },
+  {
+   "slug": "a-mothers-plea",
+   "name": {
+    "en": "A Mother's Plea",
+    "zh": "A Mother's Plea"
+   },
+   "kind": "court",
+   "phase": "any",
+   "cost": 2,
+   "region": {
+    "en": "Uriash / Bakr clan",
+    "zh": "Uriash / Bakr 氏族"
+   },
+   "giver": {
+    "en": "Bakr Elder",
+    "zh": "Bakr 长老"
+   },
+   "summary": {
+    "en": "The Bakr clan elder asks Coen to look into private affairs. Ties to Ocha (Bakr-Ocha), an uriash who would rather brawl than inherit.",
+    "zh": "Bakr 氏族长老请 Coen 查家事。连到 Ocha（Bakr-Ocha），一个宁愿打架也不愿继承的 uriash。"
+   },
+   "note": {
+    "en": "11 objectives, 3 outcomes. Not a Laslea errand. Budget travel.",
+    "zh": "11 个目标、3 种收场。不是 Laslea 跑腿。要算路程。"
+   },
+   "source": {
+    "en": "DawnwalkerDB",
+    "zh": "DawnwalkerDB"
+   }
+  },
+  {
+   "slug": "a-friend-like-this",
+   "name": {
+    "en": "A Friend Like This",
+    "zh": "A Friend Like This"
+   },
+   "kind": "main",
+   "phase": "day",
+   "cost": 3,
+   "region": {
+    "en": "Svartrau",
+    "zh": "Svartrau"
+   },
+   "giver": {
+    "en": "City trouble",
+    "zh": "城里的麻烦"
+   },
+   "summary": {
+    "en": "Something unusual in Svartrau that could spell trouble for Brencis. 21 objectives. Long city thread.",
+    "zh": "Svartrau 出了不寻常的事，可能给 Brencis 添麻烦。21 个目标。很长的城市线。"
+   },
+   "note": {
+    "en": "Open only when you can finish beats. Side threads can time out after you start them.",
+    "zh": "有把握做完再接。支线一旦打开，个别目标会超时。"
+   },
+   "source": {
+    "en": "DawnwalkerDB",
+    "zh": "DawnwalkerDB"
+   }
+  },
+  {
+   "slug": "a-dubious-gift",
+   "name": {
+    "en": "A Dubious Gift",
+    "zh": "A Dubious Gift"
+   },
+   "kind": "main",
+   "phase": "day",
+   "cost": 2,
+   "region": {
+    "en": "Svartrau Cathedral",
+    "zh": "Svartrau Cathedral"
+   },
+   "giver": {
+    "en": "Deacon / Radu",
+    "zh": "Deacon / Radu"
+   },
+   "summary": {
+    "en": "Find cathedral caretaker Radu for library access. Cathedral is walk-in by day, hostile climb by night.",
+    "zh": "找教堂管理人 Radu 换图书馆准入。教堂白天可走进去，夜晚是敌对攀爬。"
+   },
+   "note": {
+    "en": "Library sits off the courtyard. Balcony doors in Svartrau are often left open.",
+    "zh": "图书馆在庭院一侧。Svartrau 的阳台门常常开着。"
+   },
+   "source": {
+    "en": "DawnwalkerDB / planner cathedral page",
+    "zh": "DawnwalkerDB / Planner 教堂页"
+   }
+  },
+  {
+   "slug": "a-pilgrimage-for-power",
+   "name": {
+    "en": "A Pilgrimage for Power",
+    "zh": "A Pilgrimage for Power"
+   },
+   "kind": "poi",
+   "phase": "any",
+   "cost": 1,
+   "region": {
+    "en": "Mountains / uriashi glyphs",
+    "zh": "山地 / uriashi 符文"
+   },
+   "giver": {
+    "en": "Uriashi paths",
+    "zh": "Uriashi 小路"
+   },
+   "summary": {
+    "en": "Glyphs at uriashi sacred places. Variants include Bear Trouble, Dark-Thing, Fanatics, The Ritual. IGN Day 1 already points at a Briar Sloughs pilgrimage stone.",
+    "zh": "uriashi 圣地符文。变体包括 Bear Trouble、Dark-Thing、Fanatics、The Ritual。IGN 第 1 日已指向 Briar Sloughs 的朝圣石。"
+   },
+   "note": {
+    "en": "Repeatable-looking POI family. Each climb is its own hourglass.",
+    "zh": "看起来可重复的 POI 家族。每次攀爬单独计沙漏。"
+   },
+   "source": {
+    "en": "DawnwalkerDB / IGN",
+    "zh": "DawnwalkerDB / IGN"
+   }
+  },
+  {
+   "slug": "a-good-deed",
+   "name": {
+    "en": "A Good Deed Is Its Own Reward",
+    "zh": "A Good Deed Is Its Own Reward"
+   },
+   "kind": "side",
+   "phase": "any",
+   "cost": 1,
+   "region": {
+    "en": "Svartrau",
+    "zh": "Svartrau"
+   },
+   "giver": {
+    "en": "Danylo",
+    "zh": "Danylo"
+   },
+   "summary": {
+    "en": "Free Danylo, a smith's apprentice, from one of Ambrus's transports. He asks you to visit him in Svartrau for a reward.",
+    "zh": "从 Ambrus 的押运里救出铁匠学徒 Danylo。他让你去 Svartrau 找他领赏。"
+   },
+   "note": {
+    "en": "Court-adjacent. Counts toward bothering Ambrus.",
+    "zh": "靠近宫廷线。算作给 Ambrus 添麻烦。"
+   },
+   "source": {
+    "en": "DawnwalkerDB",
+    "zh": "DawnwalkerDB"
+   }
+  },
+  {
+   "slug": "under-watchful-eyes",
+   "name": {
+    "en": "Under Watchful Eyes",
+    "zh": "Under Watchful Eyes"
+   },
+   "kind": "side",
+   "phase": "any",
+   "cost": 2,
+   "region": {
+    "en": "Stoneward Post",
+    "zh": "Stoneward Post"
+   },
+   "giver": {
+    "en": "Mert",
+    "zh": "Mert"
+   },
+   "summary": {
+    "en": "Free Mert without alerting all of Stoneward Post. PC Gamer quest hub. GameSpot has a dedicated \"How to Save Mert / The Firebrand\" guide.",
+    "zh": "救出 Mert 且不惊动整个 Stoneward Post。PC Gamer 任务枢纽。GameSpot 有独立的 How to Save Mert / The Firebrand。"
+   },
+   "note": {
+    "en": "Stealth or night claws. A loud clear is the failure state.",
+    "zh": "潜行或夜晚利爪。大声清场就是失败态。"
+   },
+   "source": {
+    "en": "PC Gamer / GameSpot",
+    "zh": "PC Gamer / GameSpot"
+   }
+  },
+  {
+   "slug": "echoes-of-silenced-bells",
+   "name": {
+    "en": "Echoes of Silenced Bells",
+    "zh": "Echoes of Silenced Bells"
+   },
+   "kind": "main",
+   "phase": "day",
+   "cost": 3,
+   "region": {
+    "en": "Inn near St. Tyna's",
+    "zh": "St. Tyna's 附近旅店"
+   },
+   "giver": {
+    "en": "Anca",
+    "zh": "Anca"
+   },
+   "summary": {
+    "en": "Meet Anca at the inn, open a safe path through the convent and investigate its hidden library.",
+    "zh": "与 Anca 在旅店会合，为她清出修道院通路并调查隐藏图书馆。"
+   },
+   "note": {
+    "en": "Fextralife: the ending of this quest does not lock the romance. It opens the next flirt.",
+    "zh": "Fextralife：这条的收场不锁感情。它打开下一次调情。"
+   },
+   "source": {
+    "en": "Method.gg / GameSpot Anca",
+    "zh": "Method.gg / GameSpot Anca"
+   }
+  },
+  {
+   "slug": "between-the-words",
+   "name": {
+    "en": "Between the Words",
+    "zh": "Between the Words"
+   },
+   "kind": "main",
+   "phase": "day",
+   "cost": 2,
+   "region": {
+    "en": "Anca's books",
+    "zh": "Anca 的书"
+   },
+   "giver": {
+    "en": "Anca",
+    "zh": "Anca"
+   },
+   "summary": {
+    "en": "Reading with Anca. Fextralife: offer to make tea, \"It's my pleasure,\" then push the faith/feeling line.",
+    "zh": "和 Anca 一起读书。Fextralife：主动泡茶，选 \"It's my pleasure\"，再把信仰/感情那句顶上去。"
+   },
+   "note": {
+    "en": "Romance-relevant. Cheap compared with Achilles.",
+    "zh": "和感情有关。比 Achilles 便宜。"
+   },
+   "source": {
+    "en": "Fextralife Romance Guide, Sep 4 2026",
+    "zh": "Fextralife 感情指南，2026年9月4日"
+   }
+  },
+  {
+   "slug": "where-old-devils-lie",
+   "name": {
+    "en": "Where Old Devils Lie",
+    "zh": "Where Old Devils Lie"
+   },
+   "kind": "main",
+   "phase": "any",
+   "cost": 3,
+   "region": {
+    "en": "Anca's secret",
+    "zh": "Anca 的秘密"
+   },
+   "giver": {
+    "en": "Anca",
+    "zh": "Anca"
+   },
+   "summary": {
+    "en": "GameRant: Anca confesses. GameSpot lists it on the Anca arc before Stronger Than Achilles.",
+    "zh": "GameRant：Anca 坦白。GameSpot 把它放在 Anca 线、Stronger Than Achilles 之前。"
+   },
+   "note": {
+    "en": "Do not open this if you cannot finish Achilles in the same window. Side threads time out.",
+    "zh": "如果同一窗口做不完 Achilles，就别开。支线会超时。"
+   },
+   "source": {
+    "en": "GameSpot / GameRant Anca",
+    "zh": "GameSpot / GameRant Anca"
+   }
+  },
+  {
+   "slug": "stronger-than-achilles",
+   "name": {
+    "en": "Stronger Than Achilles",
+    "zh": "Stronger Than Achilles"
+   },
+   "kind": "main",
+   "phase": "any",
+   "cost": 4,
+   "region": {
+    "en": "Ancient ruins / Font of Life",
+    "zh": "古代遗迹 / Font of Life"
+   },
+   "giver": {
+    "en": "Anca",
+    "zh": "Anca"
+   },
+   "summary": {
+    "en": "Anca's close. Tell her you love her at the chasm. Font choice: she drinks (happiest close), you drink (Font of Life skill), or destroy it (Ancient Greaves). Romance scene is back at the inn.",
+    "zh": "Anca 的收束。在裂谷告诉她你爱她。Font：她喝（最完整收场）、你喝（Font of Life 技能）、毁掉（Ancient Greaves）。感情场景在旅店。"
+   },
+   "note": {
+    "en": "Method.gg: romance is on the table regardless of the Font. The inn dialogue is the scene.",
+    "zh": "Method.gg：无论 Font 怎么选都能谈。旅店对话才是那场戏。"
+   },
+   "source": {
+    "en": "PC Gamer / Method.gg / GameSpot",
+    "zh": "PC Gamer / Method.gg / GameSpot"
+   }
+  },
+  {
+   "slug": "song-of-the-mountain",
+   "name": {
+    "en": "Song of the Mountain",
+    "zh": "Song of the Mountain"
+   },
+   "kind": "main",
+   "phase": "any",
+   "cost": 3,
+   "region": {
+    "en": "Lacra / mountains",
+    "zh": "Lacra / 山地"
+   },
+   "giver": {
+    "en": "Lacra",
+    "zh": "Lacra"
+   },
+   "summary": {
+    "en": "Second Lacra beat after A Friend Like This. GameSpot also names Heart of the Mountain in the same sequence.",
+    "zh": "A Friend Like This 之后 Lacra 的第二拍。GameSpot 在同一序列里还点名 Heart of the Mountain。"
+   },
+   "note": {
+    "en": "Required for The Patricide. Not optional flavour.",
+    "zh": "The Patricide 需要。不是可选风味。"
+   },
+   "source": {
+    "en": "PowerPyx Lacra list / GameSpot",
+    "zh": "PowerPyx Lacra 列表 / GameSpot"
+   }
+  },
+  {
+   "slug": "hive-and-seek",
+   "name": {
+    "en": "Hive and Seek",
+    "zh": "Hive and Seek"
+   },
+   "kind": "main",
+   "phase": "any",
+   "cost": 3,
+   "region": {
+    "en": "Lacra",
+    "zh": "Lacra"
+   },
+   "giver": {
+    "en": "Lacra",
+    "zh": "Lacra"
+   },
+   "summary": {
+    "en": "Third Lacra beat. PowerPyx and GameSpot both list it between Song of the Mountain and Our Rotten Roots.",
+    "zh": "Lacra 第三拍。PowerPyx 和 GameSpot 都把它放在 Song of the Mountain 和 Our Rotten Roots 之间。"
+   },
+   "note": {
+    "en": "Keep offering to help after fights. The romance later checks that you stayed.",
+    "zh": "打完后继续帮她。后面的感情会检查你有没有留下。"
+   },
+   "source": {
+    "en": "PowerPyx / GameSpot Lacra",
+    "zh": "PowerPyx / GameSpot Lacra"
+   }
+  },
+  {
+   "slug": "our-rotten-roots",
+   "name": {
+    "en": "Our Rotten Roots",
+    "zh": "Our Rotten Roots"
+   },
+   "kind": "main",
+   "phase": "any",
+   "cost": 4,
+   "region": {
+    "en": "Lacra / Isbrant",
+    "zh": "Lacra / Isbrant"
+   },
+   "giver": {
+    "en": "Lacra",
+    "zh": "Lacra"
+   },
+   "summary": {
+    "en": "Defeat Isbrant. Fextralife: start saying you want to keep helping. GameRant: give Lacra a day.",
+    "zh": "打倒 Isbrant。Fextralife：开始说你还想帮。GameRant：给 Lacra 一天。"
+   },
+   "note": {
+    "en": "Some sources print Rotten Roots without Our. Same beat.",
+    "zh": "有的来源写成 Rotten Roots，没有 Our。同一拍。"
+   },
+   "source": {
+    "en": "Fextralife / GameRant / PowerPyx",
+    "zh": "Fextralife / GameRant / PowerPyx"
+   }
+  },
+  {
+   "slug": "night-of-horrors",
+   "name": {
+    "en": "The Night of Horrors",
+    "zh": "The Night of Horrors"
+   },
+   "kind": "main",
+   "phase": "night",
+   "cost": 3,
+   "region": {
+    "en": "Ancient vrakhiri lair",
+    "zh": "古代 vrakhiri 巢穴"
+   },
+   "giver": {
+    "en": "Lacra",
+    "zh": "Lacra"
+   },
+   "summary": {
+    "en": "Lacra’s optional personal quest. Finish it before accepting her departure if you want this scene.",
+    "zh": "Lacra 的可选私人任务；想体验本段剧情，应在接受她的出发任务前完成。"
+   },
+   "note": {
+    "en": "GameSpot: this and Midnight Reckoning appear together. Do this first. Reckoning is the finale.",
+    "zh": "GameSpot：这条和 Midnight Reckoning 会同时出现。先做这条。Reckoning 是终局。"
+   },
+   "source": {
+    "en": "GameSpot Lacra romance, Sep 2 2026",
+    "zh": "GameSpot Lacra 感情，2026年9月2日"
+   }
+  },
+  {
+   "slug": "midnight-reckoning",
+   "name": {
+    "en": "Midnight Reckoning",
+    "zh": "Midnight Reckoning"
+   },
+   "kind": "main",
+   "phase": "night",
+   "cost": 4,
+   "region": {
+    "en": "Greifberg approach",
+    "zh": "Greifberg 接近"
+   },
+   "giver": {
+    "en": "Lacra",
+    "zh": "Lacra"
+   },
+   "summary": {
+    "en": "Lacra’s departure quest. Finish desired open-world work and keep a manual save before accepting.",
+    "zh": "Lacra 的出发任务。接受前完成想做的开放世界事项，并保留手动存档。"
+   },
+   "note": {
+    "en": "Manual save. You can still take Brencis's betrayal line here for Turncoat.",
+    "zh": "手动存档。这里仍可接 Brencis 的背叛台词走 Turncoat。"
+   },
+   "source": {
+    "en": "PowerPyx endings",
+    "zh": "PowerPyx 结局"
+   }
+  },
+  {
+   "slug": "the-firebrand",
+   "name": {
+    "en": "The Firebrand",
+    "zh": "The Firebrand"
+   },
+   "kind": "main",
+   "phase": "any",
+   "cost": 2,
+   "region": {
+    "en": "Briar Sloughs military camp",
+    "zh": "Briar Sloughs 军营"
+   },
+   "giver": {
+    "en": "Manumit / Mert",
+    "zh": "Manumit / Mert"
+   },
+   "summary": {
+    "en": "Crake chain opener. PowerPyx: starts in the Briar Sloughs military camp. GameSpot covers saving Mert as Under Watchful Eyes on the same rebellion door.",
+    "zh": "Crake 线开口。PowerPyx：从 Briar Sloughs 军营开始。GameSpot 把救 Mert 写成同一扇叛军门上的 Under Watchful Eyes。"
+   },
+   "note": {
+    "en": "Needed to learn the hideout for Turncoat as well as Knyazmaker.",
+    "zh": "Turncoat 要标藏身处，Knyazmaker 要整条线，都从这里开始。"
+   },
+   "source": {
+    "en": "PowerPyx / GameSpot",
+    "zh": "PowerPyx / GameSpot"
+   }
+  },
+  {
+   "slug": "shadows-in-the-woods",
+   "name": {
+    "en": "Shadows in the Woods",
+    "zh": "Shadows in the Woods"
+   },
+   "kind": "main",
+   "phase": "any",
+   "cost": 3,
+   "region": {
+    "en": "Manumit woods",
+    "zh": "Manumit 林子"
+   },
+   "giver": {
+    "en": "Crake",
+    "zh": "Crake"
+   },
+   "summary": {
+    "en": "Auto-starts after Firebrand. Second of three jobs that earn the hideout invite.",
+    "zh": "Firebrand 之后自动开始。换藏身处邀请的三件里的第二件。"
+   },
+   "note": {
+    "en": "PowerPyx: Firebrand → this → Where Loyalty Lies is the hideout key for Turncoat.",
+    "zh": "PowerPyx：Firebrand → 这条 → Where Loyalty Lies 就是 Turncoat 的藏身处钥匙。"
+   },
+   "source": {
+    "en": "PowerPyx All Endings Guide",
+    "zh": "PowerPyx 全结局指南"
+   }
+  },
+  {
+   "slug": "where-loyalty-lies",
+   "name": {
+    "en": "Where Loyalty Lies",
+    "zh": "Where Loyalty Lies"
+   },
+   "kind": "main",
+   "phase": "any",
+   "cost": 3,
+   "region": {
+    "en": "Manumit hideout",
+    "zh": "Manumit 藏身处"
+   },
+   "giver": {
+    "en": "Crake",
+    "zh": "Crake"
+   },
+   "summary": {
+    "en": "Follow the Manumit invitation to their hideout. Check your active commitments before entering.",
+    "zh": "跟随 Manumit 邀请前往藏身处。进入前确认当前承诺。"
+   },
+   "note": {
+    "en": "Do not interact with that door at night unless you mean the betrayal ending.",
+    "zh": "除非你要走背叛结局，否则夜晚别碰那扇门。"
+   },
+   "source": {
+    "en": "PowerPyx All Endings Guide",
+    "zh": "PowerPyx 全结局指南"
+   }
+  },
+  {
+   "slug": "what-hunts-the-night",
+   "name": {
+    "en": "What Hunts the Night",
+    "zh": "What Hunts the Night"
+   },
+   "kind": "main",
+   "phase": "night",
+   "cost": 3,
+   "region": {
+    "en": "Manumit",
+    "zh": "Manumit"
+   },
+   "giver": {
+    "en": "Crake",
+    "zh": "Crake"
+   },
+   "summary": {
+    "en": "Sportskeeda / PowerPyx Crake list after the hideout invite.",
+    "zh": "Sportskeeda / PowerPyx 在藏身处邀请之后的 Crake 列表。"
+   },
+   "note": {
+    "en": "Night-shaped. Bring claws, not a noon shopping list.",
+    "zh": "夜晚形状。带利爪，不要带正午购物单。"
+   },
+   "source": {
+    "en": "PowerPyx trophy roadmap",
+    "zh": "PowerPyx 奖杯路线"
+   }
+  },
+  {
+   "slug": "what-moves-the-dead",
+   "name": {
+    "en": "What Moves the Dead",
+    "zh": "What Moves the Dead"
+   },
+   "kind": "main",
+   "phase": "any",
+   "cost": 3,
+   "region": {
+    "en": "Manumit",
+    "zh": "Manumit"
+   },
+   "giver": {
+    "en": "Crake",
+    "zh": "Crake"
+   },
+   "summary": {
+    "en": "Mid Crake chain. Keep going; Rise at Dawn is the door, not this.",
+    "zh": "Crake 线中段。继续走；门是 Rise at Dawn，不是这条。"
+   },
+   "note": {
+    "en": "Optional Distant Shadows sits after Who Pulls the Strings, not here.",
+    "zh": "可选的 Distant Shadows 在 Who Pulls the Strings 之后，不在这里。"
+   },
+   "source": {
+    "en": "PowerPyx trophy roadmap",
+    "zh": "PowerPyx 奖杯路线"
+   }
+  },
+  {
+   "slug": "who-pulls-the-strings",
+   "name": {
+    "en": "Who Pulls the Strings",
+    "zh": "Who Pulls the Strings"
+   },
+   "kind": "main",
+   "phase": "any",
+   "cost": 3,
+   "region": {
+    "en": "Manumit",
+    "zh": "Manumit"
+   },
+   "giver": {
+    "en": "Crake",
+    "zh": "Crake"
+   },
+   "summary": {
+    "en": "Last required Crake beat before the optional pair and Rise at Dawn.",
+    "zh": "可选双任务和 Rise at Dawn 之前，Crake 最后一条必做。"
+   },
+   "note": {
+    "en": "Park a manual save. Optional trophies live on the next two jobs.",
+    "zh": "停一个手动档。后面两条是可选奖杯。"
+   },
+   "source": {
+    "en": "PowerPyx trophy roadmap",
+    "zh": "PowerPyx 奖杯路线"
+   }
+  },
+  {
+   "slug": "distant-shadows",
+   "name": {
+    "en": "Distant Shadows",
+    "zh": "Distant Shadows"
+   },
+   "kind": "side",
+   "phase": "any",
+   "cost": 2,
+   "region": {
+    "en": "Manumit",
+    "zh": "Manumit"
+   },
+   "giver": {
+    "en": "Crake",
+    "zh": "Crake"
+   },
+   "summary": {
+    "en": "Optional. PowerPyx: do this and A Closer Look before Rise at Dawn for The Manumit trophy.",
+    "zh": "可选。PowerPyx：在 Rise at Dawn 之前做这条和 A Closer Look，拿 The Manumit。"
+   },
+   "note": {
+    "en": "Missable if you slam the ending door.",
+    "zh": "如果直接撞结局门，会错过。"
+   },
+   "source": {
+    "en": "PowerPyx trophy roadmap",
+    "zh": "PowerPyx 奖杯路线"
+   }
+  },
+  {
+   "slug": "a-closer-look",
+   "name": {
+    "en": "A Closer Look",
+    "zh": "A Closer Look"
+   },
+   "kind": "side",
+   "phase": "any",
+   "cost": 2,
+   "region": {
+    "en": "Manumit",
+    "zh": "Manumit"
+   },
+   "giver": {
+    "en": "Crake",
+    "zh": "Crake"
+   },
+   "summary": {
+    "en": "Optional closer for The Manumit. Completing it awards the trophy. Must be before Rise at Dawn.",
+    "zh": "The Manumit 的可选收尾。做完给奖杯。必须在 Rise at Dawn 之前。"
+   },
+   "note": {
+    "en": "Learn all of Crake's secrets. That is the trophy text.",
+    "zh": "奖杯文本：了解 Crake 的全部秘密。"
+   },
+   "source": {
+    "en": "PowerPyx trophy roadmap",
+    "zh": "PowerPyx 奖杯路线"
+   }
+  },
+  {
+   "slug": "rise-at-dawn",
+   "name": {
+    "en": "Rise at Dawn",
+    "zh": "Rise at Dawn"
+   },
+   "kind": "main",
+   "phase": "any",
+   "cost": 4,
+   "region": {
+    "en": "Greifberg / Manumit",
+    "zh": "Greifberg / Manumit"
+   },
+   "giver": {
+    "en": "Crake",
+    "zh": "Crake"
+   },
+   "summary": {
+    "en": "The Manumit departure quest. Review the journal and save before committing.",
+    "zh": "Manumit 出发任务。承诺前核对日志并存档。"
+   },
+   "note": {
+    "en": "Manual save. Betrayal line is still on the table for Turncoat.",
+    "zh": "手动存档。背叛台词仍可走 Turncoat。"
+   },
+   "source": {
+    "en": "PowerPyx / PC Gamer",
+    "zh": "PowerPyx / PC Gamer"
+   }
+  },
+  {
+   "slug": "fall-before-dusk",
+   "name": {
+    "en": "Fall Before Dusk",
+    "zh": "Fall Before Dusk"
+   },
+   "kind": "main",
+   "phase": "any",
+   "cost": 3,
+   "region": {
+    "en": "Greifberg",
+    "zh": "Greifberg"
+   },
+   "giver": {
+    "en": "Crake",
+    "zh": "Crake"
+   },
+   "summary": {
+    "en": "Continue the Manumit departure sequence. Review the current objective before advancing.",
+    "zh": "继续 Manumit 出发后的流程。推进前检查当前目标。"
+   },
+   "note": {
+    "en": "Do not start this unless you are ready to close the month with Crake.",
+    "zh": "除非准备和 Crake 一起收月，否则不要开。"
+   },
+   "source": {
+    "en": "PowerPyx trophy roadmap",
+    "zh": "PowerPyx 奖杯路线"
+   }
+  },
+  {
+   "slug": "forge-it-anew",
+   "name": {
+    "en": "Forge It Anew",
+    "zh": "Forge It Anew"
+   },
+   "kind": "main",
+   "phase": "any",
+   "cost": 4,
+   "region": {
+    "en": "Maragir / uriash smith",
+    "zh": "Maragir / uriash 铁匠"
+   },
+   "giver": {
+    "en": "Albertus / uriash blacksmith",
+    "zh": "Albertus / uriash 铁匠"
+   },
+   "summary": {
+    "en": "Recover three shards and a broken sword, then restore and temper the weapon in two distinct stages.",
+    "zh": "找齐三块碎片与断剑，分别完成修复和淬炼。"
+   },
+   "note": {
+    "en": "Scout Maragir Wealds Tower at night to mark the camp.",
+    "zh": "夜晚爬 Maragir Wealds 塔来标营地。"
+   },
+   "source": {
+    "en": "Rock Paper Shotgun / GameSpot / Steam 1.0.2",
+    "zh": "RPS / GameSpot / Steam 1.0.2"
+   }
+  },
+  {
+   "slug": "champion-of-old",
+   "name": {
+    "en": "Champion of Old",
+    "zh": "Champion of Old"
+   },
+   "kind": "side",
+   "phase": "any",
+   "cost": 3,
+   "region": {
+    "en": "Svartrau ruins",
+    "zh": "Svartrau 遗迹"
+   },
+   "giver": {
+    "en": "Mural / Father Florin",
+    "zh": "壁画 / Father Florin"
+   },
+   "summary": {
+    "en": "GameSpot: mural under Svartrau after Florin work. Kill Erkas the Repenter for Erkas' Sword.",
+    "zh": "GameSpot：Florin 的活之后，Svartrau 地下壁画。杀 Erkas the Repenter 拿 Erkas' Sword。"
+   },
+   "note": {
+    "en": "Human-health legendary. Worth a day if you live at noon.",
+    "zh": "加人类生命的传奇。如果你活在正午，值得花一天。"
+   },
+   "source": {
+    "en": "GameSpot legendary gear",
+    "zh": "GameSpot 传奇装备"
+   }
+  },
+  {
+   "slug": "in-the-name-of-the-father",
+   "name": {
+    "en": "In the Name of the Father",
+    "zh": "In the Name of the Father"
+   },
+   "kind": "side",
+   "phase": "any",
+   "cost": 3,
+   "region": {
+    "en": "Curious House, Svartrau",
+    "zh": "Svartrau 的 Curious House"
+   },
+   "giver": {
+    "en": "Father Florin",
+    "zh": "Father Florin"
+   },
+   "summary": {
+    "en": "PowerPyx: balcony north of Svartrau West Gate into Florin's ruins. Agree to work together for the Greifberg side door. You can refuse first and come back if he is alive.",
+    "zh": "PowerPyx：Svartrau 西门外北阳台进 Florin 的遗迹。同意合作换 Greifberg 侧门。可以先拒绝，人还活着就能回来。"
+   },
+   "note": {
+    "en": "Folk Hero early-castle path. Not required if you wait for the parley.",
+    "zh": "Folk Hero 提前进堡的路。如果等谈判，不必做。"
+   },
+   "source": {
+    "en": "PowerPyx Folk Hero path",
+    "zh": "PowerPyx Folk Hero 路线"
+   }
+  },
+  {
+   "slug": "home-sweet-home",
+   "name": {
+    "en": "Home Sweet Home",
+    "zh": "Home Sweet Home"
+   },
+   "kind": "court",
+   "phase": "any",
+   "cost": 3,
+   "region": {
+    "en": "Silts Tower",
+    "zh": "Silts Tower"
+   },
+   "giver": {
+    "en": "Xanthe / the door",
+    "zh": "Xanthe / 那扇门"
+   },
+   "summary": {
+    "en": "Investigate the upper room in Silts Tower. Keep a save outside before committing to its four-segment encounter.",
+    "zh": "调查 Silts Tower 顶层房间；接受四格遭遇前保留塔外存档。"
+   },
+   "note": {
+    "en": "Early ending door. Manual save before the fourth boss if you want the ring instead.",
+    "zh": "早期结局门。若要戒指不要梦，在第四次 Boss 前手动存档。"
+   },
+   "source": {
+    "en": "PowerPyx Together Forever",
+    "zh": "PowerPyx Together Forever"
+   }
+  },
+  {
+   "slug": "study-in-crimson",
+   "name": {
+    "en": "Study in Crimson",
+    "zh": "Study in Crimson"
+   },
+   "kind": "side",
+   "phase": "day",
+   "cost": 2,
+   "region": {
+    "en": "Svartrau",
+    "zh": "Svartrau"
+   },
+   "giver": {
+    "en": "Vicho",
+    "zh": "Vicho"
+   },
+   "summary": {
+    "en": "GameSpot: do Vicho's chain until he mentions another vrakhiri in Svartrau. That starts A Friend Like This.",
+    "zh": "GameSpot：把 Vicho 的线做到他提起 Svartrau 还有一个 vrakhiri。那会开启 A Friend Like This。"
+   },
+   "note": {
+    "en": "One of several Lacra unlocks. Ambrus's letter is another.",
+    "zh": "Lacra 的几种解锁之一。Ambrus 的信是另一种。"
+   },
+   "source": {
+    "en": "GameSpot Lacra romance",
+    "zh": "GameSpot Lacra 感情"
+   }
+  },
+  {
+   "slug": "the-bittersweet-toast",
+   "name": {
+    "en": "The Bittersweet Toast",
+    "zh": "The Bittersweet Toast"
+   },
+   "kind": "side",
+   "phase": "any",
+   "cost": 2,
+   "region": {
+    "en": "Ambrus operations",
+    "zh": "Ambrus 势力"
+   },
+   "giver": {
+    "en": "Erdene",
+    "zh": "Erdene"
+   },
+   "summary": {
+    "en": "Method.gg: Erdene's invitation on the Ambrus / Guilded Gauntlet path. Optional.",
+    "zh": "Method.gg：Ambrus / Guilded Gauntlet 路上 Erdene 的邀请。可选。"
+   },
+   "note": {
+    "en": "Counts toward bothering Ambrus. 12 of 15 Ambrus jobs unlock the duel.",
+    "zh": "算作给 Ambrus 添麻烦。15 条里做 12 条解锁决斗。"
+   },
+   "source": {
+    "en": "Method.gg Guilded Gauntlet",
+    "zh": "Method.gg Guilded Gauntlet"
+   }
+  },
+  {
+   "slug": "all-good-things",
+   "name": {
+    "en": "All Good Things",
+    "zh": "All Good Things"
+   },
+   "kind": "prologue",
+   "phase": "day",
+   "cost": 0,
+   "region": {
+    "en": "Laslea Glen",
+    "zh": "Laslea Glen"
+   },
+   "giver": {
+    "en": "Family",
+    "zh": "家人"
+   },
+   "summary": {
+    "en": "Follow Lunka through the opening traversal and combat tutorials.",
+    "zh": "跟随 Lunka 完成开场移动与战斗教学。"
+   },
+   "note": {
+    "en": "Free. Then Withering Away is the first priced family job.",
+    "zh": "免费。然后 Withering Away 才是第一件花钱的家事。"
+   },
+   "source": {
+    "en": "IGN All Quests List, Sep 3 2026",
+    "zh": "IGN 任务列表，2026年9月3日"
+   }
+  },
+  {
+   "slug": "sacred-covenant",
+   "name": {
+    "en": "Sacred Covenant",
+    "zh": "Sacred Covenant"
+   },
+   "kind": "prologue",
+   "phase": "day",
+   "cost": 1,
+   "region": {
+    "en": "Laslea",
+    "zh": "Laslea"
+   },
+   "giver": {
+    "en": "Mass path",
+    "zh": "Mass 路上"
+   },
+   "summary": {
+    "en": "Finish daytime errands before committing to the Blood Mass and its scripted transition.",
+    "zh": "承诺前往 Blood Mass 及剧情转场前，完成白天差事。"
+   },
+   "note": {
+    "en": "Do not let this eat Deep Down's sword slot.",
+    "zh": "别让它占掉 Deep Down 的剑格子。"
+   },
+   "source": {
+    "en": "IGN quest table",
+    "zh": "IGN 任务表"
+   }
+  },
+  {
+   "slug": "bad-blood",
+   "name": {
+    "en": "Bad Blood",
+    "zh": "Bad Blood"
+   },
+   "kind": "prologue",
+   "phase": "night",
+   "cost": 2,
+   "region": {
+    "en": "Laslea / Mass",
+    "zh": "Laslea / Mass"
+   },
+   "giver": {
+    "en": "Brencis",
+    "zh": "Brencis"
+   },
+   "summary": {
+    "en": "Follow the mine trail, learn the escape abilities and return toward Laslea.",
+    "zh": "追踪矿井足迹，学会脱出能力并返回 Laslea 方向。"
+   },
+   "note": {
+    "en": "Automatic after sundown if you showed up for the Mass.",
+    "zh": "去了 Mass 的话，日落后自动。"
+   },
+   "source": {
+    "en": "IGN / PowerPyx walkthrough index",
+    "zh": "IGN / PowerPyx 流程索引"
+   }
+  },
+  {
+   "slug": "disturbed",
+   "name": {
+    "en": "Disturbed",
+    "zh": "Disturbed"
+   },
+   "kind": "prologue",
+   "phase": "day",
+   "cost": 1,
+   "region": {
+    "en": "Laslea church",
+    "zh": "Laslea 教堂"
+   },
+   "giver": {
+    "en": "Churchyard",
+    "zh": "教堂院子"
+   },
+   "summary": {
+    "en": "Investigate Crina’s disturbed grave, trace the soil to Kostel and resolve the missing crucifix.",
+    "zh": "调查 Crina 被挖开的墓，沿泥土痕迹找到 Kostel，处理失踪十字架。"
+   },
+   "note": {
+    "en": "Optional. Pair with Enter Not if you have a free pip.",
+    "zh": "可选。有空格子就和 Enter Not 一起。"
+   },
+   "source": {
+    "en": "IGN All Quests List",
+    "zh": "IGN 任务列表"
+   }
+  },
+  {
+   "slug": "taking-back-whats-mine",
+   "name": {
+    "en": "Taking Back What's Mine",
+    "zh": "Taking Back What's Mine"
+   },
+   "kind": "side",
+   "phase": "day",
+   "cost": 1,
+   "region": {
+    "en": "Stoneward Post",
+    "zh": "Stoneward Post"
+   },
+   "giver": {
+    "en": "Gate guard",
+    "zh": "门卫"
+   },
+   "summary": {
+    "en": "IGN Day 2: get your weapons back after the Stoneward gate takes them. Method.gg: daytime entry asks you to part with weapons.",
+    "zh": "IGN 第 2 日：Stoneward 城门收走武器后拿回来。Method.gg：白天进门要你放下武器。"
+   },
+   "note": {
+    "en": "Do this after you have seen Mert. Silence is leverage.",
+    "zh": "见过 Mert 再做。沉默是筹码。"
+   },
+   "source": {
+    "en": "IGN Day 2 / Method.gg Under Watchful Eyes",
+    "zh": "IGN 第 2 日 / Method.gg"
+   }
+  },
+  {
+   "slug": "a-pilgrimage-for-power-bear-trouble",
+   "name": {
+    "en": "A Pilgrimage for Power: Bear Trouble",
+    "zh": "A Pilgrimage for Power: Bear Trouble"
+   },
+   "kind": "poi",
+   "phase": "any",
+   "cost": 1,
+   "region": {
+    "en": "West of Laslea Gate Shrine",
+    "zh": "Laslea Gate 神殿以西"
+   },
+   "giver": {
+    "en": "Cliffs",
+    "zh": "悬崖"
+   },
+   "summary": {
+    "en": "IGN Day 1: 75 XP, Ravenous Flock Manual, Quickcast Amulet. First pilgrimage most players actually loot.",
+    "zh": "IGN 第 1 日：75 XP、Ravenous Flock 技能书、Quickcast Amulet。多数人真正搜到的第一次朝圣。"
+   },
+   "note": {
+    "en": "Across the river south of the Briar Sloughs tower path.",
+    "zh": "Briar Sloughs 塔路南面河对岸。"
+   },
+   "source": {
+    "en": "IGN Day 1 Walkthrough",
+    "zh": "IGN 第 1 日流程"
+   }
+  },
+  {
+   "slug": "ambrus-collectors-wetland-helpers",
+   "name": {
+    "en": "Ambrus's Collectors: Wetland Helpers",
+    "zh": "Ambrus's Collectors: Wetland Helpers"
+   },
+   "kind": "court",
+   "phase": "any",
+   "cost": 2,
+   "region": {
+    "en": "Eastern swamp camp",
+    "zh": "东沼泽营地"
+   },
+   "giver": {
+    "en": "Ambrus collectors",
+    "zh": "Ambrus 收税队"
+   },
+   "summary": {
+    "en": "IGN Day 1: 250 XP and 5 Blood Leeches. Court meter food.",
+    "zh": "IGN 第 1 日：250 XP 和 5 个 Blood Leech。宫廷怒气口粮。"
+   },
+   "note": {
+    "en": "One of the 15 Ambrus jobs. You need 12 for the Gauntlet.",
+    "zh": "Ambrus 15 条之一。Gauntlet 需要 12 条。"
+   },
+   "source": {
+    "en": "IGN Day 1",
+    "zh": "IGN 第 1 日"
+   }
+  },
+  {
+   "slug": "ambrus-transports-roadside-surprise",
+   "name": {
+    "en": "Ambrus's Transports: Roadside Surprise",
+    "zh": "Ambrus's Transports: Roadside Surprise"
+   },
+   "kind": "court",
+   "phase": "any",
+   "cost": 2,
+   "region": {
+    "en": "Road out of Stoneward",
+    "zh": "Stoneward 出路"
+   },
+   "giver": {
+    "en": "Ambrus transport",
+    "zh": "Ambrus 押运"
+   },
+   "summary": {
+    "en": "IGN Day 2: 250 XP and a Kobold's Blood potion. Counts for Delivery Delay.",
+    "zh": "IGN 第 2 日：250 XP 和 Kobold's Blood。算 Delivery Delay。"
+   },
+   "note": {
+    "en": "Destroy eight transports for the trophy. Mark them.",
+    "zh": "奖杯要毁 8 辆押运。记下来。"
+   },
+   "source": {
+    "en": "IGN Day 2",
+    "zh": "IGN 第 2 日"
+   }
+  },
+  {
+   "slug": "ambrus-dungeons-evil-and-convenience",
+   "name": {
+    "en": "Ambrus's Dungeons: Evil and Convenience",
+    "zh": "Ambrus's Dungeons: Evil and Convenience"
+   },
+   "kind": "court",
+   "phase": "any",
+   "cost": 3,
+   "region": {
+    "en": "Ambrus dungeon",
+    "zh": "Ambrus 地牢"
+   },
+   "giver": {
+    "en": "Ambrus",
+    "zh": "Ambrus"
+   },
+   "summary": {
+    "en": "IGN Day 2: 250 XP, Amulet of Endurance, recipe for Minor Keen Eye Potion, 60 denarii.",
+    "zh": "IGN 第 2 日：250 XP、Amulet of Endurance、Minor Keen Eye 配方、60 denarii。"
+   },
+   "note": {
+    "en": "Longer than a roadside hit. Budget it.",
+    "zh": "比路边伏击长。要排预算。"
+   },
+   "source": {
+    "en": "IGN Day 2",
+    "zh": "IGN 第 2 日"
+   }
+  },
+  {
+   "slug": "ambrus-prisoners-fates-mercy",
+   "name": {
+    "en": "Ambrus's Prisoners: Fate's Mercy",
+    "zh": "Ambrus's Prisoners: Fate's Mercy"
+   },
+   "kind": "court",
+   "phase": "any",
+   "cost": 2,
+   "region": {
+    "en": "North Briar Sloughs",
+    "zh": "Briar Sloughs 北"
+   },
+   "giver": {
+    "en": "Prisoner transport",
+    "zh": "俘虏押运"
+   },
+   "summary": {
+    "en": "IGN: intercept the transport. 250 XP and 1 skill point.",
+    "zh": "IGN：截押运。250 XP 和 1 技能点。"
+   },
+   "note": {
+    "en": "A Good Deed is the named follow-up if Danylo is on the cart.",
+    "zh": "车上如果是 Danylo，后续是 A Good Deed。"
+   },
+   "source": {
+    "en": "IGN quest table / Day 3",
+    "zh": "IGN 任务表 / 第 3 日"
+   }
+  },
+  {
+   "slug": "ambrus-collectors-unsavoury-solutions",
+   "name": {
+    "en": "Ambrus's Collectors: Unsavoury Solutions",
+    "zh": "Ambrus's Collectors: Unsavoury Solutions"
+   },
+   "kind": "court",
+   "phase": "any",
+   "cost": 2,
+   "region": {
+    "en": "Ambrus collectors",
+    "zh": "Ambrus 收税队"
+   },
+   "giver": {
+    "en": "Ambrus",
+    "zh": "Ambrus"
+   },
+   "summary": {
+    "en": "IGN Day 3: 250 XP, 11 Blood Leeches, 1 skill point.",
+    "zh": "IGN 第 3 日：250 XP、11 个 Blood Leech、1 技能点。"
+   },
+   "note": {
+    "en": "Leeches are feeding insurance. Keep them.",
+    "zh": "水蛭是进食保险。留着。"
+   },
+   "source": {
+    "en": "IGN Day 3",
+    "zh": "IGN 第 3 日"
+   }
+  },
+  {
+   "slug": "ambrus-transports-bloody-business",
+   "name": {
+    "en": "Ambrus's Transports: Bloody Business",
+    "zh": "Ambrus's Transports: Bloody Business"
+   },
+   "kind": "court",
+   "phase": "any",
+   "cost": 2,
+   "region": {
+    "en": "Ambrus road",
+    "zh": "Ambrus 路"
+   },
+   "giver": {
+    "en": "Ambrus transport",
+    "zh": "Ambrus 押运"
+   },
+   "summary": {
+    "en": "IGN Day 3: 250 XP and 1 skill point.",
+    "zh": "IGN 第 3 日：250 XP 和 1 技能点。"
+   },
+   "note": {
+    "en": "Another Delivery Delay pip.",
+    "zh": "又一个 Delivery Delay 格子。"
+   },
+   "source": {
+    "en": "IGN Day 3",
+    "zh": "IGN 第 3 日"
+   }
+  },
+  {
+   "slug": "the-lunar-game",
+   "name": {
+    "en": "The Lunar Game",
+    "zh": "The Lunar Game"
+   },
+   "kind": "court",
+   "phase": "any",
+   "cost": 4,
+   "region": {
+    "en": "Lunar Manor",
+    "zh": "Lunar Manor"
+   },
+   "giver": {
+    "en": "Bakir",
+    "zh": "Bakir"
+   },
+   "summary": {
+    "en": "Bakir's boss quest. PowerPyx: Vrakhiric Bracers in the treasury after the fight. Trophy: The Man Khan.",
+    "zh": "Bakir 的 Boss 任务。PowerPyx：打完后金库里有 Vrakhiric Bracers。奖杯：The Man Khan。"
+   },
+   "note": {
+    "en": "Ending-adjacent. Manual save.",
+    "zh": "靠近结局。手动存档。"
+   },
+   "source": {
+    "en": "PowerPyx legendary + trophy list",
+    "zh": "PowerPyx 传奇与奖杯名单"
+   }
+  },
+  {
+   "slug": "the-cycle-of-love",
+   "name": {
+    "en": "The Cycle of Love",
+    "zh": "The Cycle of Love"
+   },
+   "kind": "court",
+   "phase": "any",
+   "cost": 4,
+   "region": {
+    "en": "Xanthe's manor",
+    "zh": "Xanthe 庄园"
+   },
+   "giver": {
+    "en": "Xanthe",
+    "zh": "Xanthe"
+   },
+   "summary": {
+    "en": "Xanthe boss quest. PowerPyx: Relic of St. Dasius in a lantern room, top-right courtyard after you have the other lanterns. Trophy: The Dark Mistress.",
+    "zh": "Xanthe Boss 任务。PowerPyx：其他灯拿到后，庭院右上灯房里有 Relic of St. Dasius。奖杯：The Dark Mistress。"
+   },
+   "note": {
+    "en": "Lanterns first, relic second, fight third.",
+    "zh": "先灯，再圣物，最后打。"
+   },
+   "source": {
+    "en": "PowerPyx legendary equipment",
+    "zh": "PowerPyx 传奇装备"
+   }
+  },
+  {
+   "slug": "the-cursed-chasm",
+   "name": {
+    "en": "The Cursed Chasm",
+    "zh": "The Cursed Chasm"
+   },
+   "kind": "side",
+   "phase": "any",
+   "cost": 3,
+   "region": {
+    "en": "Chasm / silver cache",
+    "zh": "裂谷 / 银窖"
+   },
+   "giver": {
+    "en": "Exploration",
+    "zh": "探索"
+   },
+   "summary": {
+    "en": "Trace a broken bridge’s wreckage to Durandal. Use the hillside descent and budget the actual sword pickup.",
+    "zh": "追查断桥残骸寻找 Durandal；从山坡下行，为真正拾剑预留时间。"
+   },
+   "note": {
+    "en": "This is how Durandal actually drops. Not a mystery map pin.",
+    "zh": "Durandal 实际是这么掉的。不是谜之地图钉。"
+   },
+   "source": {
+    "en": "PowerPyx legendary swords / IGN quest table",
+    "zh": "PowerPyx 传奇剑 / IGN 任务表"
+   }
+  },
+  {
+   "slug": "a-bulwark-against-darkness",
+   "name": {
+    "en": "A Bulwark Against Darkness",
+    "zh": "A Bulwark Against Darkness"
+   },
+   "kind": "main",
+   "phase": "any",
+   "cost": 4,
+   "region": {
+    "en": "Arbiter armour",
+    "zh": "Arbiter 护甲"
+   },
+   "giver": {
+    "en": "Arbiter trail",
+    "zh": "Arbiter 线索"
+   },
+   "summary": {
+    "en": "Collect four kinds of material, commission the armour and complete its separate binding ritual.",
+    "zh": "收集四类材料，打造护甲后完成独立的绑定仪式。"
+   },
+   "note": {
+    "en": "Long. Pair with the Mihai sword if you are building a Brencis kit.",
+    "zh": "很长。若在攒打 Brencis 的套，和 Mihai 剑一起排。"
+   },
+   "source": {
+    "en": "PowerPyx legendary armour",
+    "zh": "PowerPyx 传奇护甲"
+   }
+  },
+  {
+   "slug": "the-heart-wants-what-it-wants",
+   "name": {
+    "en": "The Heart Wants What It Wants",
+    "zh": "The Heart Wants What It Wants"
+   },
+   "kind": "side",
+   "phase": "any",
+   "cost": 3,
+   "region": {
+    "en": "Uriash / Ocha",
+    "zh": "Uriash / Ocha"
+   },
+   "giver": {
+    "en": "Ocha and Nora",
+    "zh": "Ocha 和 Nora"
+   },
+   "summary": {
+    "en": "PC Gamer quest list: help Ocha and Nora. Trophy The Outcast: help Ocha find her new destiny.",
+    "zh": "PC Gamer 任务列表：帮 Ocha 和 Nora。奖杯 The Outcast：帮 Ocha 找到新命运。"
+   },
+   "note": {
+    "en": "Not a Laslea morning errand. Budget travel.",
+    "zh": "不是 Laslea 上午跑腿。要算路程。"
+   },
+   "source": {
+    "en": "PC Gamer quest hub / PowerPyx trophies",
+    "zh": "PC Gamer 任务枢纽 / PowerPyx 奖杯"
+   }
+  },
+  {
+   "slug": "tiny-dancer",
+   "name": {
+    "en": "Tiny Dancer",
+    "zh": "Tiny Dancer"
+   },
+   "kind": "side",
+   "phase": "any",
+   "cost": 2,
+   "region": {
+    "en": "Sanzhana",
+    "zh": "Sanzhana"
+   },
+   "giver": {
+    "en": "Sanzhani",
+    "zh": "Sanzhani"
+   },
+   "summary": {
+    "en": "PowerPyx: Coat of Darkened Scales in a chest on the upper floor. Part of The Tsarina's Favourite Human.",
+    "zh": "PowerPyx：楼上箱子里有 Coat of Darkened Scales。算 The Tsarina's Favourite Human。"
+   },
+   "note": {
+    "en": "Sanzhana line. Finish every task they give if you want the trophy.",
+    "zh": "Sanzhana 线。要奖杯就把他们给的差事做完。"
+   },
+   "source": {
+    "en": "PowerPyx legendary chestpieces",
+    "zh": "PowerPyx 传奇胸甲"
+   }
+  }
+ ],
+ "details": {
+  "a-monk-and-a-saint": {
+   "slug": "a-monk-and-a-saint",
+   "spoilerLevel": "steps",
+   "safeSummary": {
+    "en": "Investigate the cathedral, identify the correct grave and recover the missing sword piece.",
+    "zh": "调查教堂、辨认正确墓穴并取得缺失的剑部件。"
+   },
+   "trigger": {
+    "text": {
+     "en": "At night, investigate the boarded well north of Svartrau Cathedral. Anca can also introduce Albertus after the convent investigation.",
+     "zh": "夜间调查 Svartrau 大教堂北侧封板井口；修道院调查后也可由 Anca 引荐 Albertus。"
+    },
+    "sourceIds": [
+     "story:pp-night-terrors",
+     "story:method-monk"
+    ]
+   },
+   "requirements": [
+    {
+     "text": {
+      "en": "Night route: Shadowstep and wall traversal. The Anca/Albertus introduction is an alternative lead, not a mandatory unlock for the well.",
+      "zh": "夜线需要 Shadowstep 和攀墙能力。Anca／Albertus 是另一种线索，不是井口路线的硬性解锁条件。"
+     },
+     "sourceIds": [
+      "story:pp-night-terrors",
+      "story:method-monk"
+     ]
+    }
+   ],
+   "steps": [
+    {
+     "id": "night-terrors",
+     "title": {
+      "en": "Resolve Night Terrors",
+      "zh": "先完成 Night Terrors"
+     },
+     "body": {
+      "en": "Open the well, descend and crouch into the tunnel. Inspect the corpse and the pouch beside it; read the note. Defeat the kobolds and push the Focus-highlighted stone to exit.",
+      "zh": "打开井口、下井并蹲身进入通道。调查尸体及旁边小袋，读信；击败狗头人，推开 Focus 高亮的石头离开。"
+     },
+     "check": {
+      "en": "The journal starts A Monk and a Saint. Night Terrors is a separate one-segment lead.",
+      "zh": "日志出现 A Monk and a Saint；Night Terrors 是独立的一格引导任务。"
+     },
+     "sourceIds": [
+      "story:pp-night-terrors",
+      "story:pp-a-monk-and-a-saint"
+     ]
+    },
+    {
+     "id": "learn-symbol",
+     "title": {
+      "en": "Inspect the fresco",
+      "zh": "调查壁画符号"
+     },
+     "body": {
+      "en": "Climb to the cathedral roof opening at night. Inside, follow the left scaffolding to the last platform and inspect the book/fresco; looking at the painting without the interaction is insufficient.",
+      "zh": "夜间爬到教堂屋顶入口，沿内部左侧脚手架至末端平台，交互调查书本／壁画；只看见画面不算完成调查。"
+     },
+     "check": {
+      "en": "Coen recognizes Mihai’s emblem.",
+      "zh": "Coen 已认出 Mihai 的徽记。"
+     },
+     "sourceIds": [
+      "story:pp-a-monk-and-a-saint"
+     ]
+    },
+    {
+     "id": "open-grave",
+     "title": {
+      "en": "Open the marked grave",
+      "zh": "打开正确墓穴"
+     },
+     "body": {
+      "en": "Return to the five graves north of the cathedral. Inspect the second grave from the right, then descend. In the crypt, take the first left door and investigate the noisy wall.",
+      "zh": "回到教堂北侧五座墓，调查右数第二座后下去；进入地穴左侧第一扇门，调查传出声音的墙。"
+     },
+     "check": {
+      "en": "The wall opens into the encounter room.",
+      "zh": "墙壁打开，出现战斗房间。"
+     },
+     "sourceIds": [
+      "story:pp-a-monk-and-a-saint"
+     ]
+    },
+    {
+     "id": "recover-hilt",
+     "title": {
+      "en": "Recover the broken sword",
+      "zh": "取得断剑"
+     },
+     "body": {
+      "en": "Defeat Mihai. Dodge his attacks from the smoke and use directional defense. Finish his conversation and search the room for Broken Chains and Worn Sheath.",
+      "zh": "击败 Mihai；注意烟雾中的突袭并按方向防御。完成对话，搜查房间里的断链和旧剑鞘。"
+     },
+     "check": {
+      "en": "Broken Sword of St. Mihai is received; the next task is restoration.",
+      "zh": "获得 Broken Sword of St. Mihai，下一目标为修复。"
+     },
+     "sourceIds": [
+      "story:pp-a-monk-and-a-saint",
+      "story:method-monk"
+     ]
+    }
+   ],
+   "success": {
+    "text": {
+     "en": "The broken sword is in your inventory and the smith lead is available. It is only one part of the final weapon.",
+     "zh": "断剑入包并获得铁匠线索；它只是最终武器的一部分。"
+    },
+    "sourceIds": [
+     "story:pp-a-monk-and-a-saint"
+    ]
+   },
+   "branches": [
+    {
+     "text": {
+      "en": "Day alternative: follow Albertus’s clues, help the acolyte for treasury access, inspect the chalice behind its bookcase, then investigate the almshouse for the Caretaker’s Key. Report Radu’s fate to the deacon for library access; read the upstairs book before opening the same grave.",
+      "zh": "白天替代路线：跟进 Albertus 线索，帮助侍祭进入宝库，检查书架后圣杯；调查济贫院取得管理员钥匙。向执事汇报 Radu 的遭遇以进入图书馆，阅读楼上书籍后打开同一座墓。"
+     },
+     "sourceIds": [
+      "story:method-monk"
+     ]
+    }
+   ],
+   "recovery": [
+    {
+     "text": {
+      "en": "If the grave is not interactive, recheck both the burial clue and inspected emblem. If the fight is too hard, keep the crypt save and improve equipment before returning; a source’s level recommendation is not an unlock requirement.",
+      "zh": "墓穴不能交互时，核对埋葬线索和徽记是否都已调查。战斗过难可保留地穴前存档、改善装备后再来；攻略推荐等级不是解锁条件。"
+     },
+     "sourceIds": [
+      "story:pp-a-monk-and-a-saint",
+      "story:method-monk"
+     ]
+    }
+   ],
+   "rewards": [
+    {
+     "label": {
+      "en": "Broken Sword of St. Mihai; 1,000 XP; 1 skill point",
+      "zh": "圣米哈伊断剑；1,000 XP；1 技能点"
+     },
+     "condition": {
+      "en": "After the crypt encounter.",
+      "zh": "完成地穴遭遇后。"
+     },
+     "sourceIds": [
+      "story:pp-a-monk-and-a-saint"
+     ]
+    },
+    {
+     "label": {
+      "en": "Continue to Forge It Anew",
+      "zh": "继续 Forge It Anew"
+     },
+     "entity": {
+      "kind": "quest",
+      "slug": "forge-it-anew"
+     },
+     "condition": {
+      "en": "Collect the other parts before the smith can finish.",
+      "zh": "仍需收齐其他部件。"
+     },
+     "sourceIds": [
+      "story:pp-forge-it-anew"
+     ]
+    }
+   ],
+   "planning": {
+    "scope": "campaign",
+    "phase": "any",
+    "cost": {
+     "kind": "unknown"
+    },
+    "prerequisites": [],
+    "excludes": [],
+    "completeness": "partial",
+    "sourceIds": [
+     "story:pp-a-monk-and-a-saint",
+     "story:pp-night-terrors",
+     "story:method-monk"
+    ]
+   },
+   "planningNotes": [
+    {
+     "text": {
+      "en": "PowerPyx documents 1 segment for the crypt quest, plus 1 for Night Terrors. The longer daytime investigation has additional actions; no verified common total. The old 4-segment estimate is not a universal cost.",
+      "zh": "PowerPyx 记地穴任务 1 格，Night Terrors 另 1 格；白天调查含额外行动，没有统一核实总价。旧数据 4 格不能作通用成本。"
+     },
+     "sourceIds": [
+      "story:pp-a-monk-and-a-saint",
+      "story:pp-night-terrors",
+      "story:method-monk"
+     ]
+    }
+   ],
+   "budget": {
+    "components": [
+     {
+      "id": "night-lead",
+      "cost": {
+       "kind": "exact",
+       "segments": 1
+      },
+      "condition": {
+       "en": "Night Terrors only.",
+       "zh": "仅 Night Terrors。"
+      },
+      "sourceIds": [
+       "story:pp-night-terrors"
+      ]
+     },
+     {
+      "id": "night-crypt",
+      "cost": {
+       "kind": "exact",
+       "segments": 1
+      },
+      "condition": {
+       "en": "Crypt route after the night lead.",
+       "zh": "夜间引导后的地穴路线。"
+      },
+      "sourceIds": [
+       "story:pp-a-monk-and-a-saint"
+      ]
+     }
+    ]
+   },
+   "mapLinks": [
+    {
+     "markerId": "783490424028a3b11efb7c9b303ac7f8",
+     "layer": "places",
+     "category": "towers",
+     "label": {
+      "en": "Cathedral Tower",
+      "zh": "大教堂塔楼"
+     },
+     "purpose": {
+      "en": "Cathedral landmark; the well is in the north courtyard.",
+      "zh": "教堂地标；井位于北庭院。"
+     },
+     "condition": {
+      "en": "Night roof route. This is not a pin on the grave.",
+      "zh": "夜间屋顶路线；此点不定位墓穴。"
+     },
+     "sourceIds": [
+      "story:pp-night-terrors",
+      "story:pp-a-monk-and-a-saint"
+     ]
+    }
+   ],
+   "relatedQuests": [
+    "echoes-of-silenced-bells",
+    "forge-it-anew"
+   ],
+   "sourceIds": [
+    "story:pp-night-terrors",
+    "story:pp-a-monk-and-a-saint",
+    "story:method-monk",
+    "story:pp-forge-it-anew"
+   ]
+  },
+  "forge-it-anew": {
+   "slug": "forge-it-anew",
+   "spoilerLevel": "steps",
+   "safeSummary": {
+    "en": "Recover three shards and a broken sword, then restore and temper the weapon in two distinct stages.",
+    "zh": "找齐三块碎片与断剑，分别完成修复和淬炼。"
+   },
+   "trigger": {
+    "text": {
+     "en": "Find any sword piece after the prologue. Shard exploration can precede the cathedral quest.",
+     "zh": "序章后发现任意剑部件即可开始；可以先搜碎片再调查教堂。"
+    },
+    "sourceIds": [
+     "story:pp-forge-it-anew",
+     "story:method-shards"
+    ]
+   },
+   "requirements": [
+    {
+     "text": {
+      "en": "The smith needs all three shards and the Broken Sword of St. Mihai. A Monk and a Saint is required for that item, not for starting shard collection.",
+      "zh": "铁匠需要三块碎片和圣米哈伊断剑。A Monk and a Saint 是取得该物品的条件，不是开始搜碎片的前置。"
+     },
+     "sourceIds": [
+      "story:pp-forge-it-anew"
+     ]
+    }
+   ],
+   "steps": [
+    {
+     "id": "do-not-disturb",
+     "title": {
+      "en": "Do Not Disturb — first shard",
+      "zh": "Do Not Disturb：第一碎片"
+     },
+     "body": {
+      "en": "Near Upper Maragir Wealds, follow the campsite’s Focus trail into the kobold cave. Clear the enemies, inspect the broken altar/cross and take the shard. Examine the wall map for the other locations.",
+      "zh": "从 Upper Maragir Wealds 附近营地的 Focus 足迹进入狗头人洞，清敌后调查破损祭坛／石十字架取碎片，再查看墙上地图获得其他地点。"
+     },
+     "check": {
+      "en": "First shard collected; pickup costs 3 segments.",
+      "zh": "第一碎片入包；取件花 3 格。"
+     },
+     "sourceIds": [
+      "story:pp-forge-it-anew",
+      "story:method-shards"
+     ]
+    },
+    {
+     "id": "hostile-takeover",
+     "title": {
+      "en": "Hostile Takeover — guarded nest",
+      "zh": "Hostile Takeover：被占的巢穴"
+     },
+     "body": {
+      "en": "From Giant’s Pawns, approach the cave southwest toward Shrike’s Crag. Enter below the white X. Defeat Munch-Munch, avoiding poison hits, then search the largest nest.",
+      "zh": "从 Giant’s Pawns 向西南、Shrike’s Crag 方向找到白色 X 下的洞口。击败 Munch-Munch，躲避带毒攻击，再搜最大的巢。"
+     },
+     "check": {
+      "en": "Second shard collected; searching the nest costs 3 segments.",
+      "zh": "第二碎片入包；搜巢花 3 格。"
+     },
+     "sourceIds": [
+      "story:method-shards",
+      "story:pp-forge-it-anew"
+     ]
+    },
+    {
+     "id": "executive-order",
+     "title": {
+      "en": "Executive Order — follow the relocation",
+      "zh": "Executive Order：追查转移地点"
+     },
+     "body": {
+      "en": "Inspect bodies and the painting in the cave southeast of Crossroads Inn. Follow the updated marker to Xanthe’s camp, defeat the guards and search the small container in the main tent.",
+      "zh": "调查 Crossroads Inn 东南洞穴的尸体和壁画；按更新标记去 Xanthe 营地，击败守卫，搜主帐篷内的小容器。"
+     },
+     "check": {
+      "en": "Third shard collected. The empty cave alone does not finish this branch.",
+      "zh": "第三碎片入包；只调查空洞穴不算完成该分支。"
+     },
+     "sourceIds": [
+      "story:pp-forge-it-anew",
+      "story:method-shards"
+     ]
+    },
+    {
+     "id": "bring-parts",
+     "title": {
+      "en": "Deliver the four parts",
+      "zh": "交付四件部件"
+     },
+     "body": {
+      "en": "Finish the cathedral route for the broken sword, then visit Nareh beside Uriashi Hermitage. Hand over the broken sword and all three shards.",
+      "zh": "完成教堂路线取得断剑，再去 Uriashi Hermitage 旁找 Nareh，交付断剑及三块碎片。"
+     },
+     "check": {
+      "en": "Restored Sword of St. Mihai is received; purple rarity is an intermediate stage.",
+      "zh": "得到修复后的圣剑；紫色品质是中间阶段。"
+     },
+     "sourceIds": [
+      "story:pp-forge-it-anew"
+     ]
+    },
+    {
+     "id": "temper",
+     "title": {
+      "en": "Cut the vines and complete the trial",
+      "zh": "斩藤并完成试炼"
+     },
+     "body": {
+      "en": "Go uphill behind the hermitage. Use the restored sword on the corrupted vines, clear the ruins and activate the red orb. Survive Echoing Anger’s waves and return to the orb.",
+      "zh": "走隐居所后方上坡，用修复圣剑斩断腐化藤蔓，清理遗迹后启动红球。撑过 Echoing Anger 的多波敌人，再回红球交互。"
+     },
+     "check": {
+      "en": "The weapon becomes Imbued Sword of St. Mihai.",
+      "zh": "武器变为 Imbued Sword of St. Mihai。"
+     },
+     "sourceIds": [
+      "story:method-shards"
+     ]
+    }
+   ],
+   "success": {
+    "text": {
+     "en": "Confirm the imbued legendary sword, not merely the restored purple version.",
+     "zh": "确认获得注能后的传奇圣剑，而非仅有紫色修复版。"
+    },
+    "sourceIds": [
+     "story:pp-forge-it-anew"
+    ]
+   },
+   "branches": [
+    {
+     "text": {
+      "en": "The three named fragments are journal subquests under Forge It Anew. Night Terrors is a separate lead into the crypt; it is not Lacra’s The Night of Horrors.",
+      "zh": "三个碎片名称是 Forge It Anew 下的日志子任务；Night Terrors 是进入地穴的独立引导，不是 Lacra 的 The Night of Horrors。"
+     },
+     "sourceIds": [
+      "story:pp-forge-it-anew",
+      "story:pp-night-terrors"
+     ]
+    }
+   ],
+   "recovery": [
+    {
+     "text": {
+      "en": "No shard in Executive Order’s cave: read its clues and follow the camp update. No final upgrade: check the inventory for missing parts, then revisit the orb after the waves.",
+      "zh": "Executive Order 洞里没有碎片：读线索后跟进营地。未变传奇：查库存和交件记录，再确认试炼后已返回红球。"
+     },
+     "sourceIds": [
+      "story:pp-forge-it-anew",
+      "story:method-shards"
+     ]
+    }
+   ],
+   "rewards": [
+    {
+     "label": {
+      "en": "Imbued Sword of St. Mihai",
+      "zh": "Imbued Sword of St. Mihai"
+     },
+     "entity": {
+      "kind": "encyclopedia",
+      "slug": "weapons-imbued-sword-of-st-mihai"
+     },
+     "condition": {
+      "en": "After tempering; Arbiter’s Blade achievement.",
+      "zh": "淬炼结束；Arbiter’s Blade 成就。"
+     },
+     "sourceIds": [
+      "story:pp-forge-it-anew"
+     ]
+    }
+   ],
+   "planning": {
+    "scope": "campaign",
+    "phase": "any",
+    "cost": {
+     "kind": "exact",
+     "segments": 14
+    },
+    "prerequisites": [],
+    "excludes": [],
+    "completeness": "partial",
+    "sourceIds": [
+     "story:pp-forge-it-anew"
+    ]
+   },
+   "planningNotes": [
+    {
+     "text": {
+      "en": "14 is the full night-route chain: shards 9 + Night Terrors 1 + A Monk and a Saint 1 + ritual 3. It includes the cathedral quest; do not add that quest’s cost again. Daytime alternatives and prior pickups change the remaining budget. The old 4 is incomplete.",
+      "zh": "14 格是完整夜线路线：碎片 9＋Night Terrors 1＋A Monk and a Saint 1＋仪式 3。已包含教堂任务，不应再次相加；白天替代路线或已收部件会改变剩余预算。旧 4 格不完整。"
+     },
+     "sourceIds": [
+      "story:pp-forge-it-anew"
+     ]
+    }
+   ],
+   "budget": {
+    "includesQuestSlugs": [
+     "a-monk-and-a-saint"
+    ],
+    "components": [
+     {
+      "id": "shards",
+      "cost": {
+       "kind": "exact",
+       "segments": 9
+      },
+      "condition": {
+       "en": "All three shard pickups.",
+       "zh": "三次碎片拾取合计。"
+      },
+      "sourceIds": [
+       "story:pp-forge-it-anew"
+      ]
+     },
+     {
+      "id": "hilt",
+      "cost": {
+       "kind": "exact",
+       "segments": 2
+      },
+      "condition": {
+       "en": "Night Terrors and cathedral crypt together.",
+       "zh": "Night Terrors 与教堂地穴合计。"
+      },
+      "sourceIds": [
+       "story:pp-forge-it-anew"
+      ]
+     },
+     {
+      "id": "ritual",
+      "cost": {
+       "kind": "exact",
+       "segments": 3
+      },
+      "condition": {
+       "en": "Final tempering only.",
+       "zh": "仅最终淬炼。"
+      },
+      "sourceIds": [
+       "story:pp-forge-it-anew"
+      ]
+     }
+    ]
+   },
+   "conditions": [
+    {
+     "id": "broken-sword-required",
+     "kind": "completion-item",
+     "questSlug": "a-monk-and-a-saint",
+     "text": {
+      "en": "Broken Sword required at hand-in; shard collection can start earlier.",
+      "zh": "交件需要断剑；搜集碎片可提前开始。"
+     },
+     "sourceIds": [
+      "story:pp-forge-it-anew"
+     ]
+    }
+   ],
+   "mapLinks": [
+    {
+     "markerId": "e0c304004b5679928e533999cd369be2",
+     "layer": "places",
+     "category": "shrines",
+     "label": {
+      "en": "Uriashi Hermitage",
+      "zh": "Uriashi Hermitage"
+     },
+     "purpose": {
+      "en": "Return point near Nareh; follow the smith objective from the shrine.",
+      "zh": "Nareh 附近的返回点；到神龛后跟随铁匠目标。"
+     },
+     "condition": {
+      "en": "A landmark, not the ritual-room entrance.",
+      "zh": "标记为地标，不是仪式室入口。"
+     },
+     "sourceIds": [
+      "story:pp-forge-it-anew"
+     ]
+    }
+   ],
+   "relatedQuests": [
+    "a-monk-and-a-saint",
+    "a-bulwark-against-darkness"
+   ],
+   "sourceIds": [
+    "story:pp-forge-it-anew",
+    "story:method-shards",
+    "story:pp-night-terrors"
+   ]
+  },
+  "a-bulwark-against-darkness": {
+   "slug": "a-bulwark-against-darkness",
+   "spoilerLevel": "steps",
+   "requiredEntities": [
+    {
+     "entity": {
+      "kind": "material",
+      "slug": "lizard-moult"
+     },
+     "condition": {
+      "en": "Search the Tatzelwurm cave; the duel preparation is an optional way to find the area.",
+      "zh": "搜 Tatzelwurm 洞；决斗准备仅是发现该区域的一条可选路线。"
+     },
+     "sourceIds": [
+      "story:method-armor",
+      "story:pcg-armor"
+     ]
+    },
+    {
+     "entity": {
+      "kind": "material",
+      "slug": "relic-of-a-saint"
+     },
+     "condition": {
+      "en": "One accepted saint relic; preserve the chosen item instead of trading it away.",
+      "zh": "保留一件可用圣者遗物，避免把所选材料交出。"
+     },
+     "sourceIds": [
+      "story:pp-a-bulwark-against-darkness",
+      "story:pcg-armor"
+     ]
+    },
+    {
+     "entity": {
+      "kind": "material",
+      "slug": "quicksilver"
+     },
+     "condition": {
+      "en": "Table in the tower after Home Sweet Home escape.",
+      "zh": "Home Sweet Home 逃出后搜塔顶桌子。"
+     },
+     "sourceIds": [
+      "story:pp-a-bulwark-against-darkness"
+     ]
+    },
+    {
+     "entity": {
+      "kind": "material",
+      "slug": "silk-threads"
+     },
+     "condition": {
+      "en": "Cave search or an unlocked Sanzhani merchant; price varies between reports.",
+      "zh": "搜洞或找已解锁 Sanzhani 商人；来源报价不同。"
+     },
+     "sourceIds": [
+      "story:pp-a-bulwark-against-darkness",
+      "story:method-armor"
+     ]
+    }
+   ],
+   "safeSummary": {
+    "en": "Collect four kinds of material, commission the armour and complete its separate binding ritual.",
+    "zh": "收集四类材料，打造护甲后完成独立的绑定仪式。"
+   },
+   "trigger": {
+    "text": {
+     "en": "A courier can bring the letter after Infamy rank 4. Read both the letter and the component list in Books & Notes. Materials can be collected earlier.",
+     "zh": "恶名 4 级后可能遇到送信人；在书信栏阅读来信和材料清单。材料可以提前收集。"
+    },
+    "sourceIds": [
+     "story:pp-a-bulwark-against-darkness"
+    ]
+   },
+   "requirements": [
+    {
+     "text": {
+      "en": "Nareh needs lizard moult, a saint’s relic, quicksilver and silk threads. The courier’s exact arrival time is not fixed. A prior sword completion is a route observation, not a verified universal requirement.",
+      "zh": "Nareh 需要蜥蜴蜕皮、圣物、水银、丝线。送信人的到达时点不固定；先完成圣剑只是部分路线的经历，并非已核实的通用前置。"
+     },
+     "sourceIds": [
+      "story:pp-a-bulwark-against-darkness",
+      "story:pcg-armor"
+     ]
+    }
+   ],
+   "steps": [
+    {
+     "id": "meet-smith",
+     "title": {
+      "en": "Visit Nareh",
+      "zh": "先见 Nareh"
+     },
+     "body": {
+      "en": "Travel to Uriashi Hermitage. Discuss the armour and your intention to confront Brencis, then check which materials she still needs.",
+      "zh": "到 Uriashi Hermitage 与 Nareh 讨论护甲和对抗 Brencis 的打算，确认尚缺哪些材料。"
+     },
+     "check": {
+      "en": "Smith and return shrine located.",
+      "zh": "已找到铁匠和返程神龛。"
+     },
+     "sourceIds": [
+      "story:method-armor"
+     ]
+    },
+    {
+     "id": "lizard-moult",
+     "title": {
+      "en": "Search the lizard lair",
+      "zh": "搜蜥蜴巢穴"
+     },
+     "body": {
+      "en": "Go east of Muddy Trail and south of the Witchcraft vendor in Briar Sloughs. Enter the narrow cave, defeat its Tatzelwurms and search the rear floor for the moult.",
+      "zh": "从 Briar Sloughs 的 Muddy Trail 向东、巫术商人以南找到狭窄洞穴。击败 Tatzelwurm 后搜洞底地面取蜕皮。"
+     },
+     "check": {
+      "en": "Moult is in quest items; completing an Ambrus objective alone is insufficient.",
+      "zh": "任务物品中有蜕皮；只完成 Ambrus 相关目标不等于已拾取。"
+     },
+     "sourceIds": [
+      "story:pcg-armor"
+     ]
+    },
+    {
+     "id": "saints-relic",
+     "title": {
+      "en": "Preserve an accepted relic",
+      "zh": "保留可用圣物"
+     },
+     "body": {
+      "en": "During Echoes of Silenced Bells, search the body below the west courtyard ladder for Saint’s Tibia. Check Nareh’s accepted-item dialogue before handing over an equipped relic instead.",
+      "zh": "在 Echoes of Silenced Bells 中搜西庭院梯下尸体的圣者胫骨。交付正在佩戴的圣物之前，先检查 Nareh 对话接受哪些物品。"
+     },
+     "check": {
+      "en": "Keep one accepted relic for the hand-in.",
+      "zh": "至少保留一件铁匠接受的圣物。"
+     },
+     "sourceIds": [
+      "story:pcg-armor",
+      "story:method-armor"
+     ]
+    },
+    {
+     "id": "quicksilver",
+     "title": {
+      "en": "Return upstairs after Home Sweet Home",
+      "zh": "完成 Home Sweet Home 后重返楼上"
+     },
+     "body": {
+      "en": "At Silts Tower, complete the escape path through the upper door. Once back in the tower, climb again to the original top room and inspect its table for the flask.",
+      "zh": "在 Silts Tower 顶层门进入任务，完成逃出路线。回到塔内后再次上到原顶层房间，检查桌上水银瓶。"
+     },
+     "check": {
+      "en": "Quicksilver is collected after the dream, not awarded on entering it.",
+      "zh": "水银在逃出后拾取，不是入梦奖励。"
+     },
+     "sourceIds": [
+      "story:pp-a-bulwark-against-darkness"
+     ]
+    },
+    {
+     "id": "silk-threads",
+     "title": {
+      "en": "Choose a silk supply",
+      "zh": "选择丝线来源"
+     },
+     "body": {
+      "en": "For the cave route, follow Come Hither near Vedera Shallows: speak to the hovering Sanzhani, descend, clear the Murohn and search the burrow. Alternatively, finish Pearly and Precious and inspect the unlocked merchant’s stock.",
+      "zh": "洞穴路线：在 Vedera Shallows 附近跟进 Come Hither，与悬浮的 Sanzhani 对话，下洞击败 Murohn 后搜巢穴。也可完成 Pearly and Precious，查看解锁商人的货物。"
+     },
+     "check": {
+      "en": "Silk Threads received. Check your own price: sources report 5,000, about 6,000, or 6,500.",
+      "zh": "获得 Silk Threads。以存档实际售价为准：来源分别记 5,000、约 6,000、6,500。"
+     },
+     "sourceIds": [
+      "story:method-armor",
+      "story:pcg-armor",
+      "story:pp-a-bulwark-against-darkness"
+     ]
+    },
+    {
+     "id": "bind-armor",
+     "title": {
+      "en": "Craft, then bind the set",
+      "zh": "先打造，再绑定套装"
+     },
+     "body": {
+      "en": "Return all four materials to Nareh. Once all crafted pieces are ready, accept the binding ritual. Defeat the wolves and Ursine Apparition.",
+      "zh": "向 Nareh 交付四类材料；各部件打造完成后接受绑定仪式，击败狼群和 Ursine Apparition。"
+     },
+     "check": {
+      "en": "All four enhanced pieces are received, with Arbiter’s Regalia.",
+      "zh": "获得四件强化护甲及 Arbiter’s Regalia。"
+     },
+     "sourceIds": [
+      "story:method-armor",
+      "story:pp-a-bulwark-against-darkness"
+     ]
+    }
+   ],
+   "success": {
+    "text": {
+     "en": "Check every crafted slot for its enhanced form. A purple piece means the set’s binding is unfinished.",
+     "zh": "逐件检查强化形态；仍为紫色说明套装绑定尚未完成。"
+    },
+    "sourceIds": [
+     "story:method-armor"
+    ]
+   },
+   "branches": [
+    {
+     "text": {
+      "en": "If a relic was given to the convent soldiers, use another accepted relic. PowerPyx documents Relic of St. Dasius at Howling Keep during The Cycle of Love; Method and PC Gamer also document Saint’s Tibia. Preserve useful jewellery when an accepted quest item is available.",
+      "zh": "若已把圣物给修道院士兵，改用其他可接受圣物。PowerPyx 记录 The Cycle of Love 期间 Howling Keep 的圣达修斯圣物；Method 与 PC Gamer 还记录圣者胫骨。有可用任务物品时，可保留有用饰品。"
+     },
+     "sourceIds": [
+      "story:pp-a-bulwark-against-darkness",
+      "story:method-armor",
+      "story:pcg-armor"
+     ]
+    }
+   ],
+   "recovery": [
+    {
+     "text": {
+      "en": "No courier: check Infamy, unread letters and existing armour objectives. No quicksilver: return to the upper room after escaping. A partial set: compare the material list against handovers, not against the sword ritual.",
+      "zh": "未遇信使：检查恶名、未读信件和现有护甲目标。没水银：逃出后回顶层搜。套装不齐：逐项对照材料交付，圣剑仪式不算护甲仪式。"
+     },
+     "sourceIds": [
+      "story:pp-a-bulwark-against-darkness"
+     ]
+    }
+   ],
+   "rewards": [
+    {
+     "label": {
+      "en": "Enhanced Arbiter armour set",
+      "zh": "强化仲裁者套装"
+     },
+     "entity": {
+      "kind": "encyclopedia",
+      "slug": "equipment-armour-of-the-arbiter"
+     },
+     "condition": {
+      "en": "Four enhanced pieces after the binding ritual; linked record describes the armour family.",
+      "zh": "绑定后获得四件强化部件；链接为该护甲系列记录。"
+     },
+     "sourceIds": [
+      "story:pp-a-bulwark-against-darkness"
+     ]
+    }
+   ],
+   "planning": {
+    "scope": "campaign",
+    "phase": "unknown",
+    "cost": {
+     "kind": "unknown"
+    },
+    "prerequisites": [],
+    "excludes": [],
+    "completeness": "partial",
+    "sourceIds": [
+     "story:pp-a-bulwark-against-darkness",
+     "story:method-armor"
+    ]
+   },
+   "planningNotes": [
+    {
+     "text": {
+      "en": "5 segments covers crafting/binding only, plus the material routes. Total unknown: relic and silk alternatives vary, and Home Sweet Home may already be complete. Neither Echoes nor Forge is a universal prerequisite.",
+      "zh": "5 格仅覆盖打造／绑定，还需加材料路线。总成本未知：圣物、丝线来源不同，Home Sweet Home 也可能早已完成。Echoes 和 Forge 都不能被写成通用硬前置。"
+     },
+     "sourceIds": [
+      "story:pp-a-bulwark-against-darkness"
+     ]
+    }
+   ],
+   "budget": {
+    "components": [
+     {
+      "id": "craft-and-bind",
+      "cost": {
+       "kind": "exact",
+       "segments": 5
+      },
+      "condition": {
+       "en": "Excludes acquisition of all four materials.",
+       "zh": "不含四种材料的获取。"
+      },
+      "sourceIds": [
+       "story:pp-a-bulwark-against-darkness"
+      ]
+     },
+     {
+      "id": "materials",
+      "cost": {
+       "kind": "unknown"
+      },
+      "condition": {
+       "en": "Depends on chosen sources and inventory.",
+       "zh": "取决于选择的来源和已有库存。"
+      },
+      "sourceIds": [
+       "story:pp-a-bulwark-against-darkness",
+       "story:method-armor"
+      ]
+     }
+    ]
+   },
+   "conditions": [
+    {
+     "id": "courier",
+     "kind": "world-state",
+     "text": {
+      "en": "Courier route: Infamy rank 4; letter arrival is not tied to a verified day.",
+      "zh": "信使路线：恶名 4 级；没有已核实的固定送信日。"
+     },
+     "sourceIds": [
+      "story:pp-a-bulwark-against-darkness"
+     ]
+    }
+   ],
+   "mapLinks": [
+    {
+     "markerId": "e0c304004b5679928e533999cd369be2",
+     "layer": "places",
+     "category": "shrines",
+     "label": {
+      "en": "Uriashi Hermitage",
+      "zh": "Uriashi Hermitage"
+     },
+     "purpose": {
+      "en": "Return point near Nareh; follow the smith objective from the shrine.",
+      "zh": "Nareh 附近的返回点；到神龛后跟随铁匠目标。"
+     },
+     "condition": {
+      "en": "A landmark, not the ritual-room entrance.",
+      "zh": "标记为地标，不是仪式室入口。"
+     },
+     "sourceIds": [
+      "story:pp-a-bulwark-against-darkness"
+     ]
+    }
+   ],
+   "relatedQuests": [
+    "echoes-of-silenced-bells",
+    "home-sweet-home",
+    "the-bittersweet-toast",
+    "the-cycle-of-love"
+   ],
+   "sourceIds": [
+    "story:pp-a-bulwark-against-darkness",
+    "story:method-armor",
+    "story:pcg-armor"
+   ]
+  },
+  "home-sweet-home": {
+   "slug": "home-sweet-home",
+   "spoilerLevel": "steps",
+   "safeSummary": {
+    "en": "Investigate the upper room in Silts Tower. Keep a save outside before committing to its four-segment encounter.",
+    "zh": "调查 Silts Tower 顶层房间；接受四格遭遇前保留塔外存档。"
+   },
+   "trigger": {
+    "text": {
+     "en": "Enter Silts Tower and open the top-floor door. This also counts as Xanthe’s Gargoyle Manufacture activity.",
+     "zh": "进入 Silts Tower，打开顶层门；它也属于 Xanthe 的 Gargoyle Manufacture 活动。"
+    },
+    "sourceIds": [
+     "story:pp-home-sweet-home"
+    ]
+   },
+   "requirements": [
+    {
+     "text": {
+      "en": "No companion quest is required for the door. Prepare human-form healing and Witchcraft before entering; your vampire combat kit is unavailable in the early dream fights.",
+      "zh": "进入门内不要求同伴任务。提前准备人类治疗和巫术；前段梦中战斗无法使用吸血鬼战斗能力。"
+     },
+     "sourceIds": [
+      "story:pp-home-sweet-home"
+     ]
+    }
+   ],
+   "steps": [
+    {
+     "id": "upper-door",
+     "title": {
+      "en": "Keep an outside save",
+      "zh": "保留外部存档"
+     },
+     "body": {
+      "en": "Climb through the tower interior. Save before opening the upper door and accepting the 4-segment prompt. Speak to the family in the house; chopping wood is optional.",
+      "zh": "沿塔内楼梯上行，开顶层门并接受 4 格提示前存档。进屋与家人谈话；劈柴可跳过。"
+     },
+     "check": {
+      "en": "The house encounter begins.",
+      "zh": "进入屋中遭遇。"
+     },
+     "sourceIds": [
+      "story:pp-home-sweet-home"
+     ]
+    },
+    {
+     "id": "first-loop",
+     "title": {
+      "en": "Complete one loop",
+      "zh": "先走完一轮"
+     },
+     "body": {
+      "en": "Defeat both groups of specters, then Keeper of Nightmares. Search containers with Focus for food. Burning Blood can bring the flying boss down.",
+      "zh": "击败两组幽影，再战 Keeper of Nightmares。用 Focus 搜容器取食物；Burning Blood 可使飞行敌人落地。"
+     },
+     "check": {
+      "en": "You return to the house; this repetition is intentional.",
+      "zh": "返回同一间屋子；循环是任务机制。"
+     },
+     "sourceIds": [
+      "story:pp-home-sweet-home"
+     ]
+    },
+    {
+     "id": "well",
+     "title": {
+      "en": "Investigate the well on the next loop",
+      "zh": "下一轮调查井口"
+     },
+     "body": {
+      "en": "On the second loop, reach the second enemy group and inspect the well with Focus. Follow the voice, enter the cave and use the portal at its end.",
+      "zh": "第二轮到第二组敌人处，用 Focus 调查井；追随声音进入洞穴，穿过尽头传送门。"
+     },
+     "check": {
+      "en": "You reach the church memory instead of repeating the boss.",
+      "zh": "进入教堂记忆，而非再次打同一个 Boss。"
+     },
+     "sourceIds": [
+      "story:pcg-home",
+      "story:pp-home-sweet-home"
+     ]
+    },
+    {
+     "id": "sermon",
+     "title": {
+      "en": "Restore the sermon sequence",
+      "zh": "还原讲道顺序"
+     },
+     "body": {
+      "en": "Inspect Alin in the coffin, Esme on the right, then young Coen on the left. Go through the unlocked church door.",
+      "zh": "依次调查棺中的 Alin、右边的 Esme、左边年幼的 Coen，再走打开的教堂门。"
+     },
+     "check": {
+      "en": "The route continues to the meadow.",
+      "zh": "道路通向草地。"
+     },
+     "sourceIds": [
+      "story:pcg-home"
+     ]
+    },
+    {
+     "id": "escape-and-loot",
+     "title": {
+      "en": "Finish the escape and revisit the study",
+      "zh": "逃出并回书房搜查"
+     },
+     "body": {
+      "en": "Inspect the red stump, Clawride to the river and finish the conversation. Back in the tower, defeat the attacker and loot the ring. Return upstairs for Quicksilver on the table.",
+      "zh": "调查红树桩，Clawride 下到河边完成对话。回到塔中击败袭击者取戒指，再上楼取桌上的水银。"
+     },
+     "check": {
+      "en": "The open world is available again; verify each pickup separately.",
+      "zh": "可再次探索开放世界；戒指和水银分别确认拾取。"
+     },
+     "sourceIds": [
+      "story:pp-home-sweet-home",
+      "story:pp-a-bulwark-against-darkness"
+     ]
+    }
+   ],
+   "success": {
+    "text": {
+     "en": "Escape to the real tower and finish the attacker encounter. Reaching another house loop is not completion.",
+     "zh": "逃回现实塔楼并完成袭击者遭遇；再次回到循环房屋不算完成。"
+    },
+    "sourceIds": [
+     "story:pp-home-sweet-home"
+    ]
+   },
+   "branches": [
+    {
+     "text": {
+      "en": "For Together Forever, defeat the boss four times and talk to the family at the beginning of loop five. This ends the story on that branch. Keep or reload a save before the fourth victory to use the well and resume the world.",
+      "zh": "若要 Together Forever，击败 Boss 四次，在第五轮开始与家人对话。该分支会进入结局。保留或读取第四次胜利前存档，才可经井回到开放世界。"
+     },
+     "sourceIds": [
+      "story:pp-home-sweet-home"
+     ],
+     "spoiler": "all"
+    }
+   ],
+   "recovery": [
+    {
+     "text": {
+      "en": "The well works during loops two through four. If combat is overwhelming, reload the outside save. Once escaped, the quest cannot simply be replayed for the other branch.",
+      "zh": "井口在第二至第四轮可调查。战斗过难就读门外存档；逃出后不能直接重开任务测试另一分支。"
+     },
+     "sourceIds": [
+      "story:pp-home-sweet-home"
+     ]
+    }
+   ],
+   "rewards": [
+    {
+     "label": {
+      "en": "Astrologer’s Ring",
+      "zh": "Astrologer’s Ring"
+     },
+     "condition": {
+      "en": "Loot the enemy after escaping.",
+      "zh": "逃出后搜敌人。"
+     },
+     "sourceIds": [
+      "story:pp-home-sweet-home"
+     ]
+    },
+    {
+     "label": {
+      "en": "Quicksilver",
+      "zh": "水银"
+     },
+     "entity": {
+      "kind": "material",
+      "slug": "quicksilver"
+     },
+     "condition": {
+      "en": "Separate table pickup in the reopened top room.",
+      "zh": "重新进入顶层房间后单独搜桌。"
+     },
+     "sourceIds": [
+      "story:pp-a-bulwark-against-darkness"
+     ]
+    }
+   ],
+   "planning": {
+    "scope": "campaign",
+    "phase": "any",
+    "cost": {
+     "kind": "exact",
+     "segments": 4
+    },
+    "prerequisites": [],
+    "excludes": [],
+    "completeness": "verified",
+    "sourceIds": [
+     "story:pp-home-sweet-home"
+    ]
+   },
+   "planningNotes": [
+    {
+     "text": {
+      "en": "The upper-door commitment is 4 segments, replacing the old estimate of 3. The loops are internal stages of this commitment, not new four-segment jobs.",
+      "zh": "顶层门承诺为 4 格，纠正旧 3 格估计。循环是该遭遇内部阶段，不是每轮新收 4 格。"
+     },
+     "sourceIds": [
+      "story:pp-home-sweet-home"
+     ]
+    }
+   ],
+   "mapLinks": [
+    {
+     "markerId": "705eb6784365a2b9e36733a006ab996b",
+     "layer": "places",
+     "category": "towers",
+     "label": {
+      "en": "Silts Tower",
+      "zh": "Silts Tower"
+     },
+     "purpose": {
+      "en": "Tower entrance landmark, also called Aurelius’s Tower in guides.",
+      "zh": "塔楼入口地标；攻略也称 Aurelius’s Tower。"
+     },
+     "condition": {
+      "en": "Use the interior stairs to the upper door.",
+      "zh": "沿塔内楼梯前往顶层门。"
+     },
+     "sourceIds": [
+      "story:pp-home-sweet-home",
+      "story:pcg-home"
+     ]
+    }
+   ],
+   "relatedQuests": [
+    "a-bulwark-against-darkness"
+   ],
+   "sourceIds": [
+    "story:pp-home-sweet-home",
+    "story:pcg-home",
+    "story:pp-a-bulwark-against-darkness"
+   ]
+  },
+  "echoes-of-silenced-bells": {
+   "slug": "echoes-of-silenced-bells",
+   "spoilerLevel": "steps",
+   "safeSummary": {
+    "en": "Meet Anca at the inn, open a safe path through the convent and investigate its hidden library.",
+    "zh": "与 Anca 在旅店会合，为她清出修道院通路并调查隐藏图书馆。"
+   },
+   "trigger": {
+    "text": {
+     "en": "After Smoke and Ashes, follow Anca’s lead from Laslea to the old inn near St. Tyna’s Convent.",
+     "zh": "Smoke and Ashes 后，跟进 Anca 从 Laslea 通往 St. Tyna’s Convent 附近旧旅店的线索。"
+    },
+    "sourceIds": [
+     "story:pp-echoes-of-silenced-bells"
+    ]
+   },
+   "requirements": [
+    {
+     "text": {
+      "en": "Finish Smoke and Ashes. Page-Turner and a romance commitment are not listed as required. Keep enough healing for the convent encounter.",
+      "zh": "完成 Smoke and Ashes。来源未把 Page-Turner 或恋爱承诺列为前置；准备足够治疗再进修道院。"
+     },
+     "sourceIds": [
+      "story:pp-echoes-of-silenced-bells"
+     ]
+    }
+   ],
+   "steps": [
+    {
+     "id": "fog-and-refectory",
+     "title": {
+      "en": "Enter with Anca",
+      "zh": "跟 Anca 进院"
+     },
+     "body": {
+      "en": "Meet at the inn and follow through the fog. Open the gates (1 segment), defeat and inspect the first nun, then follow Anca into the refectory. Take the ground-floor map before going upstairs.",
+      "zh": "旅店会合后穿雾，开门花 1 格。击败并调查第一名修女，跟 Anca 进入食堂；上楼前取一楼地图。"
+     },
+     "check": {
+      "en": "From the prioress’s balcony, inspect the courtyard options.",
+      "zh": "在院长室阳台调查庭院各条通路。"
+     },
+     "sourceIds": [
+      "story:pp-echoes-of-silenced-bells"
+     ]
+    },
+    {
+     "id": "keys-and-book",
+     "title": {
+      "en": "Find keys and bell instructions",
+      "zh": "寻找钥匙与钟声说明"
+     },
+     "body": {
+      "en": "Take the key ring from the small north-corner shed near the chapel. In the western dormitory, read Campana Loquitur on the floor, then unlock and climb the bell tower.",
+      "zh": "从礼拜堂旁北角小棚取钥匙串，去西侧宿舍阅读地上的 Campana Loquitur，再开门上钟楼。"
+     },
+     "check": {
+      "en": "The bell menu offers named destinations.",
+      "zh": "钟声菜单可按地点选择信号。"
+     },
+     "sourceIds": [
+      "story:pp-echoes-of-silenced-bells",
+      "story:pcg-echoes"
+     ]
+    },
+    {
+     "id": "clear-passage",
+     "title": {
+      "en": "Clear the courtyard route",
+      "zh": "清出庭院通路"
+     },
+     "body": {
+      "en": "For the direct route, ring the Church signal. For the infirmary route, ring Infirmary, then Church to clear it; this also affects the soldiers. Dormitory alone does not clear the direct path.",
+      "zh": "直接路线敲 Church 信号。医务室路线先敲 Infirmary，再敲 Church 清场；此举也影响屋内士兵。只敲 Dormitory 不会清出直达通路。"
+     },
+     "check": {
+      "en": "Safe passage registers (3 segments); return to Anca and depart for the library (1).",
+      "zh": "通路安全目标完成（3 格）；回报 Anca，再出发去图书馆（1 格）。"
+     },
+     "sourceIds": [
+      "story:pp-echoes-of-silenced-bells",
+      "story:pcg-echoes"
+     ]
+    },
+    {
+     "id": "relic-detour",
+     "title": {
+      "en": "Optional material detour",
+      "zh": "可选材料支路"
+     },
+     "body": {
+      "en": "Before leaving the courtyard, check the body beneath the west ladder for Saint’s Tibia. The chapel relic is a different item; entering its optional investigation adds 1 segment.",
+      "zh": "离开庭院前可搜西侧梯下尸体取圣者胫骨。礼拜堂圣物是另一物品；调查礼拜堂的可选目标另花 1 格。"
+     },
+     "check": {
+      "en": "Keep an accepted relic if planning the Arbiter set.",
+      "zh": "计划做仲裁者套装时保留可用圣物。"
+     },
+     "sourceIds": [
+      "story:pcg-armor",
+      "story:pp-echoes-of-silenced-bells"
+     ]
+    },
+    {
+     "id": "catacombs",
+     "title": {
+      "en": "Follow the hidden passage",
+      "zh": "走隐藏通道"
+     },
+     "body": {
+      "en": "In the library, move the bookcase Anca indicates. Descend, follow the open northwest passage past the initially locked door and inspect the ritual writings. The final double door commits 1 segment.",
+      "zh": "在图书馆推开 Anca 指的书架，下去后走最初锁门旁的西北通路，调查仪式文字；尽头双开门收 1 格。"
+     },
+     "check": {
+      "en": "The final convent encounter starts.",
+      "zh": "进入修道院最终遭遇。"
+     },
+     "sourceIds": [
+      "story:pp-echoes-of-silenced-bells"
+     ]
+    },
+    {
+     "id": "boss-and-return",
+     "title": {
+      "en": "Finish the encounter and choose your return",
+      "zh": "完成遭遇并选择返程"
+     },
+     "body": {
+      "en": "Defeat Leonica and the revived groups between her phases. Finish Anca’s conversation. The optional ritual costs 1; returning immediately for Between the Words costs a separate 2.",
+      "zh": "击败 Leonica 及阶段间复活的敌群，完成 Anca 对话。可选仪式 1 格；立即返店进入 Between the Words 另花 2 格。"
+     },
+     "check": {
+      "en": "The convent quest closes; the inn conversation is the next quest.",
+      "zh": "修道院任务结束；旅店对话属于下一任务。"
+     },
+     "sourceIds": [
+      "story:pp-echoes-of-silenced-bells"
+     ]
+    }
+   ],
+   "success": {
+    "text": {
+     "en": "The library investigation is complete and Anca can continue at the inn. A cleared courtyard without the catacombs is only an intermediate milestone.",
+     "zh": "完成图书馆调查，Anca 可在旅店继续；仅清庭院、不走地下墓道仍是中途阶段。"
+    },
+    "sourceIds": [
+     "story:pp-echoes-of-silenced-bells"
+    ]
+   },
+   "branches": [
+    {
+     "text": {
+      "en": "Keeping the notes allows Anca to finish the cure (+1). Burning them skips it. PC Gamer tested that both choices still allow her later quests and romance; do not encode the notes as a hard romance lock.",
+      "zh": "保留笔记可让 Anca 完成解除诅咒（＋1）；烧毁则跳过。PC Gamer 实测两者均可继续她的任务和感情线，不应把笔记写成恋爱硬锁。"
+     },
+     "sourceIds": [
+      "story:pcg-echoes"
+     ],
+     "spoiler": "all"
+    },
+    {
+     "text": {
+      "en": "The soldiers offer infirmary access for a relic. Giving it away consumes that material option; using the bells provides a different passage.",
+      "zh": "士兵以圣物换医务室通行。交出去会失去这件材料的选择；钟声路线可另开通路。"
+     },
+     "sourceIds": [
+      "story:pp-echoes-of-silenced-bells"
+     ]
+    }
+   ],
+   "recovery": [
+    {
+     "text": {
+      "en": "No bell destinations: read the dormitory book. Anca still blocked: choose Church or clear the infirmary, then report back upstairs. Do not keep fighting endlessly reviving courtyard nuns.",
+      "zh": "钟声无地点选项：读宿舍书。Anca 仍走不了：敲 Church 或清医务室，再上楼汇报。不要反复刷庭院不断复活的修女。"
+     },
+     "sourceIds": [
+      "story:pp-echoes-of-silenced-bells"
+     ]
+    }
+   ],
+   "rewards": [
+    {
+     "label": {
+      "en": "150 XP and the next Anca investigation",
+      "zh": "150 XP 与下一段 Anca 调查"
+     },
+     "entity": {
+      "kind": "quest",
+      "slug": "between-the-words"
+     },
+     "condition": {
+      "en": "Finish the final conversation.",
+      "zh": "完成最终对话。"
+     },
+     "sourceIds": [
+      "story:pp-echoes-of-silenced-bells"
+     ]
+    },
+    {
+     "label": {
+      "en": "A saint’s relic",
+      "zh": "圣物"
+     },
+     "entity": {
+      "kind": "material",
+      "slug": "relic-of-a-saint"
+     },
+     "condition": {
+      "en": "Optional courtyard/chapel pickup; preserve it rather than trade it away.",
+      "zh": "可选庭院／礼拜堂拾取；需要保留而非交出。"
+     },
+     "sourceIds": [
+      "story:pcg-armor"
+     ]
+    }
+   ],
+   "planning": {
+    "scope": "campaign",
+    "phase": "unknown",
+    "cost": {
+     "kind": "range",
+     "min": 6,
+     "max": 8
+    },
+    "prerequisites": [
+     "smoke-and-ashes"
+    ],
+    "excludes": [],
+    "completeness": "partial",
+    "sourceIds": [
+     "story:pp-echoes-of-silenced-bells"
+    ]
+   },
+   "planningNotes": [
+    {
+     "text": {
+      "en": "Core costs: 1 + 3 + 1 + 1 = 6. Chapel and cure each add 1, for 6–8 total. Excludes the 2-segment Between the Words transition. Sources do not verify a universal phase restriction. Old cost 3 is incomplete.",
+      "zh": "核心 1＋3＋1＋1＝6；礼拜堂和解除诅咒各加 1，总计 6–8。不含进入 Between the Words 的 2 格；来源未核实通用昼夜限制。旧 3 格不完整。"
+     },
+     "sourceIds": [
+      "story:pp-echoes-of-silenced-bells"
+     ]
+    }
+   ],
+   "mapLinks": [
+    {
+     "markerId": "objective-ae4ae60141ed8241353af0bb886a2da5",
+     "layer": "objectives",
+     "category": "objectives",
+     "label": {
+      "en": "Meet Anca at the old inn",
+      "zh": "在旧旅店见 Anca"
+     },
+     "purpose": {
+      "en": "Starting rendezvous.",
+      "zh": "起始会合点。"
+     },
+     "condition": {
+      "en": "After her Laslea introduction.",
+      "zh": "收到 Laslea 引导后。"
+     },
+     "sourceIds": [
+      "story:pp-echoes-of-silenced-bells"
+     ]
+    }
+   ],
+   "relatedQuests": [
+    "smoke-and-ashes",
+    "between-the-words",
+    "a-monk-and-a-saint",
+    "a-bulwark-against-darkness"
+   ],
+   "sourceIds": [
+    "story:pp-echoes-of-silenced-bells",
+    "story:pcg-echoes",
+    "story:pcg-armor"
+   ]
+  },
+  "the-cursed-chasm": {
+   "slug": "the-cursed-chasm",
+   "spoilerLevel": "steps",
+   "safeSummary": {
+    "en": "Trace a broken bridge’s wreckage to Durandal. Use the hillside descent and budget the actual sword pickup.",
+    "zh": "追查断桥残骸寻找 Durandal；从山坡下行，为真正拾剑预留时间。"
+   },
+   "trigger": {
+    "text": {
+     "en": "After Smoke and Ashes, approach the broken bridge or its wreck in Briar Sloughs below Greifberg.",
+     "zh": "Smoke and Ashes 后，靠近 Greifberg 下方 Briar Sloughs 的断桥或桥底残骸。"
+    },
+    "sourceIds": [
+     "story:pp-the-cursed-chasm"
+    ]
+   },
+   "requirements": [
+    {
+     "text": {
+      "en": "Complete Smoke and Ashes. The eastern hillside path is usable by day; night movement is an option, not a hard prerequisite.",
+      "zh": "完成 Smoke and Ashes。东侧山坡小路白天也可走；夜间位移是选择，不是硬前置。"
+     },
+     "sourceIds": [
+      "story:pp-the-cursed-chasm"
+     ]
+    }
+   ],
+   "steps": [
+    {
+     "id": "bridge-orders",
+     "title": {
+      "en": "Read the cart’s orders",
+      "zh": "读桥上车辆命令"
+     },
+     "body": {
+      "en": "Inspect the broken cart on the bridge and read Dimitar’s Orders.",
+      "zh": "调查桥上坏车并读 Dimitar’s Orders。"
+     },
+     "check": {
+      "en": "The treasure transport lead is recorded.",
+      "zh": "日志记录运宝线索。"
+     },
+     "sourceIds": [
+      "story:pp-the-cursed-chasm"
+     ]
+    },
+    {
+     "id": "hillside-descent",
+     "title": {
+      "en": "Find the eastern descent",
+      "zh": "找东侧下行路线"
+     },
+     "body": {
+      "en": "Follow the eastern chasm edge northwest until it joins the descending path. Jump the path’s gap and continue toward the wreck below the bridge.",
+      "zh": "沿裂谷东沿往西北找到相接下坡路，跳过小路断口，再走桥下残骸。"
+     },
+     "check": {
+      "en": "You reach the floor by the wreck without jumping off the bridge.",
+      "zh": "沿路抵达残骸旁谷底。"
+     },
+     "sourceIds": [
+      "story:pp-the-cursed-chasm"
+     ]
+    },
+    {
+     "id": "echo-fight",
+     "title": {
+      "en": "Clear the wreck area",
+      "zh": "清理残骸周边"
+     },
+     "body": {
+      "en": "Handle the wolves and arriving Vidmo. Dodge their unblockable frenzy; interrupt Echo when it drains blood to heal. Inspect the skeleton’s Final Report.",
+      "zh": "处理狼群及出现的 Vidmo，躲不可格挡连击；Echo 吸血恢复时打断。调查骸骨并读 Final Report。"
+     },
+     "check": {
+      "en": "The report directs your search to the wagon.",
+      "zh": "报告将搜寻指向马车。"
+     },
+     "sourceIds": [
+      "story:pp-the-cursed-chasm"
+     ]
+    },
+    {
+     "id": "durandal-pickup",
+     "title": {
+      "en": "Search the wagon",
+      "zh": "搜查马车取剑"
+     },
+     "body": {
+      "en": "Use Focus on the broken wagon remains and loot Durandal. This pickup spends 2 segments; nearby caches are separate activities.",
+      "zh": "用 Focus 调查坏马车残骸并取 Durandal。此拾取收 2 格；附近藏品是其他活动。"
+     },
+     "check": {
+      "en": "Durandal is in inventory and The Cursed Chasm completes.",
+      "zh": "Durandal 入包，The Cursed Chasm 完成。"
+     },
+     "sourceIds": [
+      "story:pp-the-cursed-chasm"
+     ]
+    }
+   ],
+   "success": {
+    "text": {
+     "en": "Confirm Durandal and the completed journal entry before climbing out.",
+     "zh": "攀回前确认 Durandal 入包与任务完成记录。"
+    },
+    "sourceIds": [
+     "story:pp-the-cursed-chasm"
+    ]
+   },
+   "branches": [
+    {
+     "text": {
+      "en": "The gold barrel nearby begins Finders Keepers; it is separate from this sword objective.",
+      "zh": "附近金色桶会触发 Finders Keepers；与本次取剑目标分开。"
+     },
+     "sourceIds": [
+      "story:pp-the-cursed-chasm"
+     ]
+    }
+   ],
+   "recovery": [
+    {
+     "text": {
+      "en": "For a failed descent, reload the bridge save and use the hillside path. If combat is too hard, return after upgrades; no mandatory night shortcut or fall immunity is established.",
+      "zh": "下行失败时读断桥前存档改走山坡路。打不过就升级后再来；没有证据支持强制夜间捷径或免坠伤。"
+     },
+     "sourceIds": [
+      "story:pp-the-cursed-chasm"
+     ]
+    }
+   ],
+   "rewards": [
+    {
+     "label": {
+      "en": "Durandal; 100 XP; 1 skill point",
+      "zh": "Durandal；100 XP；1 技能点"
+     },
+     "entity": {
+      "kind": "encyclopedia",
+      "slug": "weapons-durandal"
+     },
+     "condition": {
+      "en": "Sword pickup at the wreck.",
+      "zh": "在残骸拾剑。"
+     },
+     "sourceIds": [
+      "story:pp-the-cursed-chasm"
+     ]
+    }
+   ],
+   "planning": {
+    "scope": "campaign",
+    "phase": "any",
+    "cost": {
+     "kind": "exact",
+     "segments": 2
+    },
+    "prerequisites": [
+     "smoke-and-ashes"
+    ],
+    "excludes": [],
+    "completeness": "verified",
+    "sourceIds": [
+     "story:pp-the-cursed-chasm"
+    ]
+   },
+   "planningNotes": [
+    {
+     "text": {
+      "en": "2 segments at the sword pickup, correcting the old 3. Adjacent silver caches, circles and treasure are not included.",
+      "zh": "取剑时 2 格，纠正旧 3 格；不含旁边银藏品、石环和其他宝藏。"
+     },
+     "sourceIds": [
+      "story:pp-the-cursed-chasm"
+     ]
+    }
+   ],
+   "mapLinks": [
+    {
+     "markerId": "quest-734df27e40a8c8d767e876a2d977850e",
+     "layer": "quests",
+     "category": "quests",
+     "label": {
+      "en": "The Cursed Chasm",
+      "zh": "The Cursed Chasm"
+     },
+     "purpose": {
+      "en": "Broken bridge investigation area.",
+      "zh": "断桥调查区域。"
+     },
+     "condition": {
+      "en": "Follow the eastern descent; the pin does not prescribe a jump.",
+      "zh": "沿东侧山路下行；标记不表示可直接跳下。"
+     },
+     "sourceIds": [
+      "story:pp-the-cursed-chasm"
+     ]
+    }
+   ],
+   "relatedQuests": [
+    "smoke-and-ashes",
+    "forge-it-anew"
+   ],
+   "sourceIds": [
+    "story:pp-the-cursed-chasm"
+   ]
+  },
+  "all-good-things": {
+   "spoilerLevel": "steps",
+   "requirements": [
+    {
+     "text": {
+      "en": "No prior quest; follow the new-game tutorial prompts.",
+      "zh": "无前置任务；跟随新游戏教学提示。"
+     },
+     "sourceIds": [
+      "story:pp-all-good-things"
+     ]
+    }
+   ],
+   "conditions": [],
+   "mapLinks": [],
+   "relatedQuests": [
+    "withering-away"
+   ],
+   "slug": "all-good-things",
+   "safeSummary": {
+    "en": "Follow Lunka through the opening traversal and combat tutorials.",
+    "zh": "跟随 Lunka 完成开场移动与战斗教学。"
+   },
+   "trigger": {
+    "text": {
+     "en": "Starts with a new game, before the free-roaming Laslea day.",
+     "zh": "新游戏自动开始，早于 Laslea 自由行动日。"
+    },
+    "sourceIds": [
+     "story:pp-all-good-things"
+    ]
+   },
+   "steps": [
+    {
+     "id": "follow-trail",
+     "title": {
+      "en": "Track Lunka",
+      "zh": "追踪 Lunka"
+     },
+     "body": {
+      "en": "Follow the gorge, crawl through the blood-marked tunnel and squeeze through the icy gap.",
+      "zh": "沿峡谷前行，钻过带血迹的隧道，再穿过冰缝。"
+     },
+     "check": {
+      "en": "You reach the soldier encounter.",
+      "zh": "抵达士兵遭遇。"
+     },
+     "sourceIds": [
+      "story:pp-all-good-things"
+     ]
+    },
+    {
+     "id": "combat-lessons",
+     "title": {
+      "en": "Complete the combat lessons",
+      "zh": "完成战斗教学"
+     },
+     "body": {
+      "en": "Use the prompted directional attacks and blocks against the soldiers, then practice the introduced vampire attacks and dodges.",
+      "zh": "对士兵练习提示要求的方向攻击、格挡，再练习新出现的吸血鬼攻击与闪避。"
+     },
+     "check": {
+      "en": "The traversal objective resumes after combat.",
+      "zh": "战斗后恢复追踪目标。"
+     },
+     "sourceIds": [
+      "story:pp-all-good-things"
+     ]
+    },
+    {
+     "id": "church",
+     "title": {
+      "en": "Continue to the church",
+      "zh": "继续去教堂"
+     },
+     "body": {
+      "en": "Follow Lunka, use the taught Shadowstep crossings and approach the church entrance.",
+      "zh": "继续跟随 Lunka，用刚学到的 Shadowstep 跨越障碍，走到教堂入口。"
+     },
+     "check": {
+      "en": "The introduction ends and Withering Away begins at home.",
+      "zh": "开场结束，在家开始 Withering Away。"
+     },
+     "sourceIds": [
+      "story:pp-all-good-things"
+     ]
+    }
+   ],
+   "success": {
+    "text": {
+     "en": "Withering Away is now active. Dressing and chopping logs belong to that next quest, not this opening.",
+     "zh": "Withering Away 已激活；穿衣和劈柴属于下一任务，并非本开场。"
+    },
+    "sourceIds": [
+     "story:pp-all-good-things"
+    ]
+   },
+   "branches": [
+    {
+     "text": {
+      "en": "The tutorial is linear; its temporary abilities do not mean all later daytime traversal is unlocked.",
+      "zh": "教学为线性流程；这里的临时能力不代表后续白天已解锁所有位移。"
+     },
+     "sourceIds": [
+      "story:pp-all-good-things"
+     ]
+    }
+   ],
+   "recovery": [
+    {
+     "text": {
+      "en": "A blocked prompt usually needs the displayed combat/traversal action; retry from the current tutorial checkpoint.",
+      "zh": "提示未推进时，完成屏幕要求的战斗／移动动作；失败后从当前教学检查点重试。"
+     },
+     "sourceIds": [
+      "story:pp-all-good-things"
+     ]
+    }
+   ],
+   "rewards": [
+    {
+     "label": {
+      "en": "Minor Mending Ointment recipe",
+      "zh": "Minor Mending Ointment 配方"
+     },
+     "condition": {
+      "en": "At quest completion; incidental loot can vary.",
+      "zh": "任务完成时；额外搜刮物品可能不同。"
+     },
+     "sourceIds": [
+      "story:pp-all-good-things"
+     ]
+    }
+   ],
+   "planningNotes": [
+    {
+     "text": {
+      "en": "Opening tutorial, outside the eight-slot errands budget. No verified segment charge; unknown is not zero.",
+      "zh": "开场教学，不纳入八格差事预算。没有核实的沙漏收费；未知不等于零。"
+     },
+     "sourceIds": [
+      "story:pp-all-good-things"
+     ]
+    }
+   ],
+   "planning": {
+    "scope": "prologue",
+    "phase": "unknown",
+    "cost": {
+     "kind": "unknown"
+    },
+    "prerequisites": [],
+    "excludes": [],
+    "completeness": "partial",
+    "sourceIds": [
+     "story:pp-all-good-things"
+    ]
+   },
+   "sourceIds": [
+    "story:pp-all-good-things"
+   ]
+  },
+  "withering-away": {
+   "spoilerLevel": "steps",
+   "requirements": [
+    {
+     "text": {
+      "en": "Available after All Good Things, during the Laslea day.",
+      "zh": "All Good Things 后的 Laslea 白天可接。"
+     },
+     "sourceIds": [
+      "story:pp-withering-away"
+     ]
+    }
+   ],
+   "conditions": [
+    {
+     "id": "treatment-before-mass",
+     "kind": "before-quest",
+     "questSlug": "sacred-covenant",
+     "text": {
+      "en": "For successful treatment, administer the correct medicine before Mass.",
+      "zh": "以成功治疗为目标时，须在 Mass 前正确喂药。"
+     },
+     "sourceIds": [
+      "story:pp-withering-away",
+      "story:doms-prologue"
+     ]
+    }
+   ],
+   "mapLinks": [],
+   "relatedQuests": [
+    "page-turner",
+    "like-father-like-son",
+    "sacred-covenant"
+   ],
+   "slug": "withering-away",
+   "safeSummary": {
+    "en": "Collect Anca’s herbs, return home and prepare the exact recipe before Mass.",
+    "zh": "取 Anca 的药草，返家按准确配方配药并在 Mass 前喂服。"
+   },
+   "trigger": {
+    "text": {
+     "en": "Pieter starts this after All Good Things.",
+     "zh": "All Good Things 后由 Pieter 开启。"
+    },
+    "sourceIds": [
+     "story:pp-withering-away"
+    ]
+   },
+   "steps": [
+    {
+     "id": "home-chores",
+     "title": {
+      "en": "Prepare to leave home",
+      "zh": "完成家中准备"
+     },
+     "body": {
+      "en": "Equip the clothes from the chest, chop logs, fuel the stove and take the sword after breakfast.",
+      "zh": "装备箱中衣服、劈柴、添炉火，早餐后拿上剑。"
+     },
+     "check": {
+      "en": "Pieter asks for stronger herbs.",
+      "zh": "Pieter 请求更强的药草。"
+     },
+     "sourceIds": [
+      "story:pp-withering-away"
+     ]
+    },
+    {
+     "id": "find-anca",
+     "title": {
+      "en": "Find Anca by the river",
+      "zh": "在河边找 Anca"
+     },
+     "body": {
+      "en": "At her empty house, use Focus on the half-watered patch and empty barrel, then follow the river path.",
+      "zh": "到她空屋后，用 Focus 查浇水未完的菜地与空桶，再沿河边小路找人。"
+     },
+     "check": {
+      "en": "Anca returns indoors with you.",
+      "zh": "Anca 与你一起回屋。"
+     },
+     "sourceIds": [
+      "story:pp-withering-away"
+     ]
+    },
+    {
+     "id": "buy-herbs",
+     "title": {
+      "en": "Take the medicine and instructions",
+      "zh": "拿药和说明"
+     },
+     "body": {
+      "en": "Discuss the 50-denarii price; if short, ask about 25 or paying later. Decline reading for the shorter route, or accept Page-Turner for one extra segment.",
+      "zh": "讨论 50 denarii 药价；钱不够可提出 25 或以后偿还。短路线拒绝阅读；接受 Page-Turner 则多花一格。"
+     },
+     "check": {
+      "en": "You have Esme’s herbs and recipe. Anca’s displayed 2 with reading includes its base 1.",
+      "zh": "已获得 Esme 的药草和配方；留下阅读显示的 2 已包含取药基础 1。"
+     },
+     "sourceIds": [
+      "story:pp-withering-away",
+      "story:pcg-prologue"
+     ]
+    },
+    {
+     "id": "administer",
+     "title": {
+      "en": "Return and administer the remedy",
+      "zh": "返家配药喂服"
+     },
+     "body": {
+      "en": "Return to Pieter. Choose hot water and three spoonfuls of herbs, then finish helping Esme drink.",
+      "zh": "回去找 Pieter，选热水和三勺药草，再完成协助 Esme 喝下药的对话。"
+     },
+     "check": {
+      "en": "Treatment finishes and Pieter offers sword practice.",
+      "zh": "治疗完成，Pieter 提出练剑。"
+     },
+     "sourceIds": [
+      "story:pp-withering-away",
+      "story:doms-prologue"
+     ]
+    }
+   ],
+   "success": {
+    "text": {
+     "en": "Both acquisition and administration are complete. Buying herbs alone does not secure the intended outcome.",
+     "zh": "取药与喂药均完成；只买药不能确保目标结果。"
+    },
+    "sourceIds": [
+     "story:pp-withering-away"
+    ]
+   },
+   "branches": [
+    {
+     "text": {
+      "en": "Wrong medicine or missing the deadline changes Esme’s fate at Mass. Earlier breakfast dialogue does not replace correct treatment.",
+      "zh": "配药错误或超时会改变 Esme 在 Mass 的命运；早餐时的对话不能代替正确治疗。"
+     },
+     "sourceIds": [
+      "story:pp-withering-away"
+     ],
+     "spoiler": "all"
+    }
+   ],
+   "recovery": [
+    {
+     "text": {
+      "en": "With two slots remaining and no herbs, go directly to Anca and home; postpone reading and training. Wrongly administered medicine requires an earlier save to change the outcome.",
+      "zh": "剩两格却没药时直奔 Anca 并返家，暂缓阅读和训练。已经错误喂药，需更早存档才能改变结果。"
+     },
+     "sourceIds": [
+      "story:doms-prologue",
+      "story:pp-withering-away"
+     ]
+    }
+   ],
+   "rewards": [
+    {
+     "label": {
+      "en": "Herbs, recipe; 500 XP at Anca and 100 XP for administration (PowerPyx)",
+      "zh": "药草与配方；Anca 阶段 500 XP、喂药 100 XP（PowerPyx）"
+     },
+     "condition": {
+      "en": "At quest completion; incidental loot can vary.",
+      "zh": "任务完成时；额外搜刮物品可能不同。"
+     },
+     "sourceIds": [
+      "story:pp-withering-away"
+     ]
+    }
+   ],
+   "planningNotes": [
+    {
+     "text": {
+      "en": "PC Gamer and Doms budget 2 without reading; PowerPyx lists 1. Export 1–2/partial and reserve 2 in both published routes. Page-Turner adds 1 separately; never add the displayed bundled 2 again.",
+      "zh": "PC Gamer 与 Doms 不读书预留 2，PowerPyx 表记 1。因此导出 1–2／部分核实，两条路线均预留 2。Page-Turner 另加 1，不要把组合显示的 2 再加一次。"
+     },
+     "sourceIds": [
+      "story:pp-withering-away",
+      "story:pcg-prologue",
+      "story:doms-prologue"
+     ]
+    }
+   ],
+   "planning": {
+    "scope": "prologue",
+    "phase": "day",
+    "cost": {
+     "kind": "range",
+     "min": 1,
+     "max": 2
+    },
+    "prerequisites": [
+     "all-good-things"
+    ],
+    "excludes": [],
+    "completeness": "partial",
+    "sourceIds": [
+     "story:pp-withering-away",
+     "story:pcg-prologue",
+     "story:doms-prologue"
+    ]
+   },
+   "sourceIds": [
+    "story:pp-withering-away",
+    "story:pcg-prologue",
+    "story:doms-prologue"
+   ]
+  },
+  "live-bait": {
+   "spoilerLevel": "steps",
+   "requirements": [
+    {
+     "text": {
+      "en": "Available after All Good Things, during the Laslea day.",
+      "zh": "All Good Things 后的 Laslea 白天可接。"
+     },
+     "sourceIds": [
+      "story:pp-live-bait"
+     ]
+    }
+   ],
+   "conditions": [
+    {
+     "id": "daytime-route-target",
+     "kind": "route-target",
+     "questSlug": "sacred-covenant",
+     "text": {
+      "en": "This guide schedules the errand before Mass. That route target is not proof of a universal expiry or a campaign Day 1 deadline; check the quest-specific risks.",
+      "zh": "本指南安排在 Mass 前做此差事；路线目标不等于已证明的通用失效期限，也不是开放月第 1 日期限。具体风险见本任务说明。"
+     },
+     "sourceIds": [
+      "story:pp-live-bait"
+     ]
+    }
+   ],
+   "mapLinks": [],
+   "relatedQuests": [
+    "withering-away"
+   ],
+   "slug": "live-bait",
+   "safeSummary": {
+    "en": "Escort the siblings, set up four rods and bait the hooks; tag is an extra activity.",
+    "zh": "护送弟妹、安置四支鱼竿并装饵；追逐游戏是额外活动。"
+   },
+   "trigger": {
+    "text": {
+     "en": "Speak to Yanna downhill outside Coen’s house.",
+     "zh": "到 Coen 家外下坡与 Yanna 说话。"
+    },
+    "sourceIds": [
+     "story:pp-live-bait"
+    ]
+   },
+   "steps": [
+    {
+     "id": "escort",
+     "title": {
+      "en": "Walk to the river",
+      "zh": "护送去河边"
+     },
+     "body": {
+      "en": "Offer to help Yanna. Follow the siblings; decline tag to keep the cost at 1. If they already left, meet them at the river.",
+      "zh": "答应帮 Yanna 并跟着弟妹；拒绝追逐游戏可保持 1 格。如果他们已离开，去河边会合。"
+     },
+     "check": {
+      "en": "The group reaches its fishing spot.",
+      "zh": "一行人到达钓鱼点。"
+     },
+     "sourceIds": [
+      "story:pp-live-bait"
+     ]
+    },
+    {
+     "id": "rods",
+     "title": {
+      "en": "Find and set the rods",
+      "zh": "找竿并安置"
+     },
+     "body": {
+      "en": "Use Focus on the bush near the bank, take the rods and place them in all four spots.",
+      "zh": "用 Focus 查河岸附近灌木，取鱼竿并放到四处指定位置。"
+     },
+     "check": {
+      "en": "All rod positions are filled.",
+      "zh": "四处鱼竿均已放好。"
+     },
+     "sourceIds": [
+      "story:pp-live-bait"
+     ]
+    },
+    {
+     "id": "bait-and-guard",
+     "title": {
+      "en": "Bait and resolve the interruption",
+      "zh": "装饵并处理打断"
+     },
+     "body": {
+      "en": "Choose the bait interaction (1 segment). Answer the soldier; sword-marked dialogue starts combat, while calm responses reach the interruption without fighting.",
+      "zh": "选择装饵交互（1 格）。回应士兵；带剑选项会开战，平静回应可不战而继续。"
+     },
+     "check": {
+      "en": "The guard conversation ends and the quest closes.",
+      "zh": "守卫对话结束，任务关闭。"
+     },
+     "sourceIds": [
+      "story:pp-live-bait"
+     ]
+    }
+   ],
+   "success": {
+    "text": {
+     "en": "The siblings are fishing and the final conversation has resolved.",
+     "zh": "弟妹开始钓鱼，末段对话完成。"
+    },
+    "sourceIds": [
+     "story:pp-live-bait"
+    ]
+   },
+   "branches": [
+    {
+     "text": {
+      "en": "Playing tag requires catching both Mirto and Lunka and adds 1. The fight is optional.",
+      "zh": "追逐游戏需抓到 Mirto 和 Lunka，另加 1 格；打架可选。"
+     },
+     "sourceIds": [
+      "story:pp-live-bait"
+     ]
+    }
+   ],
+   "recovery": [
+    {
+     "text": {
+      "en": "Leaving the group changes the objective to meeting them at the river; resume there instead of searching the home road.",
+      "zh": "离开队伍会改为河边会合目标；从河边续做，不必在家门口寻找。"
+     },
+     "sourceIds": [
+      "story:pp-live-bait"
+     ]
+    }
+   ],
+   "rewards": [
+    {
+     "label": {
+      "en": "250 XP",
+      "zh": "250 XP"
+     },
+     "condition": {
+      "en": "At quest completion; incidental loot can vary.",
+      "zh": "任务完成时；额外搜刮物品可能不同。"
+     },
+     "sourceIds": [
+      "story:pp-live-bait"
+     ]
+    }
+   ],
+   "planningNotes": [
+    {
+     "text": {
+      "en": "1 for baiting, +1 only for tag. Neither published prologue route plays tag.",
+      "zh": "装饵 1，只有玩追逐才另加 1。两套公开序章方案都不玩追逐。"
+     },
+     "sourceIds": [
+      "story:pp-live-bait"
+     ]
+    }
+   ],
+   "planning": {
+    "scope": "prologue",
+    "phase": "day",
+    "cost": {
+     "kind": "range",
+     "min": 1,
+     "max": 2
+    },
+    "prerequisites": [
+     "all-good-things"
+    ],
+    "excludes": [],
+    "completeness": "partial",
+    "sourceIds": [
+     "story:pp-live-bait"
+    ]
+   },
+   "sourceIds": [
+    "story:pp-live-bait"
+   ]
+  },
+  "dead-drop": {
+   "spoilerLevel": "steps",
+   "requirements": [
+    {
+     "text": {
+      "en": "Available after All Good Things, during the Laslea day.",
+      "zh": "All Good Things 后的 Laslea 白天可接。"
+     },
+     "sourceIds": [
+      "story:pp-dead-drop"
+     ]
+    }
+   ],
+   "conditions": [
+    {
+     "id": "daytime-route-target",
+     "kind": "route-target",
+     "questSlug": "sacred-covenant",
+     "text": {
+      "en": "This guide schedules the errand before Mass. That route target is not proof of a universal expiry or a campaign Day 1 deadline; check the quest-specific risks.",
+      "zh": "本指南安排在 Mass 前做此差事；路线目标不等于已证明的通用失效期限，也不是开放月第 1 日期限。具体风险见本任务说明。"
+     },
+     "sourceIds": [
+      "story:pp-dead-drop"
+     ]
+    }
+   ],
+   "mapLinks": [],
+   "relatedQuests": [],
+   "slug": "dead-drop",
+   "safeSummary": {
+    "en": "Follow fresh grave-side tracks to a marked fallen tree and its hidden stash.",
+    "zh": "沿墓旁新脚印找到带标记倒树和隐藏物资。"
+   },
+   "trigger": {
+    "text": {
+     "en": "Inspect the flower-decorated grave at Outcast’s Burial Ground east of town.",
+     "zh": "调查城东 Outcast’s Burial Ground 放有鲜花的墓。"
+    },
+    "sourceIds": [
+     "story:pp-dead-drop"
+    ]
+   },
+   "steps": [
+    {
+     "id": "flowers",
+     "title": {
+      "en": "Inspect the flowers and tracks",
+      "zh": "调查鲜花与足迹"
+     },
+     "body": {
+      "en": "Use Focus beside the forgotten grave and inspect the fresh footprints.",
+      "zh": "在遗忘的墓旁开 Focus 并调查新脚印。"
+     },
+     "check": {
+      "en": "The trail leads away into the woods.",
+      "zh": "足迹延伸至树林。"
+     },
+     "sourceIds": [
+      "story:pp-dead-drop"
+     ]
+    },
+    {
+     "id": "carvings",
+     "title": {
+      "en": "Follow the carvings uphill",
+      "zh": "沿刻痕上坡"
+     },
+     "body": {
+      "en": "Follow prints from one carved tree to the next until a large fallen tree blocks the trail.",
+      "zh": "沿脚印从一棵刻字树追到下一棵，直到大倒树处。"
+     },
+     "check": {
+      "en": "A symbol is visible on the fallen trunk.",
+      "zh": "倒树树干可见符号。"
+     },
+     "sourceIds": [
+      "story:pp-dead-drop"
+     ]
+    },
+    {
+     "id": "stash",
+     "title": {
+      "en": "Search beneath the symbol",
+      "zh": "搜符号下藏物"
+     },
+     "body": {
+      "en": "Inspect the rocks under the symbol and take the letter and Ring of Purging.",
+      "zh": "调查符号下石块，取书信与 Ring of Purging。"
+     },
+     "check": {
+      "en": "The stash investigation completes.",
+      "zh": "藏物调查完成。"
+     },
+     "sourceIds": [
+      "story:pp-dead-drop"
+     ]
+    }
+   ],
+   "success": {
+    "text": {
+     "en": "Letter and ring collected; no separate return conversation.",
+     "zh": "取得信和戒指，无需回报对话。"
+    },
+    "sourceIds": [
+     "story:pp-dead-drop"
+    ]
+   },
+   "branches": [
+    {
+     "text": {
+      "en": "Nearby treasure is separate; the stash itself has no time cost.",
+      "zh": "旁边的宝藏另算；本藏物不收时间。"
+     },
+     "sourceIds": [
+      "story:pp-dead-drop"
+     ]
+    }
+   ],
+   "recovery": [
+    {
+     "text": {
+      "en": "If you lose the trail, return to the last carved symbol and scan the ground rather than clearing unrelated bandits.",
+      "zh": "跟丢后从最后一处刻痕扫地面足迹，不要误去清其他强盗点。"
+     },
+     "sourceIds": [
+      "story:pp-dead-drop"
+     ]
+    }
+   ],
+   "rewards": [
+    {
+     "label": {
+      "en": "100 XP, Ring of Purging, letter and variable coins",
+      "zh": "100 XP、Ring of Purging、书信和不定量钱币"
+     },
+     "condition": {
+      "en": "At quest completion; incidental loot can vary.",
+      "zh": "任务完成时；额外搜刮物品可能不同。"
+     },
+     "sourceIds": [
+      "story:pp-dead-drop"
+     ]
+    }
+   ],
+   "planningNotes": [
+    {
+     "text": {
+      "en": "Verified free investigation; old cost 1 was incorrect.",
+      "zh": "已核实免费调查；旧 1 格不正确。"
+     },
+     "sourceIds": [
+      "story:pp-dead-drop"
+     ]
+    }
+   ],
+   "planning": {
+    "scope": "prologue",
+    "phase": "day",
+    "cost": {
+     "kind": "exact",
+     "segments": 0
+    },
+    "prerequisites": [
+     "all-good-things"
+    ],
+    "excludes": [],
+    "completeness": "partial",
+    "sourceIds": [
+     "story:pp-dead-drop"
+    ]
+   },
+   "sourceIds": [
+    "story:pp-dead-drop"
+   ]
+  },
+  "blasphemy": {
+   "spoilerLevel": "steps",
+   "requirements": [
+    {
+     "text": {
+      "en": "Available after All Good Things, during the Laslea day.",
+      "zh": "All Good Things 后的 Laslea 白天可接。"
+     },
+     "sourceIds": [
+      "story:pp-blasphemy"
+     ]
+    }
+   ],
+   "conditions": [
+    {
+     "id": "banner-before-mass",
+     "kind": "before-quest",
+     "questSlug": "sacred-covenant",
+     "text": {
+      "en": "For the return-banner outcome, report to Gremla before Mass.",
+      "zh": "以归还挂毯为目标时，须在 Mass 前向 Gremla 汇报。"
+     },
+     "sourceIds": [
+      "story:pp-blasphemy"
+     ]
+    }
+   ],
+   "mapLinks": [],
+   "relatedQuests": [],
+   "slug": "blasphemy",
+   "safeSummary": {
+    "en": "Investigate the damaged loom, identify the banner thief and resolve the return with Gremla.",
+    "zh": "调查坏织机、找出挂毯窃贼并向 Gremla 处理归还。"
+   },
+   "trigger": {
+    "text": {
+     "en": "Speak to Gremla beside her shed in Laslea Centre.",
+     "zh": "在 Laslea Centre 的棚旁与 Gremla 说话。"
+    },
+    "sourceIds": [
+     "story:pp-blasphemy"
+    ]
+   },
+   "steps": [
+    {
+     "id": "loom",
+     "title": {
+      "en": "Inspect the workspace",
+      "zh": "调查织作现场"
+     },
+     "body": {
+      "en": "Examine the broken loom, footprints and cane hole. Rotate the torn cloth to inspect the blood on its reverse.",
+      "zh": "调查坏织机、脚印与拐杖孔；旋转碎布看背面血迹。"
+     },
+     "check": {
+      "en": "The suspect uses a cane and has an injured hand.",
+      "zh": "线索指向用拐杖且手受伤的人。"
+     },
+     "sourceIds": [
+      "story:pp-blasphemy"
+     ]
+    },
+    {
+     "id": "premysl",
+     "title": {
+      "en": "Confront Premysl",
+      "zh": "询问 Premysl"
+     },
+     "body": {
+      "en": "Ask neighbors for leads, or go to Premysl after the suspect objective appears. Accusing him spends 1 segment.",
+      "zh": "可问邻居，或嫌疑目标出现后直接找 Premysl；指控花 1 格。"
+     },
+     "check": {
+      "en": "He admits taking the banner.",
+      "zh": "他承认拿走挂毯。"
+     },
+     "sourceIds": [
+      "story:pp-blasphemy"
+     ]
+    },
+    {
+     "id": "return-banner",
+     "title": {
+      "en": "Resolve the banner and report",
+      "zh": "处理挂毯并回报"
+     },
+     "body": {
+      "en": "For the return route, stress the danger to the family and ask him to return the banner. Finish the conversation with Gremla afterward.",
+      "zh": "归还路线可强调家人面临危险并要求还毯，之后回 Gremla 完成对话。"
+     },
+     "check": {
+      "en": "Gremla’s report objective closes.",
+      "zh": "Gremla 的回报目标关闭。"
+     },
+     "sourceIds": [
+      "story:pp-blasphemy"
+     ]
+    }
+   ],
+   "success": {
+    "text": {
+     "en": "The investigation and Gremla’s final conversation are both done.",
+     "zh": "调查和 Gremla 最终回报均完成。"
+    },
+    "sourceIds": [
+     "story:pp-blasphemy"
+    ]
+   },
+   "branches": [
+    {
+     "text": {
+      "en": "Keeping the banner from Gremla endangers her at Mass. Agreeing with Premysl can award Daylight Amulet, but is a different outcome from returning it.",
+      "zh": "不归还挂毯会危及 Gremla 在 Mass 的处境。同意 Premysl 可获 Daylight Amulet，但与归还路线是不同结果。"
+     },
+     "sourceIds": [
+      "story:pp-blasphemy"
+     ],
+     "spoiler": "all"
+    }
+   ],
+   "recovery": [
+    {
+     "text": {
+      "en": "Missing accusation: inspect both sides of the cloth and the cane trace. Merely finding the thief does not replace the report to Gremla.",
+      "zh": "没有指控选项时，查布两面和拐杖痕；仅找到窃贼不能代替向 Gremla 回报。"
+     },
+     "sourceIds": [
+      "story:pp-blasphemy"
+     ]
+    }
+   ],
+   "rewards": [
+    {
+     "label": {
+      "en": "Branch-dependent XP; 25 denarii on the return/report route",
+      "zh": "分支 XP；归还／报告路线 25 denarii"
+     },
+     "condition": {
+      "en": "At quest completion; incidental loot can vary.",
+      "zh": "任务完成时；额外搜刮物品可能不同。"
+     },
+     "sourceIds": [
+      "story:pp-blasphemy"
+     ]
+    }
+   ],
+   "planningNotes": [
+    {
+     "text": {
+      "en": "1 segment at the confrontation; rewards and Mass outcomes depend on dialogue, not extra elapsed slots.",
+      "zh": "在对质时收 1 格；奖励及 Mass 结果取决于对话，不是额外格数。"
+     },
+     "sourceIds": [
+      "story:pp-blasphemy"
+     ]
+    }
+   ],
+   "planning": {
+    "scope": "prologue",
+    "phase": "day",
+    "cost": {
+     "kind": "exact",
+     "segments": 1
+    },
+    "prerequisites": [
+     "all-good-things"
+    ],
+    "excludes": [],
+    "completeness": "partial",
+    "sourceIds": [
+     "story:pp-blasphemy"
+    ]
+   },
+   "sourceIds": [
+    "story:pp-blasphemy"
+   ]
+  },
+  "deep-down": {
+   "spoilerLevel": "steps",
+   "requirements": [
+    {
+     "text": {
+      "en": "Available after All Good Things, during the Laslea day.",
+      "zh": "All Good Things 后的 Laslea 白天可接。"
+     },
+     "sourceIds": [
+      "story:pp-deep-down"
+     ]
+    }
+   ],
+   "conditions": [
+    {
+     "id": "early-rescue",
+     "kind": "world-state",
+     "text": {
+      "en": "Reach Lazar before evening for the living branch; exact threshold unverified.",
+      "zh": "要走生还分支，傍晚前到达 Lazar；精确阈值未核实。"
+     },
+     "sourceIds": [
+      "story:pcg-prologue",
+      "story:doms-prologue"
+     ]
+    },
+    {
+     "id": "daytime-rescue-route",
+     "kind": "route-target",
+     "questSlug": "sacred-covenant",
+     "text": {
+      "en": "This route finishes the rescue before Mass; the earlier Lazar check determines the living branch.",
+      "zh": "本路线安排 Mass 前完成营救；更早的 Lazar 检查决定生还分支。"
+     },
+     "sourceIds": [
+      "story:pp-deep-down"
+     ]
+    }
+   ],
+   "mapLinks": [
+    {
+     "markerId": "c6a8a858406be2e59e9e859b7e5861dc",
+     "layer": "places",
+     "category": "shrines",
+     "label": {
+      "en": "Blackwater Hollow",
+      "zh": "Blackwater Hollow"
+     },
+     "purpose": {
+      "en": "Peat-cart trail landmark.",
+      "zh": "泥炭车足迹的起始地标。"
+     },
+     "condition": {
+      "en": "Follow tracks onward; this is not the drop location.",
+      "zh": "需继续追足迹；该标记不是跳洞点。"
+     },
+     "sourceIds": [
+      "story:pcg-prologue"
+     ]
+    }
+   ],
+   "relatedQuests": [],
+   "slug": "deep-down",
+   "safeSummary": {
+    "en": "Find Lazar early, inspect the tomb murals, recover the bracers and leave through the guardian’s hall.",
+    "zh": "尽早找到 Lazar，调查墓室壁画、取护腕，再穿守卫大厅离开。"
+   },
+   "trigger": {
+    "text": {
+     "en": "Speak to Gavril in the fields near Laslea Gate about his missing brother.",
+     "zh": "在 Laslea Gate 附近田里问 Gavril 失踪兄弟的事。"
+    },
+    "sourceIds": [
+     "story:pp-deep-down"
+    ]
+   },
+   "steps": [
+    {
+     "id": "peat-trail",
+     "title": {
+      "en": "Track the peat cart",
+      "zh": "追踪泥炭车"
+     },
+     "body": {
+      "en": "Follow the road to Blackwater Hollow. Inspect the abandoned cart, then footprints, basket and wolf tracks with Focus.",
+      "zh": "沿路到 Blackwater Hollow，调查弃车，再用 Focus 追脚印、篮子和狼迹。"
+     },
+     "check": {
+      "en": "The trail reaches wolves beside a deep hole.",
+      "zh": "足迹通向狼群旁深洞。"
+     },
+     "sourceIds": [
+      "story:pp-deep-down"
+     ]
+    },
+    {
+     "id": "find-lazar",
+     "title": {
+      "en": "Reach Lazar before evening",
+      "zh": "傍晚前找到 Lazar"
+     },
+     "body": {
+      "en": "Defeat or avoid the wolves, descend and follow the underground river through the narrow gap. Earlier arrival can find Lazar alive; the late version finds his body.",
+      "zh": "打败或避开狼，下洞沿地下河穿窄缝。早到可能找到活着的 Lazar；晚到则是尸体。"
+     },
+     "check": {
+      "en": "The Lazar objective resolves and charges 1 segment.",
+      "zh": "找到 Lazar 的目标结算并收 1 格。"
+     },
+     "sourceIds": [
+      "story:pp-deep-down",
+      "story:pcg-prologue",
+      "story:doms-prologue"
+     ]
+    },
+    {
+     "id": "murals",
+     "title": {
+      "en": "Read the murals and open the coffin",
+      "zh": "查壁画、开石棺"
+     },
+     "body": {
+      "en": "Take the torch and enter the circular tomb. Inspect all left-wall murals, especially the final bracer image, then open the sarcophagus.",
+      "zh": "取火把进入环形墓室，调查左墙全部壁画，尤其最后护腕图，再开石棺。"
+     },
+     "check": {
+      "en": "Mireleaf Bracers collected; equip them before the next room.",
+      "zh": "获得 Mireleaf Bracers；进下间前装备。"
+     },
+     "sourceIds": [
+      "story:pp-deep-down",
+      "story:pcg-prologue"
+     ]
+    },
+    {
+     "id": "guardian-return",
+     "title": {
+      "en": "Defeat the guardian and return",
+      "zh": "击败守卫并返回"
+     },
+     "body": {
+      "en": "Dodge the Forgotten Guardian’s unblockable twin slash. Loot the Undead Warrior’s Sword, exit up the ramp and report to Gavril; escort Lazar if alive.",
+      "zh": "躲 Forgotten Guardian 不可挡双斩，取 Undead Warrior’s Sword，沿坡离开并回报 Gavril；Lazar 活着则护送他。"
+     },
+     "check": {
+      "en": "Gavril has heard the result and the quest closes.",
+      "zh": "Gavril 已知结果，任务关闭。"
+     },
+     "sourceIds": [
+      "story:pp-deep-down",
+      "story:pcg-prologue"
+     ]
+    }
+   ],
+   "success": {
+    "text": {
+     "en": "Bracers and guardian sword are separate pickups. For a rescue run, also verify Lazar survived.",
+     "zh": "护腕和守卫剑要分别拾取；救援方案还须确认 Lazar 活着。"
+    },
+    "sourceIds": [
+     "story:pp-deep-down",
+     "story:pcg-prologue"
+    ]
+   },
+   "branches": [
+    {
+     "text": {
+      "en": "The late arrival still has a dungeon and loot but cannot count as a successful rescue.",
+      "zh": "晚到仍可走地穴取物，但不能记为成功救人。"
+     },
+     "sourceIds": [
+      "story:pp-deep-down",
+      "story:pcg-prologue"
+     ]
+    }
+   ],
+   "recovery": [
+    {
+     "text": {
+      "en": "Locked coffin: finish the mural inspections. A dead Lazar requires an earlier save to restore the rescue outcome.",
+      "zh": "石棺不开就补全壁画调查；Lazar 已死需更早存档才能改变救援结果。"
+     },
+     "sourceIds": [
+      "story:pcg-prologue",
+      "story:doms-prologue"
+     ]
+    }
+   ],
+   "rewards": [
+    {
+     "label": {
+      "en": "Mireleaf Bracers",
+      "zh": "Mireleaf Bracers"
+     },
+     "entity": {
+      "kind": "encyclopedia",
+      "slug": "equipment-mireleaf-bracers"
+     },
+     "condition": {
+      "en": "Inspect the murals, then loot the coffin.",
+      "zh": "查完壁画再搜石棺。"
+     },
+     "sourceIds": [
+      "story:pp-deep-down"
+     ]
+    },
+    {
+     "label": {
+      "en": "Undead Warrior’s Sword; 250 XP and route-dependent coins",
+      "zh": "Undead Warrior’s Sword；250 XP 及分支钱币"
+     },
+     "entity": {
+      "kind": "encyclopedia",
+      "slug": "weapons-undead-warriors-sword"
+     },
+     "condition": {
+      "en": "Loot the guardian, then report.",
+      "zh": "搜守卫后回报。"
+     },
+     "sourceIds": [
+      "story:pp-deep-down"
+     ]
+    }
+   ],
+   "planningNotes": [
+    {
+     "text": {
+      "en": "The rescue threshold is described as before evening, not an exact verified segment index. Both routes place this before evening; no invented campaign deadline is exported.",
+      "zh": "救援门槛被描述为傍晚前，未核实精确格号。两条路线均放到傍晚前，不虚构开放月日期。"
+     },
+     "sourceIds": [
+      "story:pcg-prologue",
+      "story:doms-prologue"
+     ]
+    }
+   ],
+   "planning": {
+    "scope": "prologue",
+    "phase": "day",
+    "cost": {
+     "kind": "exact",
+     "segments": 1
+    },
+    "prerequisites": [
+     "all-good-things"
+    ],
+    "excludes": [],
+    "completeness": "partial",
+    "sourceIds": [
+     "story:pp-deep-down",
+     "story:pcg-prologue",
+     "story:doms-prologue"
+    ]
+   },
+   "sourceIds": [
+    "story:pp-deep-down",
+    "story:pcg-prologue",
+    "story:doms-prologue"
+   ]
+  },
+  "enter-not": {
+   "spoilerLevel": "steps",
+   "requirements": [
+    {
+     "text": {
+      "en": "Available after All Good Things, during the Laslea day.",
+      "zh": "All Good Things 后的 Laslea 白天可接。"
+     },
+     "sourceIds": [
+      "story:pp-enter-not"
+     ]
+    }
+   ],
+   "conditions": [
+    {
+     "id": "post-mass-return",
+     "kind": "world-state",
+     "text": {
+      "en": "Can finish after Mass by placing the figurine on the altar. Its placement in this daytime plan does not mean it expires afterward.",
+      "zh": "Mass 后仍可将小像放回祭坛完成；本页将它列入白天方案，不表示此后自动过期。"
+     },
+     "sourceIds": [
+      "story:pp-enter-not"
+     ]
+    }
+   ],
+   "mapLinks": [],
+   "relatedQuests": [],
+   "slug": "enter-not",
+   "safeSummary": {
+    "en": "Enter the boarded house through its roof, collect the figurine and return it to the church.",
+    "zh": "由屋顶进入封门弃屋，取小像并归还教堂。"
+   },
+   "trigger": {
+    "text": {
+     "en": "Approach the ruined house on the path to the peat bogs.",
+     "zh": "靠近通往泥炭地路上的破屋。"
+    },
+    "sourceIds": [
+     "story:pp-enter-not"
+    ]
+   },
+   "steps": [
+    {
+     "id": "roof-entry",
+     "title": {
+      "en": "Cross the barn roof",
+      "zh": "从谷仓屋顶进入"
+     },
+     "body": {
+      "en": "Climb the attached shed into the hayloft, cross the boards at the barn’s west end and drop through the house roof.",
+      "zh": "爬附属小棚进干草阁，过谷仓西侧木板，再从房顶洞落入屋内。"
+     },
+     "check": {
+      "en": "You are inside the sealed house.",
+      "zh": "进入封闭房屋。"
+     },
+     "sourceIds": [
+      "story:pp-enter-not"
+     ]
+    },
+    {
+     "id": "confession",
+     "title": {
+      "en": "Search the bed",
+      "zh": "搜床上遗体"
+     },
+     "body": {
+      "en": "Use Focus to inspect the body on the bed. Take Last Confession and Figurine of St. Jude; read the note.",
+      "zh": "用 Focus 搜床上遗体，取 Last Confession 与 Figurine of St. Jude 并读信。"
+     },
+     "check": {
+      "en": "The church-return objective appears.",
+      "zh": "出现归还教堂目标。"
+     },
+     "sourceIds": [
+      "story:pp-enter-not"
+     ]
+    },
+    {
+     "id": "church-return",
+     "title": {
+      "en": "Return the figurine",
+      "zh": "归还小像"
+     },
+     "body": {
+      "en": "Before Mass, talk to Father Florin by Laslea’s altar about the figurine. After Mass, the source documents placing it on the altar instead.",
+      "zh": "Mass 前在 Laslea 祭坛旁与 Father Florin 谈小像；Mass 后来源记录可改为放在祭坛上。"
+     },
+     "check": {
+      "en": "The figurine-return objective completes.",
+      "zh": "归还小像目标完成。"
+     },
+     "sourceIds": [
+      "story:pp-enter-not"
+     ]
+    }
+   ],
+   "success": {
+    "text": {
+     "en": "Returning the figurine closes the quest; looting the house alone does not.",
+     "zh": "还小像才关闭任务；仅搜屋未完。"
+    },
+    "sourceIds": [
+     "story:pp-enter-not"
+    ]
+   },
+   "branches": [
+    {
+     "text": {
+      "en": "The altar return after Mass is a documented exception to the usual prologue expiry.",
+      "zh": "Mass 后可放祭坛，是一般序章失效规则的已记录例外。"
+     },
+     "sourceIds": [
+      "story:pp-enter-not"
+     ]
+    }
+   ],
+   "recovery": [
+    {
+     "text": {
+      "en": "A blocked front door is expected: use the shed and roof. If Florin is absent after Mass, check the altar interaction.",
+      "zh": "前门封死是正常的，走小棚和屋顶；Mass 后 Florin 不在时查祭坛交互。"
+     },
+     "sourceIds": [
+      "story:pp-enter-not"
+     ]
+    }
+   ],
+   "rewards": [
+    {
+     "label": {
+      "en": "100 XP",
+      "zh": "100 XP"
+     },
+     "condition": {
+      "en": "At quest completion; incidental loot can vary.",
+      "zh": "任务完成时；额外搜刮物品可能不同。"
+     },
+     "sourceIds": [
+      "story:pp-enter-not"
+     ]
+    }
+   ],
+   "planningNotes": [
+    {
+     "text": {
+      "en": "Free, with a documented post-Mass completion. Legacy kind remains prologue; task 05 must account for that exception when offering campaign scheduling.",
+      "zh": "免费且可在 Mass 后完成。保留旧 prologue 分类；05 若提供开放月安排需处理此例外。"
+     },
+     "sourceIds": [
+      "story:pp-enter-not"
+     ]
+    }
+   ],
+   "planning": {
+    "scope": "prologue",
+    "phase": "day",
+    "cost": {
+     "kind": "exact",
+     "segments": 0
+    },
+    "prerequisites": [
+     "all-good-things"
+    ],
+    "excludes": [],
+    "completeness": "partial",
+    "sourceIds": [
+     "story:pp-enter-not"
+    ]
+   },
+   "sourceIds": [
+    "story:pp-enter-not"
+   ],
+   "campaignPhase": "unknown"
+  },
+  "on-the-run": {
+   "spoilerLevel": "steps",
+   "requirements": [
+    {
+     "text": {
+      "en": "Available after All Good Things, during the Laslea day.",
+      "zh": "All Good Things 后的 Laslea 白天可接。"
+     },
+     "sourceIds": [
+      "story:pp-on-the-run"
+     ]
+    }
+   ],
+   "conditions": [
+    {
+     "id": "daytime-route-target",
+     "kind": "route-target",
+     "questSlug": "sacred-covenant",
+     "text": {
+      "en": "This guide schedules the errand before Mass. That route target is not proof of a universal expiry or a campaign Day 1 deadline; check the quest-specific risks.",
+      "zh": "本指南安排在 Mass 前做此差事；路线目标不等于已证明的通用失效期限，也不是开放月第 1 日期限。具体风险见本任务说明。"
+     },
+     "sourceIds": [
+      "story:pp-on-the-run",
+      "story:pcg-prologue"
+     ]
+    }
+   ],
+   "mapLinks": [],
+   "relatedQuests": [],
+   "slug": "on-the-run",
+   "safeSummary": {
+    "en": "Track Iorgu’s escaped pig, take it back from Kuno and return it with an apple or a chase.",
+    "zh": "追踪 Iorgu 逃走的猪，从 Kuno 处带回，用苹果引导或追赶返家。"
+   },
+   "trigger": {
+    "text": {
+     "en": "Talk to Iorgu south of Laslea Centre, or discover Kuno’s camp first.",
+     "zh": "在 Laslea Centre 以南找 Iorgu，或先发现 Kuno 营地。"
+    },
+    "sourceIds": [
+     "story:pp-on-the-run"
+    ]
+   },
+   "steps": [
+    {
+     "id": "hoofprints",
+     "title": {
+      "en": "Take an apple and follow tracks",
+      "zh": "拿苹果、追蹄印"
+     },
+     "body": {
+      "en": "Pick apples by the bridge, then use Focus on the far-bank hoofprints and follow the river to Kuno.",
+      "zh": "在桥旁摘苹果，过桥用 Focus 查蹄印，沿河到 Kuno。"
+     },
+     "check": {
+      "en": "The missing pig is at the camp.",
+      "zh": "营地有失踪的猪。"
+     },
+     "sourceIds": [
+      "story:pp-on-the-run"
+     ]
+    },
+    {
+     "id": "kuno",
+     "title": {
+      "en": "Reclaim the pig",
+      "zh": "把猪带走"
+     },
+     "body": {
+      "en": "Insist that it belongs to Iorgu. Challenging Kuno starts a fight; invoking Brencis avoids that fight but still sends the pig running.",
+      "zh": "坚持猪属于 Iorgu。直接挑战 Kuno 会打架；搬出 Brencis 可不打，但猪仍会逃。"
+     },
+     "check": {
+      "en": "The chase leads to the ruined house.",
+      "zh": "追逐通向破屋。"
+     },
+     "sourceIds": [
+      "story:pp-on-the-run"
+     ]
+    },
+    {
+     "id": "apple-return",
+     "title": {
+      "en": "Return it to Iorgu",
+      "zh": "带回给 Iorgu"
+     },
+     "body": {
+      "en": "At the ruined house, offer the apple. Without one, run close enough to catch the pig at its prompt. Finish Iorgu’s return conversation.",
+      "zh": "在破屋处喂苹果；没苹果就追近到出现抓捕提示。最后完成与 Iorgu 的回报对话。"
+     },
+     "check": {
+      "en": "The pig has returned and the quest completes.",
+      "zh": "猪已带回，任务完成。"
+     },
+     "sourceIds": [
+      "story:pp-on-the-run"
+     ]
+    }
+   ],
+   "success": {
+    "text": {
+     "en": "The return conversation has resolved; the chase alone is not the reward.",
+     "zh": "完成归还对话；仅追到猪没有结算。"
+    },
+    "sourceIds": [
+     "story:pp-on-the-run"
+    ]
+   },
+   "branches": [
+    {
+     "text": {
+      "en": "Helping with the slaughter adds four sausages to the reward; refusing is a valid conclusion.",
+      "zh": "帮忙宰杀会多获四根香肠；拒绝也可正常结束。"
+     },
+     "sourceIds": [
+      "story:pp-on-the-run"
+     ]
+    }
+   ],
+   "recovery": [
+    {
+     "text": {
+      "en": "No apple: use the catch prompt while chasing. Budget up to 2 because published cost tables disagree.",
+      "zh": "没苹果可追赶后交互抓住。公开成本表不一致，预留最多 2 格。"
+     },
+     "sourceIds": [
+      "story:pp-on-the-run",
+      "story:pcg-prologue"
+     ]
+    }
+   ],
+   "rewards": [
+    {
+     "label": {
+      "en": "250 XP, 50 denarii; four sausages if helping",
+      "zh": "250 XP、50 denarii；帮忙则另有四根香肠"
+     },
+     "condition": {
+      "en": "At quest completion; incidental loot can vary.",
+      "zh": "任务完成时；额外搜刮物品可能不同。"
+     },
+     "sourceIds": [
+      "story:pp-on-the-run"
+     ]
+    }
+   ],
+   "planningNotes": [
+    {
+     "text": {
+      "en": "PowerPyx lists 1; PC Gamer lists 2. Export 1–2 with partial verification rather than pretending the optional dialogue proves the difference.",
+      "zh": "PowerPyx 记 1，PC Gamer 记 2。导出 1–2、部分核实，不猜测差额必然来自某个对话。"
+     },
+     "sourceIds": [
+      "story:pp-on-the-run",
+      "story:pcg-prologue"
+     ]
+    }
+   ],
+   "planning": {
+    "scope": "prologue",
+    "phase": "day",
+    "cost": {
+     "kind": "range",
+     "min": 1,
+     "max": 2
+    },
+    "prerequisites": [
+     "all-good-things"
+    ],
+    "excludes": [],
+    "completeness": "partial",
+    "sourceIds": [
+     "story:pp-on-the-run",
+     "story:pcg-prologue"
+    ]
+   },
+   "sourceIds": [
+    "story:pp-on-the-run",
+    "story:pcg-prologue"
+   ]
+  },
+  "someone-needs-a-lesson": {
+   "spoilerLevel": "steps",
+   "requirements": [
+    {
+     "text": {
+      "en": "Available after All Good Things, during the Laslea day.",
+      "zh": "All Good Things 后的 Laslea 白天可接。"
+     },
+     "sourceIds": [
+      "story:pp-someone-needs-a-lesson"
+     ]
+    }
+   ],
+   "conditions": [
+    {
+     "id": "daytime-route-target",
+     "kind": "route-target",
+     "questSlug": "sacred-covenant",
+     "text": {
+      "en": "This guide schedules the errand before Mass. That route target is not proof of a universal expiry or a campaign Day 1 deadline; check the quest-specific risks.",
+      "zh": "本指南安排在 Mass 前做此差事；路线目标不等于已证明的通用失效期限，也不是开放月第 1 日期限。具体风险见本任务说明。"
+     },
+     "sourceIds": [
+      "story:pp-someone-needs-a-lesson"
+     ]
+    }
+   ],
+   "mapLinks": [],
+   "relatedQuests": [],
+   "slug": "someone-needs-a-lesson",
+   "safeSummary": {
+    "en": "Catch Vasil and decide how to respond when his father intervenes.",
+    "zh": "追上 Vasil，在他父亲介入时决定如何回应。"
+   },
+   "trigger": {
+    "text": {
+     "en": "Vasil insults Coen while running around Laslea.",
+     "zh": "Vasil 在 Laslea 跑动时辱骂 Coen。"
+    },
+    "sourceIds": [
+     "story:pp-someone-needs-a-lesson"
+    ]
+   },
+   "steps": [
+    {
+     "id": "catch-vasil",
+     "title": {
+      "en": "Catch up with Vasil",
+      "zh": "追上 Vasil"
+     },
+     "body": {
+      "en": "Chase him and interact when close enough. Confronting him spends 1 segment.",
+      "zh": "追近后按交互提示；对质会花 1 格。"
+     },
+     "check": {
+      "en": "The conversation starts.",
+      "zh": "开始对话。"
+     },
+     "sourceIds": [
+      "story:pp-someone-needs-a-lesson"
+     ]
+    },
+    {
+     "id": "argument",
+     "title": {
+      "en": "Resolve the argument",
+      "zh": "处理争吵"
+     },
+     "body": {
+      "en": "Fist-marked replies start a fight; otherwise continue until Atanas arrives.",
+      "zh": "带拳头回复会打架；也可继续对话直到 Atanas 到场。"
+     },
+     "check": {
+      "en": "Atanas intervenes in the dispute.",
+      "zh": "Atanas 介入。"
+     },
+     "sourceIds": [
+      "story:pp-someone-needs-a-lesson"
+     ]
+    },
+    {
+     "id": "intervene",
+     "title": {
+      "en": "Choose how to intervene",
+      "zh": "选择是否阻止"
+     },
+     "body": {
+      "en": "To protect Vasil, refuse the punishment and intervene when Atanas threatens him. Defeat Atanas, then finish the conversation with Vasil.",
+      "zh": "要保护 Vasil，就拒绝惩罚并在 Atanas 威胁他时阻止。击败 Atanas 后完成与 Vasil 的对话。"
+     },
+     "check": {
+      "en": "The confrontation closes.",
+      "zh": "冲突结束。"
+     },
+     "sourceIds": [
+      "story:pp-someone-needs-a-lesson"
+     ]
+    }
+   ],
+   "success": {
+    "text": {
+     "en": "Finish the conversation following the chosen confrontation.",
+     "zh": "完成所选冲突后的对话。"
+    },
+    "sourceIds": [
+     "story:pp-someone-needs-a-lesson"
+    ]
+   },
+   "branches": [
+    {
+     "text": {
+      "en": "Agreeing to Atanas’s punishment is another, harsher branch; it is not required for completion.",
+      "zh": "服从 Atanas 惩罚是另一更残酷分支，并非完成任务必需。"
+     },
+     "sourceIds": [
+      "story:pp-someone-needs-a-lesson"
+     ]
+    }
+   ],
+   "recovery": [
+    {
+     "text": {
+      "en": "The father encounter is separate from the first fistfight. Keep a save before catching Vasil if comparing choices.",
+      "zh": "父亲介入与第一场拳斗是两段。想比较选择应在追上 Vasil 前留存档。"
+     },
+     "sourceIds": [
+      "story:pp-someone-needs-a-lesson"
+     ]
+    }
+   ],
+   "rewards": [
+    {
+     "label": {
+      "en": "250 XP",
+      "zh": "250 XP"
+     },
+     "condition": {
+      "en": "At quest completion; incidental loot can vary.",
+      "zh": "任务完成时；额外搜刮物品可能不同。"
+     },
+     "sourceIds": [
+      "story:pp-someone-needs-a-lesson"
+     ]
+    }
+   ],
+   "planningNotes": [
+    {
+     "text": {
+      "en": "One optional segment. Neither published route includes it in its core budget.",
+      "zh": "可选一格，两条公开方案的核心预算均不含它。"
+     },
+     "sourceIds": [
+      "story:pp-someone-needs-a-lesson"
+     ]
+    }
+   ],
+   "planning": {
+    "scope": "prologue",
+    "phase": "day",
+    "cost": {
+     "kind": "exact",
+     "segments": 1
+    },
+    "prerequisites": [
+     "all-good-things"
+    ],
+    "excludes": [],
+    "completeness": "partial",
+    "sourceIds": [
+     "story:pp-someone-needs-a-lesson"
+    ]
+   },
+   "sourceIds": [
+    "story:pp-someone-needs-a-lesson"
+   ]
+  },
+  "like-father-like-son": {
+   "spoilerLevel": "steps",
+   "requirements": [
+    {
+     "text": {
+      "en": "Complete Withering Away first. Training can wait while you finish daytime errands.",
+      "zh": "先完成 Withering Away；训练可等白天差事处理后再做。"
+     },
+     "sourceIds": [
+      "story:pp-like-father-like-son",
+      "story:pcg-prologue"
+     ]
+    }
+   ],
+   "conditions": [
+    {
+     "id": "daytime-route-target",
+     "kind": "route-target",
+     "questSlug": "sacred-covenant",
+     "text": {
+      "en": "This guide schedules the errand before Mass. That route target is not proof of a universal expiry or a campaign Day 1 deadline; check the quest-specific risks.",
+      "zh": "本指南安排在 Mass 前做此差事；路线目标不等于已证明的通用失效期限，也不是开放月第 1 日期限。具体风险见本任务说明。"
+     },
+     "sourceIds": [
+      "story:pp-like-father-like-son",
+      "story:pcg-prologue",
+      "story:doms-prologue"
+     ]
+    }
+   ],
+   "mapLinks": [],
+   "relatedQuests": [
+    "withering-away",
+    "sacred-covenant"
+   ],
+   "slug": "like-father-like-son",
+   "safeSummary": {
+    "en": "Follow Pieter to the practice yard and keep the option to finish errands afterward.",
+    "zh": "跟 Pieter 去训练场，并保留战后继续做差事的选择。"
+   },
+   "trigger": {
+    "text": {
+     "en": "Pieter offers training after Esme’s medicine is administered.",
+     "zh": "喂完 Esme 药后 Pieter 提出训练。"
+    },
+    "sourceIds": [
+     "story:pp-like-father-like-son"
+    ]
+   },
+   "steps": [
+    {
+     "id": "follow-pieter",
+     "title": {
+      "en": "Follow Pieter uphill",
+      "zh": "跟 Pieter 上坡"
+     },
+     "body": {
+      "en": "Meet him outside the home and follow the mountain path to the paved ruins.",
+      "zh": "在家外会合，沿山路到铺石遗迹。"
+     },
+     "check": {
+      "en": "Pieter begins the training match.",
+      "zh": "Pieter 开始切磋。"
+     },
+     "sourceIds": [
+      "story:pp-like-father-like-son"
+     ]
+    },
+    {
+     "id": "spar",
+     "title": {
+      "en": "Finish the practice fight",
+      "zh": "完成练剑"
+     },
+     "body": {
+      "en": "Dodge the unblockable thrust or kick, then be ready to block the following overhead strike. Let the encounter reach its ending dialogue.",
+      "zh": "闪避不可挡突刺或踢击，准备挡紧接的上劈；推进遭遇至末段对话。"
+     },
+     "check": {
+      "en": "Pieter discusses his plans.",
+      "zh": "Pieter 开始讲述计划。"
+     },
+     "sourceIds": [
+      "story:pp-like-father-like-son"
+     ]
+    },
+    {
+     "id": "leave-or-wait",
+     "title": {
+      "en": "Choose whether to wait",
+      "zh": "选择是否等待"
+     },
+     "body": {
+      "en": "Choose to meet later if errands remain. Waiting with Pieter skips to the Blood Mass.",
+      "zh": "仍有差事就选择稍后见；跟 Pieter 等待会直接跳至 Blood Mass。"
+     },
+     "check": {
+      "en": "You either retain free time or knowingly commit to Mass.",
+      "zh": "保留自由时间，或明确接受前往 Mass。"
+     },
+     "sourceIds": [
+      "story:pp-like-father-like-son"
+     ]
+    }
+   ],
+   "success": {
+    "text": {
+     "en": "Training and its final conversation are complete.",
+     "zh": "训练及结束对话均完成。"
+    },
+    "sourceIds": [
+     "story:pp-like-father-like-son"
+    ]
+   },
+   "branches": [
+    {
+     "text": {
+      "en": "Doms tested winning and losing without a different conclusion. Do not reload solely to chase the old claimed skill-manual reward.",
+      "zh": "Doms 测试胜负没有不同结论；不必仅为旧摘要声称的技能书奖励反复读档。"
+     },
+     "sourceIds": [
+      "story:doms-prologue"
+     ]
+    }
+   ],
+   "recovery": [
+    {
+     "text": {
+      "en": "Waiting ends your remaining errands. Restore the pre-wait save if you skipped unfinished medicine or village objectives.",
+      "zh": "等待会结束剩余差事时间；若误跳过村中目标，需恢复等待前存档。"
+     },
+     "sourceIds": [
+      "story:pp-like-father-like-son"
+     ]
+    }
+   ],
+   "rewards": [
+    {
+     "label": {
+      "en": "Training and story progression; no item reward confirmed by this walkthrough",
+      "zh": "训练与剧情推进；此流程未确认物品奖励"
+     },
+     "condition": {
+      "en": "At quest completion; incidental loot can vary.",
+      "zh": "任务完成时；额外搜刮物品可能不同。"
+     },
+     "sourceIds": [
+      "story:pp-like-father-like-son"
+     ]
+    }
+   ],
+   "planningNotes": [
+    {
+     "text": {
+      "en": "Training costs 1; choosing to wait spends the remaining day separately.",
+      "zh": "训练 1 格；选择等待另行跳过白天余量。"
+     },
+     "sourceIds": [
+      "story:pp-like-father-like-son"
+     ]
+    }
+   ],
+   "planning": {
+    "scope": "prologue",
+    "phase": "day",
+    "cost": {
+     "kind": "exact",
+     "segments": 1
+    },
+    "prerequisites": [
+     "withering-away"
+    ],
+    "excludes": [],
+    "completeness": "partial",
+    "sourceIds": [
+     "story:pp-like-father-like-son",
+     "story:pcg-prologue",
+     "story:doms-prologue"
+    ]
+   },
+   "sourceIds": [
+    "story:pp-like-father-like-son",
+    "story:pcg-prologue",
+    "story:doms-prologue"
+   ]
+  },
+  "if-a-tree-falls": {
+   "spoilerLevel": "steps",
+   "requirements": [
+    {
+     "text": {
+      "en": "Available after All Good Things, during the Laslea day.",
+      "zh": "All Good Things 后的 Laslea 白天可接。"
+     },
+     "sourceIds": [
+      "story:pp-if-a-tree-falls"
+     ]
+    }
+   ],
+   "conditions": [
+    {
+     "id": "daytime-route-target",
+     "kind": "route-target",
+     "questSlug": "sacred-covenant",
+     "text": {
+      "en": "This guide schedules the errand before Mass. That route target is not proof of a universal expiry or a campaign Day 1 deadline; check the quest-specific risks.",
+      "zh": "本指南安排在 Mass 前做此差事；路线目标不等于已证明的通用失效期限，也不是开放月第 1 日期限。具体风险见本任务说明。"
+     },
+     "sourceIds": [
+      "story:pp-if-a-tree-falls",
+      "story:pcg-prologue"
+     ]
+    }
+   ],
+   "mapLinks": [],
+   "relatedQuests": [],
+   "slug": "if-a-tree-falls",
+   "safeSummary": {
+    "en": "Follow a fallen tree’s patrol trail, collect the orders and report to the elderman.",
+    "zh": "沿倒树旁巡逻足迹取命令，再回报村长。"
+   },
+   "trigger": {
+    "text": {
+     "en": "Inspect the body under the tree near Northern Foothills shrine.",
+     "zh": "调查 Northern Foothills 神龛附近倒树下尸体。"
+    },
+    "sourceIds": [
+     "story:pp-if-a-tree-falls"
+    ]
+   },
+   "steps": [
+    {
+     "id": "fallen-tree",
+     "title": {
+      "en": "Inspect the first body",
+      "zh": "查第一具遗体"
+     },
+     "body": {
+      "en": "Use Focus beside the fallen tree and follow the patrol’s tracks.",
+      "zh": "在倒树旁用 Focus 追巡逻队足迹。"
+     },
+     "check": {
+      "en": "The trail reaches a second soldier.",
+      "zh": "足迹通向第二名士兵。"
+     },
+     "sourceIds": [
+      "story:pp-if-a-tree-falls"
+     ]
+    },
+    {
+     "id": "patrol-orders",
+     "title": {
+      "en": "Find the final patrolman",
+      "zh": "找到最后的巡逻者"
+     },
+     "body": {
+      "en": "Continue past the discarded sword and shoe to the cliff. Take the safe descent and loot the Uriash’s orders and pendant.",
+      "zh": "继续经过丢弃的剑和鞋到崖边，从可下行路线到 Uriash 遗体，取命令及吊坠。"
+     },
+     "check": {
+      "en": "Read Orders: Patrol.",
+      "zh": "读完 Orders: Patrol。"
+     },
+     "sourceIds": [
+      "story:pp-if-a-tree-falls"
+     ]
+    },
+    {
+     "id": "report-zdislav",
+     "title": {
+      "en": "Report to Zdislav",
+      "zh": "回报 Zdislav"
+     },
+     "body": {
+      "en": "Return to Laslea’s elderman and tell him about the dead soldiers.",
+      "zh": "回 Laslea 向村长报告死亡士兵。"
+     },
+     "check": {
+      "en": "The report objective closes.",
+      "zh": "回报目标关闭。"
+     },
+     "sourceIds": [
+      "story:pp-if-a-tree-falls"
+     ]
+    }
+   ],
+   "success": {
+    "text": {
+     "en": "The evidence has been reported, not only looted.",
+     "zh": "已汇报线索，而非只拿走物品。"
+    },
+    "sourceIds": [
+     "story:pp-if-a-tree-falls"
+    ]
+   },
+   "branches": [
+    {
+     "text": {
+      "en": "Nearby bear treasure is a separate quest and can consume time.",
+      "zh": "附近熊穴宝藏属另一任务，可能消耗时间。"
+     },
+     "sourceIds": [
+      "story:pcg-prologue"
+     ]
+    }
+   ],
+   "recovery": [
+    {
+     "text": {
+      "en": "No report option: read the patrol orders on the final body, then return to the elderman.",
+      "zh": "没有回报选项时，先读最后尸体的巡逻命令，再找村长。"
+     },
+     "sourceIds": [
+      "story:pp-if-a-tree-falls"
+     ]
+    }
+   ],
+   "rewards": [
+    {
+     "label": {
+      "en": "Witch’s Pendant from the corpse; no separate hand-in reward listed",
+      "zh": "尸体上的 Witch’s Pendant；未列单独交任务奖励"
+     },
+     "condition": {
+      "en": "At quest completion; incidental loot can vary.",
+      "zh": "任务完成时；额外搜刮物品可能不同。"
+     },
+     "sourceIds": [
+      "story:pp-if-a-tree-falls"
+     ]
+    }
+   ],
+   "planningNotes": [
+    {
+     "text": {
+      "en": "The investigation and report cost 0; the old 1-segment estimate was incorrect.",
+      "zh": "调查与回报均为 0；旧 1 格估计不正确。"
+     },
+     "sourceIds": [
+      "story:pp-if-a-tree-falls"
+     ]
+    }
+   ],
+   "planning": {
+    "scope": "prologue",
+    "phase": "day",
+    "cost": {
+     "kind": "exact",
+     "segments": 0
+    },
+    "prerequisites": [
+     "all-good-things"
+    ],
+    "excludes": [],
+    "completeness": "partial",
+    "sourceIds": [
+     "story:pp-if-a-tree-falls",
+     "story:pcg-prologue"
+    ]
+   },
+   "sourceIds": [
+    "story:pp-if-a-tree-falls",
+    "story:pcg-prologue"
+   ]
+  },
+  "into-the-den": {
+   "spoilerLevel": "steps",
+   "requirements": [
+    {
+     "text": {
+      "en": "Available after All Good Things, during the Laslea day.",
+      "zh": "All Good Things 后的 Laslea 白天可接。"
+     },
+     "sourceIds": [
+      "story:pcg-den"
+     ]
+    }
+   ],
+   "conditions": [
+    {
+     "id": "post-prologue-treasure",
+     "kind": "world-state",
+     "text": {
+      "en": "The treasure remains available after the prologue. A later pickup belongs in the campaign budget, not both budgets.",
+      "zh": "宝藏可留到序章后取得；后续拾取应计入开放月预算，不能两边重复计费。"
+     },
+     "sourceIds": [
+      "story:pcg-den",
+      "story:pcg-prologue"
+     ]
+    }
+   ],
+   "mapLinks": [],
+   "relatedQuests": [],
+   "slug": "into-the-den",
+   "safeSummary": {
+    "en": "Find the bear-den letter, then excavate the marked stone inside the logging hut.",
+    "zh": "取熊穴书信，再到伐木小屋挖带标记石板。"
+   },
+   "trigger": {
+    "text": {
+     "en": "Search the corpse in the bear den east of Northern Foothills and read Tattered Letter.",
+     "zh": "搜 Northern Foothills 以东熊穴尸体，读 Tattered Letter。"
+    },
+    "sourceIds": [
+     "story:pcg-den",
+     "story:pcg-prologue"
+    ]
+   },
+   "steps": [
+    {
+     "id": "bear",
+     "title": {
+      "en": "Clear the bear den",
+      "zh": "处理熊穴"
+     },
+     "body": {
+      "en": "Face the Ravenous Bear with a prepared weapon and healing. Use directional blocks and dodge unblockable attacks; this is not a required fistfight.",
+      "zh": "准备武器和治疗再面对 Ravenous Bear；按方向格挡，躲不可挡攻击，并非必须赤手空拳。"
+     },
+     "check": {
+      "en": "You can search the corpse behind it.",
+      "zh": "可搜熊后尸体。"
+     },
+     "sourceIds": [
+      "story:pcg-den"
+     ]
+    },
+    {
+     "id": "tattered-letter",
+     "title": {
+      "en": "Read the letter",
+      "zh": "读破损书信"
+     },
+     "body": {
+      "en": "Loot the corpse and read Tattered Letter for the stash search area northwest of the den.",
+      "zh": "搜尸并读 Tattered Letter，得到巢穴西北的藏物范围。"
+     },
+     "check": {
+      "en": "The logging-site treasure objective appears.",
+      "zh": "出现伐木场寻宝目标。"
+     },
+     "sourceIds": [
+      "story:pcg-den"
+     ]
+    },
+    {
+     "id": "marked-stone",
+     "title": {
+      "en": "Search the hut with a door",
+      "zh": "搜有门的小屋"
+     },
+     "body": {
+      "en": "Find the hut on the west side of the search area. Inside, inspect the flat stone marked X and accept the one-segment excavation.",
+      "zh": "在搜寻区西侧找有门小屋，查屋内带 X 的平石，接受一格挖掘。"
+     },
+     "check": {
+      "en": "Treasure and the silver-trader note are received.",
+      "zh": "得到宝藏及银商书信。"
+     },
+     "sourceIds": [
+      "story:pcg-den"
+     ]
+    }
+   ],
+   "success": {
+    "text": {
+     "en": "The buried treasure is opened. Killing the bear alone does not finish Into the Den.",
+     "zh": "挖出并打开宝藏；只杀熊不算完成 Into the Den。"
+    },
+    "sourceIds": [
+     "story:pcg-den"
+    ]
+   },
+   "branches": [
+    {
+     "text": {
+      "en": "The eight-slot route may substitute this excavation for Page-Turner. Both quests can exist; this is a budget choice, not mutual exclusion.",
+      "zh": "八格路线可用本挖掘替代 Page-Turner。两任务可共存，这是预算取舍而非互斥。"
+     },
+     "sourceIds": [
+      "story:pcg-prologue"
+     ]
+    }
+   ],
+   "recovery": [
+    {
+     "text": {
+      "en": "The treasure is not time-sensitive: leave it until after Mass if the medicine or Lazar rescue would be delayed.",
+      "zh": "该宝藏不受序章时限：若会拖延配药或 Lazar 救援，留到 Mass 后。"
+     },
+     "sourceIds": [
+      "story:pcg-prologue"
+     ]
+    }
+   ],
+   "rewards": [
+    {
+     "label": {
+      "en": "Rebel’s Falchion, Artisan’s Tunic and silver-trader information",
+      "zh": "Rebel’s Falchion、Artisan’s Tunic 及银商线索"
+     },
+     "condition": {
+      "en": "From excavation, not automatically from the bear.",
+      "zh": "来自挖掘，不是杀熊自动发放。"
+     },
+     "sourceIds": [
+      "story:pcg-den"
+     ]
+    }
+   ],
+   "planningNotes": [
+    {
+     "text": {
+      "en": "1 for excavation; may be completed after the prologue. Keep its legacy slug and category; do not export a false Mass deadline.",
+      "zh": "挖掘 1；可序章后完成。保留旧 slug 和分类，不导出虚假的 Mass 期限。"
+     },
+     "sourceIds": [
+      "story:pcg-prologue",
+      "story:pcg-den"
+     ]
+    }
+   ],
+   "planning": {
+    "scope": "prologue",
+    "phase": "any",
+    "cost": {
+     "kind": "exact",
+     "segments": 1
+    },
+    "prerequisites": [
+     "all-good-things"
+    ],
+    "excludes": [],
+    "completeness": "partial",
+    "sourceIds": [
+     "story:pcg-den",
+     "story:pcg-prologue"
+    ]
+   },
+   "sourceIds": [
+    "story:pcg-den",
+    "story:pcg-prologue"
+   ],
+   "campaignPhase": "any"
+  },
+  "page-turner": {
+   "spoilerLevel": "steps",
+   "requirements": [
+    {
+     "text": {
+      "en": "Withering Away must be at its buy-herbs step, not already completed. The displayed 2 includes its base 1; this side quest adds only 1.",
+      "zh": "Withering Away 需处于取药阶段，不要求整任务已完成。界面 2 已含基础 1，本支线仅增 1。"
+     },
+     "sourceIds": [
+      "story:pp-withering-away",
+      "story:pcg-prologue"
+     ]
+    }
+   ],
+   "conditions": [
+    {
+     "id": "during-herbs",
+     "kind": "during-step",
+     "questSlug": "withering-away",
+     "stepId": "buy-herbs",
+     "text": {
+      "en": "Accept reading during the herb conversation.",
+      "zh": "在取药对话中接受阅读。"
+     },
+     "sourceIds": [
+      "story:pp-page-turner"
+     ]
+    }
+   ],
+   "mapLinks": [],
+   "relatedQuests": [
+    "withering-away"
+   ],
+   "slug": "page-turner",
+   "safeSummary": {
+    "en": "Stay for Anca’s Latin lesson and help retrieve the herbs damaged by the storm.",
+    "zh": "留下听 Anca 的拉丁课，并帮忙抢救暴风雨中的药草。"
+   },
+   "trigger": {
+    "text": {
+     "en": "During the herb conversation in Withering Away, accept Anca’s invitation to stay through the rain.",
+     "zh": "Withering Away 取药对话中，接受 Anca 邀请留下避雨。"
+    },
+    "sourceIds": [
+     "story:pp-page-turner"
+    ]
+   },
+   "steps": [
+    {
+     "id": "latin",
+     "title": {
+      "en": "Choose a book and translate",
+      "zh": "选书并翻译"
+     },
+     "body": {
+      "en": "Petronius answers: fear, lightning. Red-cover Catullus answers: kisses, grains of sand. Choose the book for its conversation, not an invented reward multiplier.",
+      "zh": "Petronius 答案为恐惧、闪电；红封面 Catullus 为吻、沙粒。选书影响谈话，不应假设奖励倍率。"
+     },
+     "check": {
+      "en": "The lesson continues into the storm interruption.",
+      "zh": "课程推进到暴风雨打断。"
+     },
+     "sourceIds": [
+      "story:pp-page-turner"
+     ]
+    },
+    {
+     "id": "eleven-herbs",
+     "title": {
+      "en": "Collect all eleven bundles",
+      "zh": "收齐十一束药草"
+     },
+     "body": {
+      "en": "Enter the damaged shed and search the drying racks, including three bundles behind the door. Collect all 11 before helping outside.",
+      "zh": "进受损药棚搜晾架，包含门后 3 束；先收齐 11 束再出去帮忙。"
+     },
+     "check": {
+      "en": "All eleven shed herbs collected; Esme’s sachet is separate.",
+      "zh": "药棚 11 束已收齐；Esme 的药袋另算。"
+     },
+     "sourceIds": [
+      "story:pp-page-turner"
+     ]
+    },
+    {
+     "id": "help-anca",
+     "title": {
+      "en": "Help Anca indoors",
+      "zh": "扶 Anca 回屋"
+     },
+     "body": {
+      "en": "Assist her back inside and treat the injury, then finish the conversation and return to the medicine errand.",
+      "zh": "扶她回屋处理伤势，谈完后继续返家送药。"
+     },
+     "check": {
+      "en": "Withering Away’s delivery step remains available.",
+      "zh": "仍可继续 Withering Away 送药阶段。"
+     },
+     "sourceIds": [
+      "story:pp-page-turner"
+     ]
+    }
+   ],
+   "success": {
+    "text": {
+     "en": "The lesson and assistance finish; remember the medicine still needs delivering.",
+     "zh": "课程和援助完成；别忘了药还要送回家。"
+    },
+    "sourceIds": [
+     "story:pp-page-turner"
+    ]
+   },
+   "branches": [
+    {
+     "text": {
+      "en": "The two books give different conversations. This lesson is an early relationship opportunity, not a verified mandatory romance prerequisite.",
+      "zh": "两本书谈话不同。本课是早期关系机会，并非核实过的恋爱硬前置。"
+     },
+     "sourceIds": [
+      "story:pp-page-turner",
+      "story:pcg-prologue"
+     ]
+    }
+   ],
+   "recovery": [
+    {
+     "text": {
+      "en": "Missing herbs: check behind the shed door before leaving. Skipping the lesson does not excuse skipping Esme’s treatment.",
+      "zh": "缺药草就查棚门后；跳过阅读不代表能跳过 Esme 治疗。"
+     },
+     "sourceIds": [
+      "story:pp-page-turner"
+     ]
+    }
+   ],
+   "rewards": [
+    {
+     "label": {
+      "en": "100 XP; extra conversation with Anca",
+      "zh": "100 XP；Anca 额外对话"
+     },
+     "condition": {
+      "en": "At quest completion; incidental loot can vary.",
+      "zh": "任务完成时；额外搜刮物品可能不同。"
+     },
+     "sourceIds": [
+      "story:pp-page-turner"
+     ]
+    }
+   ],
+   "planningNotes": [
+    {
+     "text": {
+      "en": "Never set completed Withering Away as a prerequisite: this happens inside it. Represent the in-progress step separately to avoid a false dependency cycle.",
+      "zh": "不能把已完成 Withering Away 写作前置：本任务发生在它内部。用进行中步骤条件表示，避免伪造依赖环。"
+     },
+     "sourceIds": [
+      "story:pp-page-turner"
+     ]
+    }
+   ],
+   "planning": {
+    "scope": "prologue",
+    "phase": "day",
+    "cost": {
+     "kind": "exact",
+     "segments": 1
+    },
+    "prerequisites": [
+     "all-good-things"
+    ],
+    "excludes": [],
+    "completeness": "partial",
+    "sourceIds": [
+     "story:pp-page-turner",
+     "story:pp-withering-away",
+     "story:pcg-prologue"
+    ]
+   },
+   "sourceIds": [
+    "story:pp-page-turner",
+    "story:pp-withering-away",
+    "story:pcg-prologue"
+   ]
+  },
+  "sacred-covenant": {
+   "spoilerLevel": "steps",
+   "requirements": [
+    {
+     "text": {
+      "en": "Training is one lead, not a universal required completion: running out of time can start Mass automatically.",
+      "zh": "训练是其中一个引导，并非一律必须先完成；耗尽时间可自动进入 Mass。"
+     },
+     "sourceIds": [
+      "story:pp-sacred-covenant"
+     ]
+    }
+   ],
+   "conditions": [],
+   "mapLinks": [],
+   "relatedQuests": [
+    "withering-away",
+    "like-father-like-son",
+    "bad-blood"
+   ],
+   "slug": "sacred-covenant",
+   "safeSummary": {
+    "en": "Finish daytime errands before committing to the Blood Mass and its scripted transition.",
+    "zh": "承诺前往 Blood Mass 及剧情转场前，完成白天差事。"
+   },
+   "trigger": {
+    "text": {
+     "en": "Follows training, or starts automatically when the prologue day runs out.",
+     "zh": "训练后接续，或序章白天耗尽时自动开始。"
+    },
+    "sourceIds": [
+     "story:pp-sacred-covenant"
+    ]
+   },
+   "steps": [
+    {
+     "id": "finish-errands",
+     "title": {
+      "en": "Check the medicine and village tasks",
+      "zh": "核对药与村中任务"
+     },
+     "body": {
+      "en": "Before waiting with Pieter, finish the medicine and any time-sensitive errands you want.",
+      "zh": "跟 Pieter 等待前，完成配药及想保留的限时差事。"
+     },
+     "check": {
+      "en": "You are ready to leave the daytime budget.",
+      "zh": "准备离开白天预算阶段。"
+     },
+     "sourceIds": [
+      "story:pp-sacred-covenant"
+     ]
+    },
+    {
+     "id": "sunset",
+     "title": {
+      "en": "Wait or use the remaining day",
+      "zh": "等待或用完白天"
+     },
+     "body": {
+      "en": "Continue errands until sunset, or return to Pieter and explicitly choose to wait for Mass.",
+      "zh": "继续差事至日落，或回 Pieter 处明确选择等 Mass。"
+     },
+     "check": {
+      "en": "You enter the church for the ceremony.",
+      "zh": "进入教堂参加仪式。"
+     },
+     "sourceIds": [
+      "story:pp-sacred-covenant"
+     ]
+    },
+    {
+     "id": "take-seat",
+     "title": {
+      "en": "Sit beside the family",
+      "zh": "坐到家人旁边"
+     },
+     "body": {
+      "en": "Speak with villagers if desired, then sit in the pew beside Pieter and Esme. Continue the ceremony and ensuing story sequence.",
+      "zh": "可先与村民说话，再坐 Pieter 和 Esme 身旁长椅，继续仪式及后续剧情。"
+     },
+     "check": {
+      "en": "The mine sequence leads into Bad Blood.",
+      "zh": "矿井剧情接入 Bad Blood。"
+     },
+     "sourceIds": [
+      "story:pp-sacred-covenant"
+     ]
+    }
+   ],
+   "success": {
+    "text": {
+     "en": "The story reaches Bad Blood; this is a transition, not a one-slot village errand.",
+     "zh": "剧情进入 Bad Blood；这是转场，不是一格村中差事。"
+    },
+    "sourceIds": [
+     "story:pp-sacred-covenant"
+    ]
+   },
+   "branches": [
+    {
+     "text": {
+      "en": "The medicine and banner decisions affect who survives the ceremony. They must be changed before Mass, not by repeating its final dialogue.",
+      "zh": "配药和挂毯决定影响仪式中的生还情况；必须在 Mass 前改变，无法靠反复末段对话补救。"
+     },
+     "sourceIds": [
+      "story:pp-sacred-covenant"
+     ],
+     "spoiler": "all"
+    }
+   ],
+   "recovery": [
+    {
+     "text": {
+      "en": "To finish missed errands, restore a save from before waiting or sunset.",
+      "zh": "要补错过差事，恢复等待或日落前存档。"
+     },
+     "sourceIds": [
+      "story:pp-sacred-covenant"
+     ]
+    }
+   ],
+   "rewards": [
+    {
+     "label": {
+      "en": "250 XP",
+      "zh": "250 XP"
+     },
+     "condition": {
+      "en": "At quest completion; incidental loot can vary.",
+      "zh": "任务完成时；额外搜刮物品可能不同。"
+     },
+     "sourceIds": [
+      "story:pp-sacred-covenant"
+     ]
+    }
+   ],
+   "planningNotes": [
+    {
+     "text": {
+      "en": "The source describes ending three segments into the night, not an independent fixed cost. Export unknown and keep this outside the pre-Mass eight-slot plans.",
+      "zh": "来源描述结束于夜间三格进度，未给独立固定收费。导出未知，排除在 Mass 前八格方案之外。"
+     },
+     "sourceIds": [
+      "story:pp-sacred-covenant"
+     ]
+    }
+   ],
+   "planning": {
+    "scope": "prologue",
+    "phase": "unknown",
+    "cost": {
+     "kind": "unknown"
+    },
+    "prerequisites": [],
+    "excludes": [],
+    "completeness": "partial",
+    "sourceIds": [
+     "story:pp-sacred-covenant"
+    ]
+   },
+   "sourceIds": [
+    "story:pp-sacred-covenant"
+   ]
+  },
+  "bad-blood": {
+   "spoilerLevel": "steps",
+   "requirements": [
+    {
+     "text": {
+      "en": "Complete Sacred Covenant; re-equip your available gear after waking.",
+      "zh": "完成 Sacred Covenant；醒来后重新装备可用物品。"
+     },
+     "sourceIds": [
+      "story:pp-bad-blood"
+     ]
+    }
+   ],
+   "conditions": [],
+   "mapLinks": [],
+   "relatedQuests": [
+    "sacred-covenant",
+    "smoke-and-ashes"
+   ],
+   "slug": "bad-blood",
+   "safeSummary": {
+    "en": "Follow the mine trail, learn the escape abilities and return toward Laslea.",
+    "zh": "追踪矿井足迹，学会脱出能力并返回 Laslea 方向。"
+   },
+   "trigger": {
+    "text": {
+     "en": "Begins in the silver mine after Sacred Covenant.",
+     "zh": "Sacred Covenant 后在银矿开启。"
+    },
+    "sourceIds": [
+     "story:pp-bad-blood"
+    ]
+   },
+   "steps": [
+    {
+     "id": "miners",
+     "title": {
+      "en": "Follow the blood trail",
+      "zh": "沿血迹找矿工"
+     },
+     "body": {
+      "en": "Search deeper for Pieter (1). Aid Ludwig if desired (+1), then reach Kostel and follow the treatment scene.",
+      "zh": "深入寻找 Pieter（1）；可选帮助 Ludwig（＋1），继续到 Kostel 处推进救治场景。"
+     },
+     "check": {
+      "en": "The escape route opens below the mine.",
+      "zh": "进入矿井下层脱出路线。"
+     },
+     "sourceIds": [
+      "story:pp-bad-blood"
+     ]
+    },
+    {
+     "id": "vampire-traversal",
+     "title": {
+      "en": "Use the traversal tutorials",
+      "zh": "完成位移教学"
+     },
+     "body": {
+      "en": "Squeeze southwest, follow the rising platforms and use Shadowstep across gaps. Fight the kobolds, then follow the marked wall and ceiling using Planeshift.",
+      "zh": "从西南窄缝离开，沿上行平台 Shadowstep 跨缝；处理狗头人，再按标记用 Planeshift 走墙和天花板。"
+     },
+     "check": {
+      "en": "You reach the exit gap.",
+      "zh": "到达出口窄缝。"
+     },
+     "sourceIds": [
+      "story:pp-bad-blood"
+     ]
+    },
+    {
+     "id": "return-or-vladimir",
+     "title": {
+      "en": "Choose the route back",
+      "zh": "选择返村路线"
+     },
+     "body": {
+      "en": "Clawride down outside. Follow the soldiers back, or defeat them and inspect the nearby body to track Vladimir. On the rescue branch, defeat the guards by the burning building and talk him out.",
+      "zh": "出洞后 Clawride 下行；可跟士兵回去，或击败他们、查附近尸体追踪 Vladimir。救援分支需打燃烧房屋旁守卫并劝他出来。"
+     },
+     "check": {
+      "en": "Vladimir’s rescue costs 1 and reduces the return from 2 to 1.",
+      "zh": "救 Vladimir 花 1，并把返村从 2 减至 1。"
+     },
+     "sourceIds": [
+      "story:pp-bad-blood"
+     ]
+    },
+    {
+     "id": "laslea",
+     "title": {
+      "en": "Complete the confrontation",
+      "zh": "完成返村遭遇"
+     },
+     "body": {
+      "en": "Return to Laslea and continue the Brencis encounter. The documented normal route progresses when Coen is defeated.",
+      "zh": "返回 Laslea 继续 Brencis 遭遇；已记录的常规路线在 Coen 战败后推进。"
+     },
+     "check": {
+      "en": "Smoke and Ashes follows the night sequence.",
+      "zh": "夜间剧情后接 Smoke and Ashes。"
+     },
+     "sourceIds": [
+      "story:pp-bad-blood"
+     ]
+    }
+   ],
+   "success": {
+    "text": {
+     "en": "The mine and return sequence completes and the next story quest begins.",
+     "zh": "完成矿井与返村流程，进入下一剧情任务。"
+    },
+    "sourceIds": [
+     "story:pp-bad-blood"
+    ]
+   },
+   "branches": [
+    {
+     "text": {
+      "en": "The source describes an optional early victory over Brencis, but it is not required for the ordinary progression. Keep a separate save if testing it.",
+      "zh": "来源描述可选的提前击败 Brencis，但常规推进不要求胜利；试验时保留独立存档。"
+     },
+     "sourceIds": [
+      "story:pp-bad-blood"
+     ],
+     "spoiler": "all"
+    }
+   ],
+   "recovery": [
+    {
+     "text": {
+      "en": "Low mine health: use the rat-feeding tutorial. Failed wall crossing: target higher on the marked wall to conserve stamina, then use the corner prompt.",
+      "zh": "矿中低血量可按教学吸食老鼠；走墙失败时把目标放在标记墙更高处省耐力，再用转角提示。"
+     },
+     "sourceIds": [
+      "story:pp-bad-blood"
+     ]
+    }
+   ],
+   "rewards": [
+    {
+     "label": {
+      "en": "250 XP for escape, 500 for completion; 250 more for Vladimir’s rescue",
+      "zh": "脱出 250 XP、完成 500；救 Vladimir 另 250"
+     },
+     "condition": {
+      "en": "At quest completion; incidental loot can vary.",
+      "zh": "任务完成时；额外搜刮物品可能不同。"
+     },
+     "sourceIds": [
+      "story:pp-bad-blood"
+     ]
+    }
+   ],
+   "planningNotes": [
+    {
+     "text": {
+      "en": "Base 3 = search 1 + return 2. Ludwig adds 1. Vladimir’s 1 replaces one return segment, so do not add it on top of return 2. This is after Mass, outside both daytime plans.",
+      "zh": "基础 3＝搜索 1＋返村 2。Ludwig 加 1。Vladimir 的 1 抵掉返村一格，不能再叠加原返村 2。本段在 Mass 后，不纳入两套白天方案。"
+     },
+     "sourceIds": [
+      "story:pp-bad-blood"
+     ]
+    }
+   ],
+   "planning": {
+    "scope": "prologue",
+    "phase": "night",
+    "cost": {
+     "kind": "range",
+     "min": 3,
+     "max": 4
+    },
+    "prerequisites": [
+     "sacred-covenant"
+    ],
+    "excludes": [],
+    "completeness": "partial",
+    "sourceIds": [
+     "story:pp-bad-blood"
+    ]
+   },
+   "sourceIds": [
+    "story:pp-bad-blood"
+   ]
+  },
+  "disturbed": {
+   "spoilerLevel": "steps",
+   "requirements": [
+    {
+     "text": {
+      "en": "Available after All Good Things, during the Laslea day.",
+      "zh": "All Good Things 后的 Laslea 白天可接。"
+     },
+     "sourceIds": [
+      "story:pp-disturbed"
+     ]
+    }
+   ],
+   "conditions": [
+    {
+     "id": "daytime-route-target",
+     "kind": "route-target",
+     "questSlug": "sacred-covenant",
+     "text": {
+      "en": "This guide schedules the errand before Mass. That route target is not proof of a universal expiry or a campaign Day 1 deadline; check the quest-specific risks.",
+      "zh": "本指南安排在 Mass 前做此差事；路线目标不等于已证明的通用失效期限，也不是开放月第 1 日期限。具体风险见本任务说明。"
+     },
+     "sourceIds": [
+      "story:pp-disturbed"
+     ]
+    }
+   ],
+   "mapLinks": [],
+   "relatedQuests": [],
+   "slug": "disturbed",
+   "safeSummary": {
+    "en": "Investigate Crina’s disturbed grave, trace the soil to Kostel and resolve the missing crucifix.",
+    "zh": "调查 Crina 被挖开的墓，沿泥土痕迹找到 Kostel，处理失踪十字架。"
+   },
+   "trigger": {
+    "text": {
+     "en": "Speak to Crina in Laslea’s church cemetery.",
+     "zh": "在 Laslea 教堂墓园与 Crina 说话。"
+    },
+    "sourceIds": [
+     "story:pp-disturbed"
+    ]
+   },
+   "steps": [
+    {
+     "id": "grave",
+     "title": {
+      "en": "Inspect the red soil",
+      "zh": "调查红土脚印"
+     },
+     "body": {
+      "en": "Inspect the grave and footprints, then follow Focus tracks over the broken wall and down into town.",
+      "zh": "调查墓与脚印，用 Focus 追过破墙、下到镇里。"
+     },
+     "check": {
+      "en": "The trail reaches the alley beyond the stalls.",
+      "zh": "足迹到摊位后的巷子。"
+     },
+     "sourceIds": [
+      "story:pp-disturbed"
+     ]
+    },
+    {
+     "id": "shovel",
+     "title": {
+      "en": "Inspect the shovel and trapdoor",
+      "zh": "查铁锹与暗门"
+     },
+     "body": {
+      "en": "At Kostel’s shed, inspect both sides of the broken shovel, enter and examine the floor trapdoor. Resolve the fight until Vladimir interrupts.",
+      "zh": "在 Kostel 小棚外检查断锹两面，入屋查地板暗门，推进战斗至 Vladimir 打断。"
+     },
+     "check": {
+      "en": "The crucifix discussion begins (1 segment).",
+      "zh": "开始十字架谈话（1 格）。"
+     },
+     "sourceIds": [
+      "story:pp-disturbed"
+     ]
+    },
+    {
+     "id": "crucifix",
+     "title": {
+      "en": "Return to Crina",
+      "zh": "回 Crina 处"
+     },
+     "body": {
+      "en": "Ask for Kvet’s crucifix back if you intend to return it. Report to Crina; decline the additional reburial to keep the one-segment budget.",
+      "zh": "要归还就索回 Kvet 十字架，再去 Crina 汇报；拒绝额外重新填墓可保持一格预算。"
+     },
+     "check": {
+      "en": "The report is complete.",
+      "zh": "回报完成。"
+     },
+     "sourceIds": [
+      "story:pp-disturbed"
+     ]
+    }
+   ],
+   "success": {
+    "text": {
+     "en": "Finish Crina’s conversation, with the crucifix returned or the alternative explanation chosen.",
+     "zh": "完成 Crina 对话，归还十字架或选择另一解释。"
+    },
+    "sourceIds": [
+     "story:pp-disturbed"
+    ]
+   },
+   "branches": [
+    {
+     "text": {
+      "en": "Keeping the secret and leaving the crucifix with Vladimir is a separate resolution. Reburying costs another 1 regardless of that choice.",
+      "zh": "保密且把十字架留给 Vladimir 是另一结局。无论之前怎样选择，重新填墓另花 1。"
+     },
+     "sourceIds": [
+      "story:pp-disturbed"
+     ]
+    }
+   ],
+   "recovery": [
+    {
+     "text": {
+      "en": "Lost trail near the armorer: enter the alley and inspect the shovel by the shed. Do not search only the graveyard.",
+      "zh": "在护甲商附近跟丢时进巷，查小棚旁铁锹；别只在墓园找。"
+     },
+     "sourceIds": [
+      "story:pp-disturbed"
+     ]
+    }
+   ],
+   "rewards": [
+    {
+     "label": {
+      "en": "250 XP and 25 denarii (PowerPyx)",
+      "zh": "250 XP 与 25 denarii（PowerPyx）"
+     },
+     "condition": {
+      "en": "At quest completion; incidental loot can vary.",
+      "zh": "任务完成时；额外搜刮物品可能不同。"
+     },
+     "sourceIds": [
+      "story:pp-disturbed"
+     ]
+    }
+   ],
+   "planningNotes": [
+    {
+     "text": {
+      "en": "1 for the investigation, +1 for reburial. Both the seven- and eight-slot routes decline reburial.",
+      "zh": "调查 1，重新填墓另 1。七格和八格路线都拒绝重新填墓。"
+     },
+     "sourceIds": [
+      "story:pp-disturbed"
+     ]
+    }
+   ],
+   "planning": {
+    "scope": "prologue",
+    "phase": "day",
+    "cost": {
+     "kind": "range",
+     "min": 1,
+     "max": 2
+    },
+    "prerequisites": [
+     "all-good-things"
+    ],
+    "excludes": [],
+    "completeness": "partial",
+    "sourceIds": [
+     "story:pp-disturbed"
+    ]
+   },
+   "sourceIds": [
+    "story:pp-disturbed"
+   ]
+  }
+ }
+}

@@ -1,0 +1,15 @@
+<!doctype html>
+<html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Leonida · Companion de campanha</title><link rel="stylesheet" href="leaflet.css"><link rel="stylesheet" href="companion.css"></head>
+<body><header><b>LEONIDA</b><span>Companion de campanha</span><a href="atlas.html">Atlas completo ↗</a></header>
+<main><div id="map" aria-label="Mapa interativo de Leonida"></div><section>
+<small id="chapter"></small><h1 id="title"></h1><progress id="bar" value="0" max="91"></progress><p id="count"></p>
+<aside id="exit-notice" hidden></aside><p id="summary"></p><button id="locate"></button><p id="instruction"></p><aside id="warning" hidden></aside><div id="deadlines"></div><div id="stops"></div>
+<p class="actions"><button id="next">Concluir e avançar</button><button id="undo">Desfazer</button></p>
+<details><summary>Explorar colecionáveis</summary><p>Selecione uma categoria e toque nos pontos para registrar a coleta. Os pinos incluem capítulos futuros.</p><select id="category" aria-label="Categoria de colecionáveis"></select><p id="collected"></p></details>
+<details><summary id="goal-title"></summary>
+<p>Copie os totais do menu de progresso do jogo. Para as categorias ligadas ao mapa, vale o maior valor entre a contagem local e a informada. A lista mede metas atingidas. O percentual oficial aparece no jogo.</p>
+<div id="goal-list"></div><a href="https://www.powerpyx.com/gta-6-100-completion-checklist-guide/" target="_blank" rel="noopener">Critérios de conclusão</a></details>
+<button id="replan">Recalcular paradas</button> <small id="sync" role="status"></small>
+<small id="status" role="status"></small></section></main>
+<script src="leaflet.js"></script><script src="map-icons.js"></script><script src="map-points.js"></script><script src="campaign.js"></script><script src="missables.js"></script><script src="sidequests.js"></script><script src="core.js"></script><script src="itinerary.js"></script><script src="companion.js"></script><script src="tracker.js"></script><script src="sync.js"></script><script>render()</script></body></html>

@@ -1,0 +1,683 @@
+[
+ {
+  "id": "duelist-preset",
+  "title": "Select the Duelist preset before starting your run",
+  "stage": "prologue",
+  "risk": "cutoff",
+  "goals": [
+   "endings",
+   "family",
+   "prologue"
+  ],
+  "cutoff": "New game difficulty selection",
+  "safeAction": "Choose the Duelist preset from the start if you are aiming for Uphill Battle, and rescue Coen’s family before the 30-day deadline expires.",
+  "spoiler": "Uphill Battle requires playing the entire campaign on Duelist and saving the people of Laslea, rather than raising the difficulty right before the final fight.",
+  "links": [
+   {
+    "label": "Difficulty presets & Action/RPG settings",
+    "href": "/dawnwalker/systems#difficulty"
+   },
+   {
+    "label": "Uphill Battle achievement",
+    "href": "/guides/achievements#uphill-battle"
+   }
+  ],
+  "journeyGoal": {
+   "entryId": "achievement:uphill-battle",
+   "kind": "visit",
+   "label": "Uphill Battle"
+  }
+ },
+ {
+  "id": "page-turner-shed",
+  "title": "Stay for Latin and collect all 11 shed herbs in Page-Turner",
+  "stage": "prologue",
+  "risk": "cutoff",
+  "goals": [
+   "romances",
+   "prologue"
+  ],
+  "cutoff": "Leaving Anca’s hut with Esme’s herbs",
+  "safeAction": "Choose “Gladly – I’ve missed it too.” (2 time units) during Withering Away to start Page-Turner, then collect all 11 Dried Herbs in the damaged shed — including the three behind the open door even if the objective already says Help Anca.",
+  "spoiler": "Finish the Latin lesson (“Fear?” and “Lightning?”) and tend Anca’s injured back before returning home. At Pieter’s stove, use hot water and three spoonfuls of herbs, then offer Esme a story.",
+  "links": [
+   {
+    "label": "Stay or leave & Latin answers",
+    "href": "/guides/withering-away#stay-or-leave"
+   },
+   {
+    "label": "All 11 shed herb locations",
+    "href": "/guides/withering-away#shed-herbs"
+   }
+  ],
+  "journeyGoal": {
+   "entryId": "quest:page-turner",
+   "kind": "visit",
+   "label": "Page-Turner"
+  }
+ },
+ {
+  "id": "deep-down-lazar",
+  "title": "Enter Deep Down before Evening and loot the underground ruins",
+  "stage": "prologue",
+  "risk": "timed",
+  "goals": [
+   "rewards",
+   "prologue"
+  ],
+  "cutoff": "Evening phase & Sacred Covenant Blood Mass",
+  "safeAction": "Check Journal rather than the sky and enter the Blackwater Hollow cave before Evening to reach Lazar alive. Loot Mireleaf Bracers from the central sarcophagus (the lid looks closed even when Loot opens) and Undead Warrior’s Sword from the Forgotten Guardian, then return to Gavril before waiting with Pieter.",
+  "spoiler": "Entering after Evening changes Lazar’s encounter to a corpse inspection, though you can still complete the investigation and return to Gavril before the Blood Mass.",
+  "saveAdvice": "Save manually before dropping into the cave hole near Blackwater Hollow.",
+  "links": [
+   {
+    "label": "Deep Down Evening window & route",
+    "href": "/quests/deep-down#lazar-and-underground"
+   },
+   {
+    "label": "Mireleaf Bracers sarcophagus",
+    "href": "/guides/mireleaf-bracers"
+   },
+   {
+    "label": "Forgotten Guardian & sword pickup",
+    "href": "/guides/forgotten-guardian"
+   }
+  ],
+  "journeyGoal": {
+   "entryId": "quest:deep-down",
+   "kind": "visit",
+   "label": "Deep Down"
+  }
+ },
+ {
+  "id": "prologue-village-handins",
+  "title": "Turn in Blasphemy, On the Run and Enter Not before waiting for Mass",
+  "stage": "prologue",
+  "risk": "cutoff",
+  "goals": [
+   "prologue",
+   "rewards"
+  ],
+  "cutoff": "Choosing “I’ll wait with you until Mass.” in Sacred Covenant",
+  "safeAction": "Report back to Gremla in Blasphemy and finish Iorgu’s pig errand in On the Run before skipping the remaining prologue daylight with Pieter. In Enter Not, loot the chest’s optional Recipe for Mending Ointment and decide whether to give Ursula’s St. Jude figurine to Father Florin now or save it for the later church return.",
+  "spoiler": "Confronting Premysl alone does not finish Blasphemy without returning to Gremla. Handing the figurine to Florin before Mass ends with him declaring he will destroy it under vrakhiri laws, whereas keeping it saves the return for Laslea Church after the Mass.",
+  "links": [
+   {
+    "label": "What to finish before Blood Mass",
+    "href": "/quests/sacred-covenant#before-waiting"
+   },
+   {
+    "label": "Blasphemy clues & hand-in",
+    "href": "/quests/blasphemy"
+   },
+   {
+    "label": "Enter Not figurine hand-in options",
+    "href": "/quests/enter-not#return-before-mass"
+   }
+  ],
+  "journeyGoal": {
+   "entryId": "quest:sacred-covenant",
+   "kind": "visit",
+   "label": "Sacred Covenant"
+  }
+ },
+ {
+  "id": "church-pew-talks",
+  "title": "Talk to Anca and villagers inside Laslea Church before sitting down",
+  "stage": "prologue",
+  "risk": "cutoff",
+  "goals": [
+   "romances",
+   "prologue"
+  ],
+  "cutoff": "Sitting beside Pieter and Esme in Sacred Covenant",
+  "safeAction": "Speak with any villagers you want to hear before taking your seat with Pieter and Esme, which starts the sermon immediately. Anca sits to Vladimir’s right on the pew behind your family.",
+  "spoiler": "Talking to Anca in the church offers an optional early personal line before the Blood Mass sequence begins; her later campaign quests remain required for her romance.",
+  "links": [
+   {
+    "label": "Find Anca’s pew before the sermon",
+    "href": "/quests/sacred-covenant#church-conversations"
+   }
+  ]
+ },
+ {
+  "id": "bad-blood-vladimir",
+  "title": "Refuse surrender and rescue Vladimir during Bad Blood",
+  "stage": "prologue",
+  "risk": "cutoff",
+  "goals": [
+   "prologue",
+   "romances"
+  ],
+  "cutoff": "Going quietly with Brencis’s soldiers or skipping the blood trail",
+  "safeAction": "After escaping the silver mine in Bad Blood, refuse to go along with the two soldiers on the road so the optional Find Vladimir trail stays available, defeat the guards outside the burning house and talk him out.",
+  "spoiler": "Choosing “I don’t think so.” keeps Vladimir’s trail open. Outside the burning house, “Come out, or you’ll die there.” → “It’s still me.” → “I do, yes.” brings him out safely, and his shortcut saves 1 segment on the return trip so the combined cost matches heading straight back.",
+  "links": [
+   {
+    "label": "Bad Blood Vladimir rescue steps",
+    "href": "/quests/bad-blood#vladimir"
+   }
+  ],
+  "journeyGoal": {
+   "entryId": "quest:bad-blood",
+   "kind": "visit",
+   "label": "Bad Blood"
+  }
+ },
+ {
+  "id": "thirty-day-rescue-clock",
+  "title": "Protect the 30-day (480-segment) family rescue deadline",
+  "stage": "campaign-clock",
+  "risk": "timed",
+  "goals": [
+   "family",
+   "endings"
+  ],
+  "cutoff": "Day 30 expiry (480 segments; 496 with Tsarina’s +1 day)",
+  "safeAction": "Watch the hourglass cost on quests, shrine waiting and skill learning after the prologue. Claim the Sanzhani Tsarina’s special +1 day reward when available, and check the updated clock before committing to multi-segment chains.",
+  "spoiler": "Running out of the rescue window does not immediately end the game, but it converts final assaults into revenge outcomes, costs your family’s survival and locks out In the Nick of Time and Uphill Battle.",
+  "saveAdvice": "Keep a separate manual save before long multi-segment chains or major time skips.",
+  "links": [
+   {
+    "label": "How the 30-day clock & +1 day work",
+    "href": "/guides/time-system#rescue-deadline"
+   },
+   {
+    "label": "In the Nick of Time achievement",
+    "href": "/guides/achievements#in-the-nick-of-time"
+   },
+   {
+    "label": "Track campaign time in Adventure Journal",
+    "href": "/tools/journey#plan-your-time"
+   }
+  ],
+  "journeyGoal": {
+   "entryId": "achievement:in-the-nick-of-time",
+   "kind": "visit",
+   "label": "In the Nick of Time"
+  }
+ },
+ {
+  "id": "crake-one-day-deadline",
+  "title": "Agree to follow Crake and meet Marat within 1 in-game day (16 segments)",
+  "stage": "campaign-clock",
+  "risk": "timed",
+  "goals": [
+   "romances",
+   "endings"
+  ],
+  "cutoff": "Leaving Drogos without agreeing, or letting 16 segments pass in A Closer Look",
+  "safeAction": "After Distant Shadows, when Crake storms out and Drogos speaks to you, answer “I’ll go talk to him.” to unlock A Closer Look. Leave Svartrau via South Gate (or Svartrau South shrine) and reach Marat before the timer expires and before starting Rise at Dawn.",
+  "spoiler": "In the campfire clearing, choose “I’m worried about you. What’s wrong?” to stay on the disclosure and romance branch. Pressing “You’re hiding something…” and then backing down finishes the quest for 500 XP and 1 Skill Point while permanently skipping both The Manumit and his romance.",
+  "saveAdvice": "Save manually before stepping into Marat’s clearing south of Svartrau’s wall.",
+  "links": [
+   {
+    "label": "Crake / Marat dialogue & South Gate route",
+    "href": "/guides/romance#crake"
+   },
+   {
+    "label": "Distant Shadows walkthrough",
+    "href": "/quests/distant-shadows"
+   },
+   {
+    "label": "The Manumit achievement",
+    "href": "/guides/achievements#the-manumit"
+   }
+  ],
+  "journeyGoal": {
+   "entryId": "quest:a-closer-look",
+   "kind": "visit",
+   "label": "A Closer Look"
+  }
+ },
+ {
+  "id": "lacra-night-expedition",
+  "title": "Start Lacra’s Night of Horrors early at night — before Midnight Reckoning",
+  "stage": "campaign-clock",
+  "risk": "timed",
+  "goals": [
+   "romances",
+   "rewards",
+   "endings"
+  ],
+  "cutoff": "Choosing the assault line at Lacra’s tower, or letting night end mid-expedition",
+  "safeAction": "After Our Rotten Roots and one full-day wait (16 segments), visit Lacra at Westridge Outpost Tower near the start of the night and pick “You had some idea to talk through?” before “It’s time to deal with Brencis.” The main investigation spends 6 segments (8 hours), so starting late risks reaching dawn.",
+  "spoiler": "Finishing after night ends can miss Lacra’s romance scene. Along this expedition, inspect the outdoor severed arm for Relic of St. Tobias before entering the crypt, inspect the crypt body twice for The Vrakhir, eat the mandrake for Mandrake Ward, and take her blood or phial for Mesmerise.",
+  "saveAdvice": "Drop a manual save at Westridge Outpost Shrine before speaking with Lacra at the tower.",
+  "links": [
+   {
+    "label": "Expedition vs assault choice",
+    "href": "/guides/lacra-questline#choose-the-expedition"
+   },
+   {
+    "label": "Lacra romance timing & dialogue",
+    "href": "/guides/romance#lacra"
+   },
+   {
+    "label": "Relic of St. Tobias outdoor pickup",
+    "href": "/guides/relic-of-st-tobias#find-the-severed-arm"
+   }
+  ],
+  "journeyGoal": {
+   "entryId": "quest:the-night-of-horrors",
+   "kind": "visit",
+   "label": "The Night of Horrors"
+  }
+ },
+ {
+  "id": "night-blood-craving",
+  "title": "Keep Blood Reserve above 1 segment before nighttime quest dialogues",
+  "stage": "campaign-clock",
+  "risk": "cutoff",
+  "goals": [
+   "romances",
+   "rewards"
+  ],
+  "cutoff": "Starting a night quest conversation at 1 Blood Reserve segment",
+  "safeAction": "Drink a blood vial or feed before speaking to quest NPCs at night, particularly after Edict V curfew reduces pedestrians outdoors.",
+  "spoiler": "With only one Blood Reserve segment remaining, Blood Craving can take over during night dialogue and make Coen drain the person he is speaking to.",
+  "links": [
+   {
+    "label": "Blood Craving & quickslot vials",
+    "href": "/guides/vampire-healing#blood-craving"
+   },
+   {
+    "label": "Edict V curfew warning",
+    "href": "/guides/infamy-and-edicts#curfew"
+   }
+  ]
+ },
+ {
+  "id": "anca-ruins-survival",
+  "title": "Clear every enemy in the ruins before leaving Anca in Stronger Than Achilles",
+  "stage": "companions-romances",
+  "risk": "cutoff",
+  "goals": [
+   "romances"
+  ],
+  "cutoff": "Leaving Anca waiting while enemies remain alive nearby",
+  "safeAction": "Begin Stronger Than Achilles early in the day, clear both the preparation room and the adjoining side chamber past the corridor before leaving Anca waiting, and return during daytime before starting unrelated tasks.",
+  "spoiler": "Leaving Anca with living enemies nearby can kill her and permanently fail Stronger Than Achilles, cutting off the Font decision, Sins of the Past and her inn romance conversation.",
+  "saveAdvice": "Save manually before leaving Anca or advancing time during Stronger Than Achilles.",
+  "links": [
+   {
+    "label": "How to keep Anca alive",
+    "href": "/guides/romance#keep-anca-alive"
+   },
+   {
+    "label": "Where Old Devils Lie lead-in",
+    "href": "/quests/where-old-devils-lie"
+   }
+  ],
+  "journeyGoal": {
+   "entryId": "quest:stronger-than-achilles",
+   "kind": "visit",
+   "label": "Stronger Than Achilles"
+  }
+ },
+ {
+  "id": "lacra-nish-and-uriashi",
+  "title": "Spare Nish properly and keep the Uriashi village peaceful",
+  "stage": "companions-romances",
+  "risk": "exclusive",
+  "goals": [
+   "romances",
+   "rewards",
+   "endings"
+  ],
+  "cutoff": "First Nish negotiation (A Friend Like This) & Uriashi standoff (Song of the Mountain)",
+  "safeAction": "Agree to question Nish first during A Friend Like This and spare him only after learning about the village. During Song of the Mountain, de-escalate the Uriashi village guard confrontation so village vendors and the Elder’s separate request remain available.",
+  "spoiler": "Demanding “The uriash is going free” too early can end Lacra’s cooperation; choose “Gladly. But we will actually talk.” and later “You’re not killing him.” At the village, use “Lacra, calm down.” → “Nobody needs to die.” → “Can we stop with the hostilities?” to keep A Mother’s Plea (Soul Stigma Manual) and local shops.",
+  "links": [
+   {
+    "label": "Spare Nish & keep Lacra’s route",
+    "href": "/guides/lacra-questline#spare-nish"
+   },
+   {
+    "label": "Peaceful Uriashi village dialogue",
+    "href": "/guides/lacra-questline#uriashi-village"
+   },
+   {
+    "label": "A Mother’s Plea with the Elder",
+    "href": "/guides/ocha-questline#mothers-plea"
+   }
+  ],
+  "journeyGoal": {
+   "entryId": "quest:song-of-the-mountain",
+   "kind": "visit",
+   "label": "Song of the Mountain"
+  }
+ },
+ {
+  "id": "price-of-magic-henrik",
+  "title": "Show Marcus’s Pendant to Henrik BEFORE equipping Mysterious Bracelet",
+  "stage": "companions-romances",
+  "risk": "cutoff",
+  "goals": [
+   "romances",
+   "rewards"
+  ],
+  "cutoff": "Equipping Mysterious Bracelet after The Price of Magic ritual",
+  "safeAction": "Leave the Mysterious Bracelet reward unequipped in your inventory after finishing the stone-circle ritual until you have visited Henrik’s bookshop and shown him Marcus’s Pendant.",
+  "spoiler": "Equipping Mysterious Bracelet after the ritual triggers a follow-up in which Henrik dies, permanently closing his conversation about Marcus.",
+  "links": [
+   {
+    "label": "The Price of Magic order & Henrik visit",
+    "href": "/quests/the-price-of-magic#plan-your-visit"
+   }
+  ],
+  "journeyGoal": {
+   "entryId": "quest:the-price-of-magic",
+   "kind": "visit",
+   "label": "The Price of Magic"
+  }
+ },
+ {
+  "id": "vicho-good-samaritan",
+  "title": "Question the farmhouse corpse by day and save Vicho in The Good Samaritan",
+  "stage": "companions-romances",
+  "risk": "exclusive",
+  "goals": [
+   "rewards",
+   "endings"
+  ],
+  "cutoff": "Reporting to Vicho before Compel Soul, or choosing the sunrise outcome",
+  "safeAction": "After opening Vicho’s night shop in A Study in Crimson, visit the secluded farm during daylight so you can use Compel Soul with Farmer’s Sword and Wedding Headband before confronting Vicho, then tell him the truth and offer a blood supply if you want to keep him alive.",
+  "spoiler": "Telling Vicho what happened at the farm closes the optional farmhouse soul conversation. Saving Vicho preserves his night shop and resolves The Unquenchable Thirst without his sunrise death.",
+  "links": [
+   {
+    "label": "How to save Vicho (11 replies)",
+    "href": "/quests/the-good-samaritan"
+   },
+   {
+    "label": "Unlock Vicho’s shop first",
+    "href": "/quests/a-study-in-crimson"
+   }
+  ],
+  "journeyGoal": {
+   "entryId": "quest:the-good-samaritan",
+   "kind": "visit",
+   "label": "The Good Samaritan"
+  }
+ },
+ {
+  "id": "farkas-dusan-ring",
+  "title": "Check Dusan’s fate before giving the ring to Farkas",
+  "stage": "companions-romances",
+  "risk": "exclusive",
+  "goals": [
+   "romances",
+   "endings"
+  ],
+  "cutoff": "Choosing the ring recipient in Farkas’s questline",
+  "safeAction": "Decide whether your priority is keeping Dusan alive or honouring Farkas’s request before handing over the ring.",
+  "spoiler": "Giving Farkas the ring results in his healing attempt killing Dusan (opening a daytime Compel Soul scene at their Parlita house with Short Journal and Bloodied Knife); giving it to the alternative recipient is the branch that keeps Dusan alive.",
+  "links": [
+   {
+    "label": "Farkas, Dusan & ring outcomes",
+    "href": "/characters/farkas#dusan"
+   },
+   {
+    "label": "The Lunar Game walkthrough",
+    "href": "/quests/the-lunar-game"
+   }
+  ],
+  "journeyGoal": {
+   "entryId": "quest:the-lunar-game",
+   "kind": "visit",
+   "label": "The Lunar Game"
+  }
+ },
+ {
+  "id": "judge-executioner-branko",
+  "title": "Read the Ledger of Prisoners before deciding Branko’s fate",
+  "stage": "companions-romances",
+  "risk": "exclusive",
+  "goals": [
+   "endings"
+  ],
+  "cutoff": "Freeing or condemning Branko at the St. Tyna’s Grove fort",
+  "safeAction": "Walk uphill to the tent opposite the ruined outpost’s entrance and read Ledger of Prisoners before resolving the cage dispute in Judge and Executioner.",
+  "spoiler": "The ledger orders Aldin and Gert to be tortured while exempting Branko. Your decision permanently changes what you find on the later visit to the woodcutters’ camp.",
+  "links": [
+   {
+    "label": "Ledger clue & Branko outcomes",
+    "href": "/quests/judge-and-executioner#ledger"
+   }
+  ],
+  "journeyGoal": {
+   "entryId": "quest:ambruss-dungeons-judge-and-executioner",
+   "kind": "visit",
+   "label": "Judge and Executioner"
+  }
+ },
+ {
+  "id": "anca-font-decision",
+  "title": "Compare all three Font of Life outcomes before leaving Stronger Than Achilles",
+  "stage": "choices-rewards",
+  "risk": "exclusive",
+  "goals": [
+   "romances",
+   "rewards"
+  ],
+  "cutoff": "Font of Life decision inside Stronger Than Achilles",
+  "safeAction": "Decide who uses the Font before triggering the interaction — the later inn conversation will not reopen this choice. Check the Decision planner or spoiler panel below before committing.",
+  "spoiler": "Letting Coen drink grants Font of Life (human Health regenerates outside combat, not vampire Blood Reserve at night); letting Anca use it opens an expanded, variable shop selection and leads smoothly into her inn romance; destroying the Font awards Ancient Greaves.",
+  "saveAdvice": "Save manually right before deciding at the Font.",
+  "links": [
+   {
+    "label": "Compare the three Font choices",
+    "href": "/guides/romance#anca-font-choice"
+   },
+   {
+    "label": "Ancient Greaves stats",
+    "href": "/armor#ancient-greaves"
+   }
+  ]
+ },
+ {
+  "id": "saint-relic-sacrifice",
+  "title": "Use a non-wearable saint’s relic for Arbiter’s Armour",
+  "stage": "choices-rewards",
+  "risk": "exclusive",
+  "goals": [
+   "rewards",
+   "endings"
+  ],
+  "cutoff": "Handing a relic component to Nareh in A Bulwark Against Darkness",
+  "safeAction": "Read the exact item name before handing a relic to Nareh: whichever eligible relic you pick is permanently consumed. Use Saint’s Tibia or The Relic of St. Tobias so you keep wearable amulets such as The Relic of St. Dasius (collect it on Howling Keep’s 2nd floor in Update 1.1+; Vicho no longer stocks it).",
+  "spoiler": "Saint’s Tibia lies on a corpse beneath the bridge at St. Tyna’s Convent; The Relic of St. Tobias is on the outdoor trail in The Night of Horrors. Sacrificing St. Dasius permanently destroys a Unique amulet (+8% magic damage, −8% magic Health cost, +8% active & +15% passive charge restoration).",
+  "links": [
+   {
+    "label": "Compare all 5 eligible saint relics",
+    "href": "/guides/saint-relics#relic-options"
+   },
+   {
+    "label": "St. Dasius pickup in Howling Keep",
+    "href": "/quests/the-cycle-of-love#optional-relic"
+   },
+   {
+    "label": "Arbiter’s Regalia achievement",
+    "href": "/guides/achievements#arbiters-regalia"
+   }
+  ],
+  "journeyGoal": {
+   "entryId": "quest:a-bulwark-against-darkness",
+   "kind": "visit",
+   "label": "A Bulwark Against Darkness"
+  }
+ },
+ {
+  "id": "hive-isbrands-plate",
+  "title": "Loot Isbrand’s Plate before advancing the Hive and Seek conversation",
+  "stage": "choices-rewards",
+  "risk": "cutoff",
+  "goals": [
+   "rewards"
+  ],
+  "cutoff": "Triggering the closing conversation beside Isbrand",
+  "safeAction": "Open the chest beside Isbrand near the end of Hive and Seek for Isbrand’s Plate before the next conversation advances the quest, and keep the Hive negotiation dialogue ready after Chonk.",
+  "spoiler": "To persuade the kobold Hive peacefully after defeating Chonk, answer “Calm down and think for a moment.” → “You can’t all eat at once.” → “You will lose your bond if you eat it.”",
+  "links": [
+   {
+    "label": "Isbrand’s Plate & Lacra rewards",
+    "href": "/guides/lacra-questline#story-rewards"
+   },
+   {
+    "label": "Hive negotiation steps",
+    "href": "/guides/lacra-questline#hive-choice"
+   }
+  ],
+  "journeyGoal": {
+   "entryId": "quest:hive-and-seek",
+   "kind": "visit",
+   "label": "Hive and Seek"
+  }
+ },
+ {
+  "id": "ocha-hex-and-future",
+  "title": "Choose Andrei’s Ring for Ocha’s hex and pick her riverside future",
+  "stage": "choices-rewards",
+  "risk": "exclusive",
+  "goals": [
+   "rewards",
+   "endings"
+  ],
+  "cutoff": "Memento selection & riverside choice in The Heart Wants What It Wants",
+  "safeAction": "Explicitly select “The ring. Must be important.” when Ocha asks for Andrei’s memento if you want the hex route without a rescue fight, then choose whether Ocha stays in Svartrau or returns to her clan at the river.",
+  "spoiler": "Encouraging Ocha to stay opens Swordmastery teaching in Svartrau; sending her home opens a general-merchant stop in the Uriashi village. Both choices still allow you to complete the Elder’s separate A Mother’s Plea request if the village stayed peaceful.",
+  "links": [
+   {
+    "label": "Ocha hex & riverside outcomes",
+    "href": "/guides/ocha-questline#river-choice"
+   },
+   {
+    "label": "The Outcast achievement",
+    "href": "/guides/achievements#the-outcast"
+   }
+  ],
+  "journeyGoal": {
+   "entryId": "quest:the-heart-wants-what-it-wants",
+   "kind": "visit",
+   "label": "The Heart Wants What It Wants"
+  }
+ },
+ {
+  "id": "boss-blood-reliquaries",
+  "title": "Collect reliquary blood and save spare phials for ranks 3–4",
+  "stage": "choices-rewards",
+  "risk": "exclusive",
+  "goals": [
+   "rewards"
+  ],
+  "cutoff": "Destroying recruitment reliquaries or spending spare phials on rank 2",
+  "safeAction": "Choose [collect vrakhiri blood] instead of destroying the reliquary during Just a Bit More (Ambrus) and Taste of Power (Brencis). Once a blood ability is unlocked, buying rank 2 with 1 point and 1 segment before drinking spare phials lets free blood cover the costlier ranks 3 and 4.",
+  "spoiler": "Isbrand’s story reward in Our Rotten Roots grants a Piercing Shriek rank immediately and cannot be stored as a phial; unlocking Piercing Shriek and purchasing rank 2 beforehand saves points. If you defeat Xanthe at Svartrau Cathedral, search her charred remains separately for Corrupted Pendant.",
+  "links": [
+   {
+    "label": "All 5 boss blood sources & rank order",
+    "href": "/guides/boss-blood-abilities#rank-planning"
+   },
+   {
+    "label": "Taste of Power reliquary choice",
+    "href": "/guides/boss-blood-abilities#taste-of-power-reliquary"
+   }
+  ],
+  "journeyGoal": {
+   "entryId": "quest:xanthes-recruiters-taste-of-power",
+   "kind": "visit",
+   "label": "Taste of Power"
+  }
+ },
+ {
+  "id": "infamy-edicts-city-access",
+  "title": "Complete Svartrau shopping & Silver Trader sales before Edicts III, VI and IX",
+  "stage": "point-of-no-return",
+  "risk": "cutoff",
+  "goals": [
+   "rewards",
+   "endings"
+  ],
+  "cutoff": "Edict III (+15% prices), Edict VI (+30% prices), Edict VII (soldiers hostile) & Edict IX (Svartrau gates close)",
+  "safeAction": "Infamy caps at 900 and does not decrease by waiting. Make major manual or gear purchases before Edicts III and VI raise buying multipliers, and finish daytime Svartrau errands and Silver Trader sales (1,000 denarii total for Smuggler) before Edict IX closes the city gates.",
+  "spoiler": "Keep Silver Crucifix and Flask of Quicksilver out of your silver bundle. You can unlock the Neustadt Silver Trader via Letter with a Tip, Stained Letter or Notorious Infamy 4.",
+  "links": [
+   {
+    "label": "All 9 edicts & price calculator",
+    "href": "/guides/infamy-and-edicts#edicts"
+   },
+   {
+    "label": "Silver Trader location & Smuggler",
+    "href": "/guides/silver-trader"
+   }
+  ],
+  "journeyGoal": {
+   "entryId": "achievement:smuggler",
+   "kind": "visit",
+   "label": "Smuggler"
+  }
+ },
+ {
+  "id": "silts-tower-early-ending",
+  "title": "Save before opening the door at the top of Silts Tower (Home Sweet Home)",
+  "stage": "point-of-no-return",
+  "risk": "save-point",
+  "goals": [
+   "endings"
+  ],
+  "cutoff": "Finishing the fifth dream loop in Home Sweet Home",
+  "safeAction": "Make a manual save before opening the top-floor door in Silts Tower so you can experience the optional early ending and reload back into your main rescue campaign.",
+  "spoiler": "Continuing past the well exit for four loops and speaking to Coen’s family at the start of the fifth loop triggers the hidden Together Forever early ending.",
+  "saveAdvice": "Save manually outside the top-floor door of Silts Tower.",
+  "links": [
+   {
+    "label": "Home Sweet Home & Together Forever",
+    "href": "/guides/endings#early-ending"
+   },
+   {
+    "label": "Together Forever achievement",
+    "href": "/guides/achievements#together-forever"
+   }
+  ],
+  "journeyGoal": {
+   "entryId": "quest:home-sweet-home",
+   "kind": "visit",
+   "label": "Home Sweet Home"
+  }
+ },
+ {
+  "id": "final-departure-point-of-no-return",
+  "title": "Keep a master manual save before the final Greifberg departure or bargain",
+  "stage": "point-of-no-return",
+  "risk": "save-point",
+  "goals": [
+   "family",
+   "romances",
+   "rewards",
+   "endings"
+  ],
+  "cutoff": "Accepting Brencis’s terms, or starting A Lone Wolf’s Hunt / Midnight Reckoning / Fall Before Dusk",
+  "safeAction": "Finish open-world side quests, romances, manual purchases and skill respecs before speaking a final assault departure line. Hearing Brencis’s parley offer in A Deal with the Devil (4 night segments at Shrike’s Crag) does not lock you in — accepting his terms does.",
+  "spoiler": "Reloading your pre-departure save lets you complete The Folk Hero (solo), The Patricide (Lacra), The Knyazmaker (Crake’s manumits) and The Turncoat (Brencis’s bargain) from one campaign. Continue through the Things Will Be Different Now epilogue after defeating Brencis; finishing the Epilogue unlocks New Game+ (Update 1.2) from the main menu.",
+  "saveAdvice": "Keep one separate manual save outside Greifberg Castle — autosaves inside the castle sit past open-world shops and preparations.",
+  "links": [
+   {
+    "label": "Compare all ending routes & epilogue",
+    "href": "/guides/endings#routes"
+   },
+   {
+    "label": "Midnight Reckoning departure check",
+    "href": "/quests/midnight-reckoning"
+   },
+   {
+    "label": "Ending checkpoints on the map",
+    "href": "/maps/vale-sangora?theme=endings"
+   }
+  ],
+  "journeyGoal": {
+   "entryId": "achievement:the-blood-of-dawnwalker",
+   "kind": "visit",
+   "label": "The Blood of Dawnwalker"
+  }
+ }
+]

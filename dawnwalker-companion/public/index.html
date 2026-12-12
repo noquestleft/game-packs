@@ -1,0 +1,163 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#14100d">
+<title>Dawnwalker — acompanhamento de campanha</title>
+<link rel="stylesheet" href="/vendor/leaflet/leaflet.css">
+<link rel="stylesheet" href="/style.css">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'><circle cx='8' cy='8' r='7' fill='%23b5342f'/></svg>">
+</head>
+<body>
+
+<header class="topbar">
+  <div class="brand">
+    <h1 id="campaign-title">Carregando…</h1>
+    <p>Companheiro de campanha</p>
+  </div>
+  <div class="clock" id="clock" title="Relógio do jogo: 16 segmentos por dia, 30 dias">
+    <strong id="clock-label">—</strong>
+    <small id="clock-left">—</small>
+  </div>
+  <button class="ghost small" id="btn-menu" aria-haspopup="dialog">Ajustes</button>
+</header>
+
+<div class="progress" role="group" aria-label="Progresso da campanha">
+  <div class="progress-row"><span>Progresso</span><b id="pct">0%</b></div>
+  <div class="bar"><i id="bar" style="width:0"></i></div>
+  <div class="progress-row"><span id="counts">0 de 0 objetivos</span><span id="spent">0 segmentos</span></div>
+</div>
+
+<main class="shell">
+  <aside class="panels sidebar">
+    <div class="sheet">
+      <div class="list-head">
+        <h2>Roteiro</h2>
+        <button class="ghost small" id="btn-peek">Espiar à frente</button>
+      </div>
+      <ol class="route" id="route" aria-live="polite"></ol>
+      <p class="hidden-note" id="hidden-note"></p>
+
+      <details class="drawer" id="drawer-miss">
+        <summary>Conteúdo perecível</summary>
+        <div class="miss" id="miss-list"><p class="locked">Carregando…</p></div>
+      </details>
+
+      <details class="drawer" id="drawer-log">
+        <summary>Histórico</summary>
+        <ol class="route" id="log-list"></ol>
+      </details>
+    </div>
+  </aside>
+
+  <div class="map-pane">
+    <div id="map" aria-label="Mapa de Vale Sangora"></div>
+    <div class="map-foot">
+      <button type="button" class="ghost small" id="map-hint" aria-label="Centralizar objetivo atual">Objetivo</button>
+      <button class="ghost small" id="btn-layers">Camadas</button>
+      <button class="ghost small" id="btn-fix" aria-pressed="false">Corrigir pinos</button>
+    </div>
+  </div>
+
+  <section class="panels detail">
+    <div class="sheet">
+      <div id="hazard-slot"></div>
+
+      <article class="card" id="current-card" aria-live="polite">
+        <p class="quest" id="cur-quest">—</p>
+        <h2 id="cur-title" tabindex="-1">Sem objetivo ativo</h2>
+        <div class="meta" id="cur-meta"></div>
+        <p class="instruction" id="cur-instruction"></p>
+        <ul class="reqs" id="cur-reqs"></ul>
+        <div id="planner"></div><p class="check" id="cur-check" hidden></p>
+        <div class="actions">
+          <button class="primary" id="btn-complete">Concluir e avançar</button>
+          <button class="ghost" id="btn-skip" title="Marcar como pulado sem creditar tempo">Pular</button>
+        </div>
+      </article>
+
+      <details class="card" id="recovery" hidden></details>
+      <details class="card" id="forecast" hidden><summary id="time-summary"></summary><div id="simulation"></div></details>
+      <details class="card" id="inventory" hidden></details>
+      <details id="explore" class="card" hidden>
+        <summary id="explore-count"></summary>
+        <p class="instruction">Abra um local para vê-lo no mapa. Se houver prazo ativo, deixe o desvio para depois.</p>
+        <button type="button" class="ghost small" id="return-current">Voltar ao objetivo</button>
+        <div id="places-here"></div>
+        <details id="earlier-places">
+          <summary id="earlier-count"></summary>
+          <div id="places-before"></div>
+        </details>
+      </details>
+
+      <article class="card next-card" id="next-card">
+        <p class="quest">A seguir</p>
+        <h2 id="next-title">—</h2>
+        <p class="instruction locked" id="next-hint"></p>
+      </article>
+
+      <p class="hidden-note" id="detail-note"></p>
+    </div>
+  </section>
+</main>
+
+<div class="toast-area" id="toasts" aria-live="assertive"></div>
+
+<dialog id="dlg-menu">
+  <form method="dialog">
+    <div class="dlg-head"><h2>Ajustes</h2><button class="ghost small" value="close" aria-label="Fechar">✕</button></div>
+    <div class="dlg-body">
+      <h3 class="serif">Campanha</h3>
+      <label for="sel-campaign">Campanha ativa</label>
+      <select id="sel-campaign"></select>
+      <label for="import-text">Importar campanha (JSON)</label>
+      <input type="file" id="import-file" accept="application/json,.json">
+      <textarea id="import-text" placeholder='{"id":"minha-rota","title":"…","steps":[…]}'></textarea>
+      <p class="err" id="import-err"></p>
+      <h3 class="serif" style="margin-top:18px">Relógio</h3>
+      <div style="display:flex;gap:8px">
+        <div style="flex:1"><label for="in-day">Dia</label><input id="in-day" type="number" min="1" max="30" inputmode="numeric"></div>
+        <div style="flex:1"><label for="in-seg">Segmento (0–15)</label><input id="in-seg" type="number" min="0" max="15" inputmode="numeric"></div>
+      </div>
+      <label style="display:flex;gap:8px;align-items:center;margin-top:12px">
+        <input type="checkbox" id="chk-recalc"> Recalcular o tempo somando os objetivos concluídos
+      </label>
+      <h3 class="serif" style="margin-top:18px">Correções</h3>
+      <button type="button" class="ghost" id="btn-recalc">Recalcular roteiro</button>
+      <button type="button" class="ghost" id="btn-undo">Desfazer último passo</button>
+      <button type="button" class="ghost" id="btn-reset" style="margin-top:8px">Reiniciar progresso da campanha</button>
+      <p class="err" id="menu-err"></p>
+    </div>
+    <div class="dlg-foot"><button value="close">Fechar</button><button class="primary" id="btn-save-menu" type="button">Salvar ajustes</button></div>
+  </form>
+</dialog>
+
+<dialog id="dlg-layers">
+  <form method="dialog">
+    <div class="dlg-head"><h2>Camadas do mapa</h2><button class="ghost small" value="close" aria-label="Fechar">✕</button></div>
+    <div class="dlg-body" id="layer-list"></div>
+    <div class="dlg-foot"><button value="close">Fechar</button></div>
+  </form>
+</dialog>
+
+<dialog id="dlg-detail">
+  <form method="dialog">
+    <div class="dlg-head"><h2 id="d-title">—</h2><button class="ghost small" value="close" aria-label="Fechar">✕</button></div>
+    <div class="dlg-body" id="d-body"></div>
+    <div class="dlg-foot" id="d-foot"><button value="close">Fechar</button></div>
+  </form>
+</dialog>
+
+<dialog id="dlg-pin">
+  <form id="pin-form">
+    <div class="dlg-head"><h2>PIN</h2></div>
+    <div class="dlg-body"><label for="pin-input">Informe o PIN deste companion</label><input id="pin-input" type="password" inputmode="numeric" autocomplete="one-time-code"><p class="err" id="pin-err"></p></div>
+    <div class="dlg-foot"><button class="primary">Entrar</button></div>
+  </form>
+</dialog>
+
+<script src="/vendor/leaflet/leaflet.js"></script>
+<script src="/vale.js"></script><script src="/app.js"></script>
+</body>
+</html>

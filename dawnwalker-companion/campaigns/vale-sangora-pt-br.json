@@ -1,0 +1,3438 @@
+{
+  "schema": 1,
+  "id": "vale-sangora-pt-br",
+  "title": "Vale Sangora · Campanha guiada",
+  "subtitle": "Normal · Dez capítulos em português · História e exploração",
+  "spoilerDefault": "steps",
+  "steps": [
+    {
+      "id": "vale-00-01",
+      "title": "Siga o rastro de Lunka",
+      "quest": "00.01 · All Good Things",
+      "instruction": "Comece na dificuldade Equilibrada. Atravesse a garganta, rasteje pelo túnel marcado e passe pela fenda no gelo.",
+      "check": "Você alcançou o encontro com os soldados.",
+      "x": 10285.82,
+      "y": 729.316,
+      "phase": "both",
+      "region": "Vale Sangora",
+      "optional": false,
+      "requires": [],
+      "source": "https://dawnwalkergameguide.wiki/map?marker=objective-54346bcd45005a94a075b9989a9959f8 · https://www.powerpyx.com/the-blood-of-dawnwalker-walkthrough-all-quests/",
+      "segments": 0
+    },
+    {
+      "id": "vale-00-02",
+      "title": "Conclua o tutorial",
+      "quest": "00.02 · All Good Things",
+      "instruction": "Siga os comandos de combate e esquiva na tela.",
+      "check": "A travessia voltou a ser o objetivo ativo.",
+      "x": 10310.544,
+      "y": 607.022,
+      "phase": "both",
+      "region": "Vale Sangora",
+      "optional": false,
+      "requires": [
+        "vale-00-01"
+      ],
+      "source": "https://dawnwalkergameguide.wiki/map?marker=objective-b740da614d76c2fec95011bc9b24e9d1 · https://www.powerpyx.com/the-blood-of-dawnwalker-walkthrough-all-quests/",
+      "segments": 0
+    },
+    {
+      "id": "vale-00-03",
+      "title": "Entre na igreja",
+      "quest": "00.03 · All Good Things",
+      "instruction": "Acompanhe Lunka e use as travessias do tutorial até a porta.",
+      "check": "A sequência seguinte começou.",
+      "x": 10592.976,
+      "y": 320.689,
+      "phase": "both",
+      "region": "Vale Sangora",
+      "optional": false,
+      "requires": [
+        "vale-00-02"
+      ],
+      "source": "https://dawnwalkergameguide.wiki/map?marker=objective-8f7154404a72d9c0becdca9a92c0f485 · https://www.powerpyx.com/the-blood-of-dawnwalker-walkthrough-all-quests/",
+      "segments": 0
+    },
+    {
+      "id": "vale-00-04",
+      "title": "Vista as roupas do baú",
+      "quest": "00.04 · Withering Away",
+      "instruction": "Em casa, abra o baú de roupas e equipe as peças.",
+      "check": "O diário pede lenha.",
+      "x": 7803.836,
+      "y": 2865.379,
+      "phase": "both",
+      "region": "Laslea Glen",
+      "optional": false,
+      "requires": [
+        "vale-00-03"
+      ],
+      "source": "https://dawnwalkergameguide.wiki/map?marker=objective-4348e20d44b3cbe5095cebbddfc50ab1 · https://www.powerpyx.com/the-blood-of-dawnwalker-walkthrough-all-quests/",
+      "segments": 0
+    },
+    {
+      "id": "vale-00-05",
+      "title": "Separe a lenha",
+      "quest": "00.05 · Withering Away",
+      "instruction": "Corte a lenha indicada junto à casa.",
+      "check": "Você já pode abastecer o fogão.",
+      "x": 7792.659,
+      "y": 2885.823,
+      "phase": "day",
+      "region": "Laslea Glen",
+      "optional": false,
+      "requires": [
+        "vale-00-04"
+      ],
+      "source": "https://dawnwalkergameguide.wiki/map?marker=objective-c5abc64b487d8adc0027c1967076f363 · https://www.powerpyx.com/the-blood-of-dawnwalker-walkthrough-all-quests/",
+      "segments": 0
+    },
+    {
+      "id": "vale-00-06",
+      "title": "Abasteça o fogão",
+      "quest": "00.06 · Withering Away",
+      "instruction": "Coloque a lenha no fogão e siga a conversa com Pieter.",
+      "check": "O café da manhã terminou.",
+      "x": 7775.616,
+      "y": 2876.842,
+      "phase": "day",
+      "region": "Laslea Glen",
+      "optional": false,
+      "requires": [
+        "vale-00-05"
+      ],
+      "source": "https://dawnwalkergameguide.wiki/map?marker=objective-9cb84107495cd67b6527168a4d9c95c0 · https://www.powerpyx.com/the-blood-of-dawnwalker-walkthrough-all-quests/",
+      "segments": 0
+    },
+    {
+      "id": "vale-00-07",
+      "title": "Prepare-se para sair",
+      "quest": "00.07 · Withering Away",
+      "instruction": "Pegue seus pertences após o café. Salve ao sair de casa. O prólogo tem oito blocos até a missa. O contador de 30 dias será usado depois.",
+      "check": "Yanna está disponível na descida.",
+      "x": 7771.358,
+      "y": 2898.433,
+      "phase": "day",
+      "region": "Laslea Glen",
+      "optional": false,
+      "requires": [
+        "vale-00-06"
+      ],
+      "source": "https://dawnwalkergameguide.wiki/map?marker=objective-5448d5514fac4a766b5ed7942da86d26 · https://www.powerpyx.com/the-blood-of-dawnwalker-walkthrough-all-quests/",
+      "segments": 0
+    },
+    {
+      "id": "vale-01-01",
+      "title": "Aceite o convite de Yanna",
+      "quest": "01.01 · Isca viva · Live Bait",
+      "instruction": "Manhã 1. Saia de casa e aceite ajudar Yanna. Recuse o pega-pega.",
+      "check": "Yanna e as crianças seguem para o rio.",
+      "x": 7696.393,
+      "y": 2936.111,
+      "phase": "unknown",
+      "region": "Laslea Glen",
+      "optional": true,
+      "requires": [
+        "vale-00-07"
+      ],
+      "source": "https://dawnwalkergameguide.wiki/map?marker=quest-3cb0d44046ecab3ec70441a7f59166e0 · https://www.powerpyx.com/the-blood-of-dawnwalker-walkthrough-all-quests/",
+      "segments": 0,
+      "requirements": [
+        "Durante o prólogo, os blocos indicados nas instruções usam o relógio da vila. Mantenha o contador da campanha em zero até o mundo aberto."
+      ]
+    },
+    {
+      "id": "vale-01-02",
+      "title": "Monte as quatro varas",
+      "quest": "01.02 · Quatro varas · Live Bait",
+      "instruction": "Procure no arbusto a noroeste de Yanna e distribua as varas pela margem. Evite provocar o oficial.",
+      "check": "As quatro varas estão na margem e a conversa da pescaria terminou.",
+      "x": 7224.97,
+      "y": 2497.46,
+      "phase": "day",
+      "region": "Laslea Glen",
+      "optional": true,
+      "requires": [
+        "vale-01-01"
+      ],
+      "source": "https://dawnwalkergameguide.wiki/map?marker=objective-364ae5394cdb74e0655cb5b449f3ba9d · https://www.powerpyx.com/the-blood-of-dawnwalker-walkthrough-all-quests/",
+      "segments": 0
+    },
+    {
+      "id": "vale-01-03",
+      "title": "Ouça Crina",
+      "quest": "01.03 · Sepultura violada · Disturbed",
+      "instruction": "Manhã 2. Aceite o pedido de Crina junto à fortaleza. Volte no bloco 7.",
+      "check": "O pedido sobre a sepultura entrou no diário.",
+      "x": 7874.364,
+      "y": 3073.389,
+      "phase": "unknown",
+      "region": "Laslea Glen",
+      "optional": true,
+      "requires": [],
+      "source": "https://dawnwalkergameguide.wiki/map?marker=quest-d61be273461b4522c945feb4c9f72002 · https://www.powerpyx.com/the-blood-of-dawnwalker-walkthrough-all-quests/",
+      "segments": 0
+    },
+    {
+      "id": "vale-01-04",
+      "title": "Aceite o pedido de Gremla",
+      "quest": "01.04 · Blasfêmia · Blasphemy",
+      "instruction": "Ouça Gremla e adie a investigação até a volta da floresta.",
+      "check": "O diário pede que você investigue o estandarte.",
+      "x": 7645.767,
+      "y": 3148.521,
+      "phase": "unknown",
+      "region": "Laslea Glen",
+      "optional": true,
+      "requires": [],
+      "source": "https://dawnwalkergameguide.wiki/map?marker=quest-6f6ad7044edb4e2cd6a7ad884458aedf · https://www.powerpyx.com/the-blood-of-dawnwalker-walkthrough-all-quests/",
+      "segments": 0
+    },
+    {
+      "id": "vale-01-05",
+      "title": "Fale com Gavril",
+      "quest": "01.05 · Nas profundezas · Deep down",
+      "instruction": "Fale com Gavril no campo e registre a busca por Lazar.",
+      "check": "A busca por Lazar ficou ativa.",
+      "x": 7477.558,
+      "y": 3270.148,
+      "phase": "unknown",
+      "region": "Laslea Glen",
+      "optional": true,
+      "requires": [],
+      "source": "https://dawnwalkergameguide.wiki/map?marker=quest-bcb5bfee4262ffd31105009ff2552b2b · https://www.powerpyx.com/the-blood-of-dawnwalker-walkthrough-all-quests/",
+      "segments": 0
+    },
+    {
+      "id": "vale-01-06",
+      "title": "Examine a sepultura ao sul",
+      "quest": "01.06 · Entrega secreta · Dead Drop",
+      "instruction": "No cemitério dos excluídos, procure a gruta ao norte com 37 denários. Examine a sepultura ao sul.",
+      "check": "As pistas do ladrão aparecem no Foco.",
+      "x": 8152.332,
+      "y": 2903.063,
+      "phase": "unknown",
+      "region": "Laslea Glen",
+      "optional": true,
+      "requires": [],
+      "source": "https://dawnwalkergameguide.wiki/map?marker=quest-4dc393ea4a17af004b409590030dc644 · https://www.powerpyx.com/the-blood-of-dawnwalker-walkthrough-all-quests/",
+      "segments": 0
+    },
+    {
+      "id": "vale-01-07",
+      "title": "Abra o esconderijo da árvore",
+      "quest": "01.07 · Esconderijo · Dead Drop",
+      "instruction": "Siga as marcas com Foco até a árvore e recolha o conteúdo.",
+      "check": "O conteúdo foi recolhido.",
+      "x": 8288.193,
+      "y": 2900.37,
+      "phase": "both",
+      "region": "Laslea Glen",
+      "optional": true,
+      "requires": [
+        "vale-01-06"
+      ],
+      "source": "https://dawnwalkergameguide.wiki/map?marker=objective-5ea832fe4a3e65a840cc5f9265889de7 · https://www.powerpyx.com/the-blood-of-dawnwalker-walkthrough-all-quests/",
+      "segments": 0
+    },
+    {
+      "id": "vale-01-08",
+      "title": "Peça as ervas a Anca",
+      "quest": "01.08 · Definhando · Withering Away",
+      "instruction": "Pague pelas ervas de Anca. Aceite ficar para ler agora.",
+      "check": "A opção de ficar para a leitura apareceu.",
+      "x": 7225.73,
+      "y": 3307.707,
+      "phase": "day",
+      "region": "Laslea Glen",
+      "optional": false,
+      "requires": [
+        "vale-00-07"
+      ],
+      "source": "https://dawnwalkergameguide.wiki/map?marker=objective-85e8443c498b9b8edf4ca988389b28ab · https://www.powerpyx.com/the-blood-of-dawnwalker-walkthrough-all-quests/",
+      "segments": 0,
+      "requirements": [
+        "Na conversa, escolha ficar para ler antes de voltar para casa."
+      ],
+      "missable": {
+        "id": "aviso-vale-01-08",
+        "title": "Leitura com Anca",
+        "detail": "Escolha ficar para ler durante a compra das ervas.",
+        "spoiler": "A opção some quando você volta para casa."
+      }
+    },
+    {
+      "id": "vale-01-09",
+      "title": "Recolha as 11 ervas do galpão",
+      "quest": "01.09 · Leitura envolvente · Page-Turner",
+      "instruction": "Meio-dia 3. Livro vermelho, beijos e grãos de areia. Recolha as 11 ervas no galpão.",
+      "check": "O contador chegou a 11 e a leitura foi encerrada.",
+      "x": 7265.566,
+      "y": 3318.672,
+      "phase": "day",
+      "region": "Laslea Glen",
+      "optional": true,
+      "requires": [
+        "vale-01-08"
+      ],
+      "source": "https://dawnwalkergameguide.wiki/map?marker=objective-c4e04b8f4fc36641e9e88987c397689e · https://www.powerpyx.com/the-blood-of-dawnwalker-walkthrough-all-quests/",
+      "segments": 0
+    },
+    {
+      "id": "vale-01-10",
+      "title": "Prepare o remédio de Esme",
+      "quest": "01.10 · O remédio · Withering Away",
+      "instruction": "Meio-dia 4. Salve. Use água quente e três colheres de ervas. Convença Esme a beber. Adie o treino.",
+      "check": "Esme bebeu a mistura e Pieter aguarda o treino.",
+      "x": 7775.616,
+      "y": 2876.842,
+      "phase": "day",
+      "region": "Laslea Glen",
+      "optional": false,
+      "requires": [
+        "vale-01-08"
+      ],
+      "source": "https://dawnwalkergameguide.wiki/map?marker=objective-9cb84107495cd67b6527168a4d9c95c0 · https://www.powerpyx.com/the-blood-of-dawnwalker-walkthrough-all-quests/",
+      "segments": 0
+    },
+    {
+      "id": "vale-01-11",
+      "title": "Recolha a estatueta",
+      "quest": "01.11 · Entrada proibida · Enter Not",
+      "instruction": "Tarde 5. Na casa após a ponte, recolha a estatueta e a confissão. Abra o baú junto à lareira para obter a receita.",
+      "check": "A estatueta está no inventário e a receita foi conferida.",
+      "x": 7075.125,
+      "y": 2818.508,
+      "phase": "unknown",
+      "region": "Laslea Glen",
+      "optional": true,
+      "requires": [],
+      "source": "https://dawnwalkergameguide.wiki/map?marker=quest-9986cd3448f263675cc2699cd53f229d · https://www.powerpyx.com/the-blood-of-dawnwalker-walkthrough-all-quests/",
+      "segments": 0
+    },
+    {
+      "id": "vale-01-12",
+      "title": "Investigue a árvore caída",
+      "quest": "01.12 · Se uma árvore cair · If a Tree Falls in a Forest...",
+      "instruction": "Examine a carroça no caminho e a árvore caída junto ao santuário. Deixe a toca para depois.",
+      "check": "O diário permite comunicar a descoberta a Zdislav.",
+      "x": 6783.961,
+      "y": 2305.827,
+      "phase": "unknown",
+      "region": "Laslea Glen",
+      "optional": true,
+      "requires": [],
+      "source": "https://dawnwalkergameguide.wiki/map?marker=quest-c7eb9d354946c7890aa08898d60663a8 · https://www.powerpyx.com/the-blood-of-dawnwalker-walkthrough-all-quests/",
+      "segments": 0
+    },
+    {
+      "id": "vale-01-13",
+      "title": "Siga o rastro de Lazar",
+      "quest": "01.13 · O rastro de Lazar · Deep down",
+      "instruction": "Retorne ao brejo e siga os rastros para oeste com Foco.",
+      "check": "Você chegou à entrada das ruínas.",
+      "x": 7059.433,
+      "y": 2567.929,
+      "phase": "day",
+      "region": "Laslea Glen",
+      "optional": true,
+      "requires": [
+        "vale-01-05"
+      ],
+      "source": "https://dawnwalkergameguide.wiki/map?marker=objective-7593c05f466f1edd15878081157f7336 · https://www.powerpyx.com/the-blood-of-dawnwalker-walkthrough-all-quests/",
+      "segments": 0,
+      "missable": {
+        "id": "aviso-vale-01-13",
+        "title": "Antes do anoitecer",
+        "detail": "Entre em Blackwater Hollow enquanto o diário ainda indica tarde.",
+        "spoiler": "Chegar tarde pode impedir o resgate de Lazar."
+      }
+    },
+    {
+      "id": "vale-01-14",
+      "title": "Acompanhe Lazar de volta",
+      "quest": "01.14 · Ruínas · Deep down",
+      "instruction": "Salve ao entrar. Examine os murais à esquerda e recolha a recompensa do Guardião Esquecido. Acompanhe Lazar até Gavril.",
+      "check": "Gavril recebeu Lazar e o sarcófago central foi revistado.",
+      "x": 6795.411,
+      "y": 2536.242,
+      "phase": "both",
+      "region": "Laslea Glen",
+      "optional": true,
+      "requires": [
+        "vale-01-13"
+      ],
+      "source": "https://dawnwalkergameguide.wiki/map?marker=objective-639b54e945a8dbdaa9a62e8d7ebc239c · https://www.powerpyx.com/the-blood-of-dawnwalker-walkthrough-all-quests/",
+      "segments": 0,
+      "requirements": [
+        "Confira Mireleaf Bracers no sarcófago central."
+      ]
+    },
+    {
+      "id": "vale-01-15",
+      "title": "Relate a descoberta a Zdislav",
+      "quest": "01.15 · Centro de Laslea · Laslea Centre",
+      "instruction": "Tarde 6. Fale com Zdislav ao norte da ferraria sobre a árvore e as ruínas. Confira o Grey Knightly Gambeson com Mircea.",
+      "check": "A tarefa da árvore saiu das pendências.",
+      "x": 7646.036,
+      "y": 3108.678,
+      "phase": "both",
+      "region": "Laslea Glen",
+      "optional": true,
+      "requires": [
+        "vale-01-12"
+      ],
+      "source": "https://dawnwalkergameguide.wiki/map?marker=c747fae74184ae3b717e9cbd14bca504 · https://www.powerpyx.com/the-blood-of-dawnwalker-walkthrough-all-quests/",
+      "segments": 0
+    },
+    {
+      "id": "vale-01-16",
+      "title": "Devolva o estandarte",
+      "quest": "01.16 · O estandarte · Blasphemy",
+      "instruction": "Use o Foco nas pegadas e na bengala. Vire o tecido. Convença Premysl a devolver o estandarte mencionando o risco à família.",
+      "check": "Gremla confirmou o retorno do estandarte.",
+      "x": 7630.333,
+      "y": 3153.747,
+      "phase": "day",
+      "region": "Laslea Glen",
+      "optional": true,
+      "requires": [
+        "vale-01-04"
+      ],
+      "source": "https://dawnwalkergameguide.wiki/map?marker=objective-a3af1d9d4622edc3247beda4528b245d · https://www.powerpyx.com/the-blood-of-dawnwalker-walkthrough-all-quests/",
+      "segments": 0,
+      "requirements": [
+        "Volte a Gremla para fechar a entrega."
+      ]
+    },
+    {
+      "id": "vale-01-17",
+      "title": "Devolva a cruz a Crina",
+      "quest": "01.17 · A cruz · Disturbed",
+      "instruction": "Anoitecer 7. Parta do túmulo de Kvet e siga as pistas ao galpão. Peça a cruz a Vladimir e devolva a Crina.",
+      "check": "Crina recebeu a cruz de Kvet.",
+      "x": 7515.208,
+      "y": 3031.237,
+      "phase": "day",
+      "region": "Laslea Glen",
+      "optional": true,
+      "requires": [
+        "vale-01-03"
+      ],
+      "source": "https://dawnwalkergameguide.wiki/map?marker=objective-0211ce254d62f35f0f314a876569d08f · https://www.powerpyx.com/the-blood-of-dawnwalker-walkthrough-all-quests/",
+      "segments": 0
+    },
+    {
+      "id": "vale-01-18",
+      "title": "Treine com Pieter",
+      "quest": "01.18 · Tal pai, tal filho · Like Father, Like Son",
+      "instruction": "Anoitecer 8. O pino indica Laslea. Siga Pieter pelo diário e conclua o treino.",
+      "check": "O treino acabou e a ida à missa está disponível.",
+      "x": 7637.593,
+      "y": 3181.784,
+      "phase": "day",
+      "region": "Laslea Glen",
+      "optional": false,
+      "requires": [
+        "vale-01-10"
+      ],
+      "source": "https://dawnwalkergameguide.wiki/map?marker=92c43c2e48553966b4193dbd31e86e8c · https://www.powerpyx.com/the-blood-of-dawnwalker-walkthrough-all-quests/",
+      "segments": 0,
+      "missable": {
+        "id": "aviso-vale-01-18",
+        "title": "Pendências da vila",
+        "detail": "Salve antes de esperar com Pieter. Confira Gremla, Crina, Gavril e Zdislav.",
+        "spoiler": "A rota deixa a corrida de Vasil e o porco de Iorgu para uma ramificação."
+      }
+    },
+    {
+      "id": "vale-01-19",
+      "title": "Entregue a estatueta",
+      "quest": "01.19 · Igreja de Laslea · Enter Not",
+      "instruction": "Devolva a estatueta. Confira as tarefas da vila antes de avançar.",
+      "check": "A entrega na igreja foi reconhecida no diário.",
+      "x": 7928.654,
+      "y": 3238.944,
+      "phase": "night",
+      "region": "Laslea Glen",
+      "optional": true,
+      "requires": [
+        "vale-01-11"
+      ],
+      "source": "https://dawnwalkergameguide.wiki/map?marker=objective-1e6caf6040d3f7ae5882968f859c501f · https://www.powerpyx.com/the-blood-of-dawnwalker-walkthrough-all-quests/",
+      "segments": 0
+    },
+    {
+      "id": "vale-01-20",
+      "title": "Converse com os moradores",
+      "quest": "01.20 · Pacto sagrado · Sacred Covenant",
+      "instruction": "Na igreja, esgote as conversas opcionais com os moradores.",
+      "check": "Você esgotou as conversas que queria ouvir.",
+      "x": 7937.868,
+      "y": 3213.279,
+      "phase": "night",
+      "region": "Laslea Glen",
+      "optional": false,
+      "requires": [
+        "vale-01-18"
+      ],
+      "source": "https://dawnwalkergameguide.wiki/map?marker=objective-cdea448c4cd748300a74d9be0b4cb317 · https://www.powerpyx.com/the-blood-of-dawnwalker-walkthrough-all-quests/",
+      "segments": 0
+    },
+    {
+      "id": "vale-01-21",
+      "title": "Sente-se com a família",
+      "quest": "01.21 · O banco da família · Sacred Covenant",
+      "instruction": "Salve antes de sentar com Pieter e Esme. Prossiga pelo diário até a mina.",
+      "check": "A cerimônia começou.",
+      "x": 7943.492,
+      "y": 3215.272,
+      "phase": "night",
+      "region": "Laslea Glen",
+      "optional": false,
+      "requires": [
+        "vale-01-20"
+      ],
+      "source": "https://dawnwalkergameguide.wiki/map?marker=objective-16103c6d411944548229778c40ba46cc · https://www.powerpyx.com/the-blood-of-dawnwalker-walkthrough-all-quests/",
+      "segments": 0,
+      "missable": {
+        "id": "aviso-vale-01-21",
+        "title": "Últimas conversas",
+        "detail": "Salve antes de sentar. Confira a estatueta e as conversas na igreja.",
+        "spoiler": "Sentar começa o sermão e fecha as conversas."
+      }
+    },
+    {
+      "id": "vale-01-22",
+      "title": "Abra caminho pela mina",
+      "quest": "01.22 · Sangue ruim · Bad Blood",
+      "instruction": "Na mina, procure Pieter, ajude Ludwig e Kostel e siga a passagem de volta. Ajudar Ludwig acrescenta um segmento.",
+      "check": "Você passou pelos pedidos de Ludwig e Kostel e chegou à travessia.",
+      "x": 7889.3,
+      "y": 1788.496,
+      "phase": "night",
+      "region": "Laslea Glen",
+      "optional": false,
+      "requires": [
+        "vale-01-21"
+      ],
+      "source": "https://dawnwalkergameguide.wiki/map?marker=objective-a25396d644c194c068bfc7b9c411e51a · https://www.powerpyx.com/the-blood-of-dawnwalker-walkthrough-all-quests/",
+      "segments": 0
+    },
+    {
+      "id": "vale-01-23",
+      "title": "Saia da mina",
+      "quest": "01.23 · Saída da mina · Bad Blood",
+      "instruction": "Atravesse o desnível usando a habilidade apresentada no tutorial e saia.",
+      "check": "O diário voltou a indicar Laslea.",
+      "x": 7879.255,
+      "y": 1891.581,
+      "phase": "night",
+      "region": "Laslea Glen",
+      "optional": false,
+      "requires": [
+        "vale-01-22"
+      ],
+      "source": "https://dawnwalkergameguide.wiki/map?marker=objective-129ad96840097820ad6ecd80b50c01eb · https://www.powerpyx.com/the-blood-of-dawnwalker-walkthrough-all-quests/",
+      "segments": 0,
+      "missable": {
+        "id": "aviso-vale-01-23",
+        "title": "Desvio na estrada",
+        "detail": "Recuse seguir com os soldados para manter a busca opcional.",
+        "spoiler": "A outra decisão pode fechar a conversa com Vladimir."
+      }
+    },
+    {
+      "id": "vale-01-24",
+      "title": "Encontre Vladimir",
+      "quest": "01.24 · Encontro opcional · Bad Blood",
+      "instruction": "Na estrada, recuse acompanhar os dois soldados. Procure Vladimir e converse antes de voltar à vila.",
+      "check": "A conversa opcional na estrada terminou.",
+      "x": 7958.835,
+      "y": 2383.178,
+      "phase": "night",
+      "region": "Laslea Glen",
+      "optional": true,
+      "requires": [
+        "vale-01-23"
+      ],
+      "source": "https://dawnwalkergameguide.wiki/map?marker=objective-f46a2f5d4ec693488c089090ef21ca7f · https://www.powerpyx.com/the-blood-of-dawnwalker-walkthrough-all-quests/",
+      "segments": 0
+    },
+    {
+      "id": "vale-01-25",
+      "title": "Volte a Laslea",
+      "quest": "01.25 · Regresso à vila · Bad Blood",
+      "instruction": "Retome a missão principal na vila. Siga as instruções do diário até a transição.",
+      "check": "A missão Sangue ruim terminou.",
+      "x": 7663.646,
+      "y": 2914.464,
+      "phase": "night",
+      "region": "Laslea Glen",
+      "optional": false,
+      "requires": [
+        "vale-01-23"
+      ],
+      "source": "https://dawnwalkergameguide.wiki/map?marker=objective-6466c039480cb22a13482fb6679e8dc1 · https://www.powerpyx.com/the-blood-of-dawnwalker-walkthrough-all-quests/",
+      "segments": 0
+    },
+    {
+      "id": "vale-01-26",
+      "title": "Investigue a casa da família",
+      "quest": "01.26 · Fumaça e cinzas · Smoke and Ashes",
+      "instruction": "Vasculhe a casa, examine os objetos destacados pelo Foco e siga os pedidos de Anca até desbloquear o mundo aberto. Salve em outro slot.",
+      "check": "O mapa aberto e a Corte estão disponíveis.",
+      "x": 7783.684,
+      "y": 2880.457,
+      "phase": "both",
+      "region": "Laslea Glen",
+      "optional": false,
+      "requires": [
+        "vale-01-25"
+      ],
+      "source": "https://dawnwalkergameguide.wiki/map?marker=objective-c15ec7fa439321a17af0aab9121ba4f2 · https://www.powerpyx.com/the-blood-of-dawnwalker-walkthrough-all-quests/ · https://www.powerpyx.com/blood-of-dawnwalker-smoke-and-ashes-walkthrough/",
+      "requirements": [
+        "O guia prevê 1 segmento na volta a Anca e 7 na passagem pelo portão. Registre apenas o avanço observado após o início do relógio de 30 dias."
+      ],
+      "missable": {
+        "id": "aviso-vale-01-26",
+        "title": "Começo do calendário",
+        "detail": "Salve ao entrar no mundo aberto. Compare a ampulheta ao relógio do Companion.",
+        "spoiler": "A campanha exige concluir o resgate dentro de 30 dias."
+      }
+    },
+    {
+      "id": "vale-02-01",
+      "title": "Procure a carta na toca",
+      "quest": "02.01 · Na toca · Into the Den",
+      "instruction": "Retome Into the Den. Procure Tall Boots e a carta na toca do urso. Siga a pista até a cabana da madeireira.",
+      "check": "O tesouro indicado na carta foi recolhido.",
+      "x": 7179.509,
+      "y": 2210.191,
+      "phase": "unknown",
+      "region": "Laslea Glen",
+      "optional": true,
+      "requires": [],
+      "source": "https://dawnwalkergameguide.wiki/map?marker=quest-3de6ebb343d8faebe36a85b8d51d1463 · https://www.powerpyx.com/the-blood-of-dawnwalker-walkthrough-all-quests/",
+      "segments": 1,
+      "requirements": [
+        "Dê prioridade a um ícone de relógio azul. Em Svartrau, adie o uivo noturno e a cripta até falar com o diácono."
+      ],
+      "places": [
+        "c6a8a858406be2e59e9e859b7e5861dc",
+        "db9b11244ed5f163f91a489443219faa",
+        "f4591ff84bf3541282a80bb0c2c11f3c"
+      ]
+    },
+    {
+      "id": "vale-02-02",
+      "title": "Examine a cabana de Vlad",
+      "quest": "02.02 · O agitador · The Firebrand",
+      "instruction": "Após Smoke and Ashes, examine a cabana de Vlad e siga ao moinho de Mert.",
+      "check": "O diário aponta para o moinho.",
+      "x": 7577.715,
+      "y": 2986.242,
+      "phase": "unknown",
+      "region": "Laslea Glen",
+      "optional": true,
+      "requires": [
+        "vale-01-26"
+      ],
+      "source": "https://dawnwalkergameguide.wiki/map?marker=quest-92d8fac94b2a6edbf95369880c6e8439 · https://www.powerpyx.com/the-blood-of-dawnwalker-walkthrough-all-quests/ · https://www.powerpyx.com/blood-of-dawnwalker-the-firebrand-walkthrough/",
+      "places": [
+        "a5e9775943d455f7745509af7431dd7a-2d2d690984",
+        "2d650f884da66060a81c2d90650bc05e-1d09a1ee31",
+        "8bf0e21d430e26aaa64f4d910599e308",
+        "c747fae74184ae3b717e9cbd14bca504",
+        "92c43c2e48553966b4193dbd31e86e8c",
+        "0908177544081621ddeb7d945c42ca87",
+        "98ccce394bb509cd0a3e91bb7f926b5f",
+        "bedc4698474023a56455a080395eba78",
+        "1c37d57f469453b6977e18b592275bfa",
+        "e03e5b1049b8811e2bb5b9a917d66a0b",
+        "800a785d49ed3bc9a67164930f008454"
+      ],
+      "segments": 1
+    },
+    {
+      "id": "vale-02-03",
+      "title": "Negocie a entrada no posto",
+      "quest": "02.03 · Moinho de Mert · The Firebrand",
+      "instruction": "Procure a torre ao sul da vila para From Above. Salve antes de negociar a entrada no posto. Preserve Mert.",
+      "check": "Você entrou no posto e localizou a cela de Mert.",
+      "x": 7426.235,
+      "y": 4228.738,
+      "phase": "both",
+      "region": "Briar Sloughs",
+      "optional": true,
+      "requires": [
+        "vale-02-02"
+      ],
+      "source": "https://dawnwalkergameguide.wiki/map?marker=objective-b034b6e2409e5dd1f9e6c79316780968 · https://www.powerpyx.com/the-blood-of-dawnwalker-walkthrough-all-quests/ · https://www.powerpyx.com/blood-of-dawnwalker-the-firebrand-walkthrough/",
+      "missable": {
+        "id": "aviso-vale-02-03",
+        "title": "Acesso ao posto",
+        "detail": "Salve antes de falar com os guardas e procure manter Mert vivo.",
+        "spoiler": "A sobrevivência de Mert mantém a tarefa da cela disponível."
+      },
+      "places": [
+        "910510fa426f3092780b74b9d56b2a01",
+        "9298f3944cd31d5762289f950e08b241",
+        "a2875f70485878491973ae9e63c93c6e",
+        "d871ef8242b0a3b1d75ab38d415500d0",
+        "83fa39504355e8f507a8508a8baefdf6"
+      ],
+      "segments": 1
+    },
+    {
+      "id": "vale-02-04",
+      "title": "Recupere seus pertences",
+      "quest": "02.04 · Recuperando o que é meu · Taking Back What's Mine",
+      "instruction": "Se entregou seus pertences para entrar no posto, recupere-os antes de sair.",
+      "check": "Os itens entregues na entrada voltaram ao inventário. Pule se entrou por outro caminho.",
+      "x": 6804.222,
+      "y": 4719.738,
+      "phase": "both",
+      "region": "Briar Sloughs",
+      "optional": true,
+      "requires": [
+        "vale-02-03"
+      ],
+      "source": "https://dawnwalkergameguide.wiki/map?marker=objective-3500fa914ba2bac87a6d94bac5b0a12e · https://www.powerpyx.com/the-blood-of-dawnwalker-walkthrough-all-quests/",
+      "segments": 1,
+      "requirements": [
+        "Se manteve seus itens, use Pular."
+      ],
+      "places": [
+        "684ab8394762a4693be93aa1a42ba72c",
+        "aa898da048d14338946ae0b16f1d00a1"
+      ]
+    },
+    {
+      "id": "vale-02-05",
+      "title": "Liberte Mert",
+      "quest": "02.05 · Sob vigilância · Under Watchful Eyes",
+      "instruction": "Encontre a chave e liberte Mert. Confira o diário ao sair.",
+      "check": "Mert saiu da cela.",
+      "x": 6627.727,
+      "y": 4851.132,
+      "phase": "both",
+      "region": "Briar Sloughs",
+      "optional": true,
+      "requires": [
+        "vale-02-03"
+      ],
+      "source": "https://dawnwalkergameguide.wiki/map?marker=objective-c3864ef3417dbe40ab8bb6bced644d58 · https://www.powerpyx.com/the-blood-of-dawnwalker-walkthrough-all-quests/",
+      "segments": 3,
+      "places": [
+        "25cc75d946b5259e16d2dc8cf45ba360"
+      ]
+    },
+    {
+      "id": "vale-02-06",
+      "title": "Resgate Sara",
+      "quest": "02.06 · Sombras no bosque · Shadows in the Woods",
+      "instruction": "Siga à ponte e ao encontro. Resgate Sara em até dois dias. Faça isso imediatamente.",
+      "check": "O aviso de resgate desapareceu e Sara está segura.",
+      "x": 7008.354,
+      "y": 5279.555,
+      "phase": "both",
+      "region": "Briar Sloughs",
+      "optional": true,
+      "requires": [
+        "vale-02-02"
+      ],
+      "source": "https://dawnwalkergameguide.wiki/map?marker=objective-5b2b94df4db9c9e2f633c6a0b9551088 · https://www.powerpyx.com/the-blood-of-dawnwalker-walkthrough-all-quests/",
+      "missable": {
+        "id": "aviso-vale-02-06",
+        "title": "Resgate com prazo",
+        "detail": "Priorize Sara nas próximas 48 horas do jogo, equivalentes a 32 segmentos.",
+        "spoiler": "Atrasar o resgate interrompe esta cadeia."
+      },
+      "places": [
+        "4d7cf5ab46024b9330dff29112e1bc2b",
+        "9b84e6f94f4a2c4d5744efb955e3c989"
+      ]
+    },
+    {
+      "id": "vale-02-07",
+      "title": "Sincronize a torre dos pântanos",
+      "quest": "02.07 · Torre dos pântanos · Briar Sloughs Tower",
+      "instruction": "Sincronize para revelar atividades e use os santuários como pontos de retorno. Manual Forager no baú perto do topo.",
+      "check": "O mapa revelou os arredores.",
+      "x": 7489.338,
+      "y": 3971.302,
+      "phase": "night",
+      "region": "Briar Sloughs",
+      "optional": true,
+      "requires": [],
+      "source": "https://dawnwalkergameguide.wiki/map?marker=a11048724a002222994aa6bb95c25543 · https://www.powerpyx.com/the-blood-of-dawnwalker-walkthrough-all-quests/",
+      "places": [
+        "a11048724a002222994aa6bb95c25543",
+        "6636cf8249b72caadaf7228704e082ac",
+        "1acc76be4825b32ac0f4a285301090ba"
+      ]
+    },
+    {
+      "id": "vale-02-08",
+      "title": "Siga os sinos até o urso",
+      "quest": "02.08 · Peregrinação do poder · Urso · A Pilgrimage for Power: Bear Trouble",
+      "instruction": "Siga os sinos de vento e conclua o encontro do urso.",
+      "check": "A peregrinação saiu da lista de tarefas ativas.",
+      "x": 7331.76,
+      "y": 3776.891,
+      "phase": "unknown",
+      "region": "Laslea Glen",
+      "optional": true,
+      "requires": [],
+      "source": "https://dawnwalkergameguide.wiki/map?marker=quest-41f20c8f4044d20a717113aa09179e73 · https://www.powerpyx.com/the-blood-of-dawnwalker-walkthrough-all-quests/",
+      "segments": 2,
+      "places": [
+        "693089bc4237c01142e799b77f1e0aad",
+        "1095e45f4af260860c405791159aa8f3",
+        "7d66a7324bfe5f7019492eab6cc4590a-0b910a7217",
+        "640ecf4a45ec6ff8fddf9db351b90d01"
+      ]
+    },
+    {
+      "id": "vale-02-09",
+      "title": "Investigue a ponte quebrada",
+      "quest": "02.09 · O abismo amaldiçoado · The Cursed Chasm",
+      "instruction": "Examine a ponte quebrada sob Greifberg e procure o tesouro de Skender. Confira Durandal entre as recompensas.",
+      "check": "O tesouro de Skender foi encontrado.",
+      "x": 5608.562,
+      "y": 4419.149,
+      "phase": "unknown",
+      "region": "Briar Sloughs",
+      "optional": true,
+      "requires": [],
+      "source": "https://dawnwalkergameguide.wiki/map?marker=quest-734df27e40a8c8d767e876a2d977850e · https://www.powerpyx.com/the-blood-of-dawnwalker-walkthrough-all-quests/",
+      "segments": 2,
+      "places": [
+        "cd4c71564e9f9b6bccae2f9cd70074ed"
+      ]
+    },
+    {
+      "id": "vale-02-10",
+      "title": "Siga o mapa do abismo",
+      "quest": "02.10 · Achado não é roubado · Finders Keepers",
+      "instruction": "Leia o mapa e procure o esconderijo no abismo.",
+      "check": "O esconderijo foi saqueado.",
+      "x": 5614.431,
+      "y": 4430.403,
+      "phase": "unknown",
+      "region": "Briar Sloughs",
+      "optional": true,
+      "requires": [],
+      "source": "https://dawnwalkergameguide.wiki/map?marker=quest-8463c1584c1430139edac2a006aeeb46 · https://www.powerpyx.com/the-blood-of-dawnwalker-walkthrough-all-quests/",
+      "segments": 2,
+      "places": [
+        "547ee0f24106bea342117d9564b6e4af"
+      ]
+    },
+    {
+      "id": "vale-02-11",
+      "title": "Procure a chave do celeiro",
+      "quest": "02.11 · Mal e conveniência · Ambrus's Dungeons: Evil and Convenience",
+      "instruction": "Use Foco no celeiro para achar a chave. Poupe o guarda para receber um mapa do tesouro.",
+      "check": "Você abriu a casa e recebeu a pista de tesouro do guarda.",
+      "x": 6223.185,
+      "y": 5261.136,
+      "phase": "unknown",
+      "region": "Briar Sloughs",
+      "optional": true,
+      "requires": [],
+      "source": "https://dawnwalkergameguide.wiki/map?marker=quest-3a25de7347f95dbf322c8f929760a280 · https://www.powerpyx.com/the-blood-of-dawnwalker-walkthrough-all-quests/",
+      "segments": 3,
+      "places": [
+        "402ffa5e43cdc0fec1b22e939d7179d1",
+        "e59040124463ab7770be8cbb8c8b432f",
+        "98c4157d4f04d2ff54f5389164a6c2fe",
+        "7e34f8bd479eb8c25c3325933c43e00d"
+      ]
+    },
+    {
+      "id": "vale-02-12",
+      "title": "Intercepte a escolta",
+      "quest": "02.12 · Surpresa na estrada · Ambrus's Transports: Roadside Surprise",
+      "instruction": "Verifique a escolta e os barris do transporte de Ambrus.",
+      "check": "A Corte registrou Roadside Surprise.",
+      "x": 6985.213,
+      "y": 4841.324,
+      "phase": "unknown",
+      "region": "Briar Sloughs",
+      "optional": true,
+      "requires": [],
+      "source": "https://dawnwalkergameguide.wiki/map?marker=quest-a17df0f243b7a63f88ebb9a8161c3117 · https://www.powerpyx.com/the-blood-of-dawnwalker-walkthrough-all-quests/",
+      "segments": 3,
+      "places": [
+        "15dd63db401bd646cc53a48f51d1032d"
+      ]
+    },
+    {
+      "id": "vale-02-13",
+      "title": "Inspecione o acampamento do brejo",
+      "quest": "02.13 · Recompensa do brejo · Ambrus's Collectors: Bounty of the Mire",
+      "instruction": "Conclua o acampamento e confira os barris de sanguessugas.",
+      "check": "A Corte registrou Bounty of the Mire.",
+      "x": 7476.099,
+      "y": 4977.058,
+      "phase": "unknown",
+      "region": "Briar Sloughs",
+      "optional": true,
+      "requires": [],
+      "source": "https://dawnwalkergameguide.wiki/map?marker=quest-91cda8a94d9c10f2d11a38944ec46c58 · https://www.powerpyx.com/the-blood-of-dawnwalker-walkthrough-all-quests/",
+      "segments": 3,
+      "places": [
+        "2fee43fd4e623ed7d2f002b59506677b",
+        "7d6996d94941e3b5acdc42be4dfed8bc",
+        "5e2fe8474542581eaea9169bf4d6d3ec"
+      ]
+    },
+    {
+      "id": "vale-02-14",
+      "title": "Confira os barris do pântano",
+      "quest": "02.14 · Ajudantes do pântano · Ambrus's Collectors: Wetland Helpers",
+      "instruction": "Verifique os barris e o registro da Corte antes de sair.",
+      "check": "A Corte registrou Wetland Helpers.",
+      "x": 7880.452,
+      "y": 4504.63,
+      "phase": "unknown",
+      "region": "Briar Sloughs",
+      "optional": true,
+      "requires": [],
+      "source": "https://dawnwalkergameguide.wiki/map?marker=quest-776d62744a4bab70d4bce79a2ac99605 · https://www.powerpyx.com/the-blood-of-dawnwalker-walkthrough-all-quests/",
+      "segments": 3,
+      "places": [
+        "e40cd8f147b57d3061c21a875e8138ce",
+        "333ef8e14bf52d23bdbe629bb47e7ee6",
+        "a1ece89549ca3cabb4dc82a2a2530f9d",
+        "2cf99d5b4b57576809250bbcf331e1eb"
+      ]
+    },
+    {
+      "id": "vale-02-15",
+      "title": "Encerre a coleta de sanguessugas",
+      "quest": "02.15 · Soluções desagradáveis · Ambrus's Collectors: Unsavoury Solutions",
+      "instruction": "Finalize a coleta de Ambrus e recolha o saque do acampamento.",
+      "check": "A Corte registrou Unsavoury Solutions.",
+      "x": 7889.676,
+      "y": 6031.054,
+      "phase": "unknown",
+      "region": "Briar Sloughs",
+      "optional": true,
+      "requires": [],
+      "source": "https://dawnwalkergameguide.wiki/map?marker=quest-fa615b3c49d744de66d8c980b0a50989 · https://www.powerpyx.com/the-blood-of-dawnwalker-walkthrough-all-quests/",
+      "segments": 3,
+      "places": [
+        "4dbf183948820de7a62a7797bbe09fad",
+        "5cece3334f99a10e86143c80b9ec56e3",
+        "e23e0d644f2bbffb3e4a379fd79ae19c",
+        "ad1df71a41ffe80c10a9938613375454",
+        "da6340cb46c21659c28aa293cc963f6a-50e1ffd2e2",
+        "b4f0115248bb5366cb7ab1a525dbb238"
+      ]
+    },
+    {
+      "id": "vale-02-16",
+      "title": "Alcance o transporte de prisioneiros",
+      "quest": "02.16 · Misericórdia do destino · Ambrus's Prisoners: Fate's Mercy",
+      "instruction": "Intercepte a escolta na estrada e confira os prisioneiros.",
+      "check": "A Corte registrou Fate’s Mercy.",
+      "x": 6401.875,
+      "y": 5318.458,
+      "phase": "unknown",
+      "region": "Briar Sloughs",
+      "optional": true,
+      "requires": [],
+      "source": "https://dawnwalkergameguide.wiki/map?marker=quest-5304fa7942522ecb4a869da70a6a3a9a · https://www.powerpyx.com/the-blood-of-dawnwalker-walkthrough-all-quests/",
+      "segments": 3,
+      "places": [
+        "8716560c41295b46a50ede997ea77afe",
+        "f0f731fd41542196673be9b78984a01e"
+      ]
+    },
+    {
+      "id": "vale-02-17",
+      "title": "Suba à torre do moinho",
+      "quest": "02.17 · Vista do alto · From Above",
+      "instruction": "Se a torre do moinho já estiver sincronizada, use Pular. Caso contrário, suba à noite para encerrar From Above.",
+      "check": "From Above consta como concluída. Pule se já a concluiu.",
+      "x": 7483.16,
+      "y": 3953.962,
+      "phase": "night",
+      "region": "Briar Sloughs",
+      "optional": true,
+      "requires": [],
+      "source": "https://dawnwalkergameguide.wiki/map?marker=objective-aee1461e44bc922ab12218b32a4040b1 · https://www.powerpyx.com/the-blood-of-dawnwalker-walkthrough-all-quests/",
+      "segments": 1,
+      "places": [
+        "91b3e02349ee35f2811b628b449112bf"
+      ]
+    },
+    {
+      "id": "vale-03-01",
+      "title": "Siga as luzes com Heile",
+      "quest": "03.01 · Um bom lar · Good Home",
+      "instruction": "Procure Heile, siga as luzes e investigue a toca.",
+      "check": "Os pedidos de Sanzhana estão disponíveis.",
+      "x": 6548.404,
+      "y": 7238.031,
+      "phase": "unknown",
+      "region": "Svartrau City",
+      "optional": true,
+      "requires": [],
+      "source": "https://dawnwalkergameguide.wiki/map?marker=quest-4a8725ec4db1506e0892b8a35b717a6e · https://www.powerpyx.com/the-blood-of-dawnwalker-walkthrough-all-quests/",
+      "requirements": [
+        "O custo varia de 2 a 8 segmentos. Registre o total cobrado."
+      ],
+      "missable": {
+        "id": "aviso-vale-03-01",
+        "title": "Acesso à catedral",
+        "detail": "Adie o uivo à noite, o tesouro, a biblioteca e a cripta até receber a carta de infâmia 4.",
+        "spoiler": "Descobrir a cripta cedo pode bloquear o pedido do diácono."
+      },
+      "places": [
+        "0ceca7074a086d2e6089b99b772f92a7",
+        "21f27de543d19817e9f9708ccceb3e8c",
+        "ac2c2d034578765bcdeb1ab17e6cbe79",
+        "eb467bbb445e90b168294ba32ea1bdf6",
+        "9605abcf4447f07a4a0e518ab9d79ac6",
+        "98b19f4e446b65958a916fbd3c9351bc",
+        "6a2bcd754409388a3ea9e4b7b90b936a"
+      ]
+    },
+    {
+      "id": "vale-03-02",
+      "title": "Siga as marcas de arrasto",
+      "quest": "03.02 · Pérola preciosa · Pearly and Precious",
+      "instruction": "Ao sul de Small Bridge, examine o acampamento e siga as marcas de arrasto.",
+      "check": "A tarefa da pérola foi resolvida.",
+      "x": 6963.643,
+      "y": 5317.179,
+      "phase": "unknown",
+      "region": "Briar Sloughs",
+      "optional": true,
+      "requires": [
+        "vale-03-01"
+      ],
+      "source": "https://dawnwalkergameguide.wiki/map?marker=quest-d60d49b4450cf49b8ad949a987831d0a · https://www.powerpyx.com/the-blood-of-dawnwalker-walkthrough-all-quests/",
+      "segments": 1,
+      "places": [
+        "fd28fe804c97137586a08a86b93f097b-d0580549db",
+        "6c4a98d64a6f30e3712d3e9f942eb60e"
+      ]
+    },
+    {
+      "id": "vale-03-03",
+      "title": "Investigue o som no brejo",
+      "quest": "03.03 · Venha cá · Come Hither",
+      "instruction": "Ao norte de Verda Marsh Guardpost, procure o som e siga Sanzhana.",
+      "check": "Acompanhar Sanzhana encerrou o pedido.",
+      "x": 7492.442,
+      "y": 9807.239,
+      "phase": "unknown",
+      "region": "The Silts",
+      "optional": true,
+      "requires": [
+        "vale-03-01"
+      ],
+      "source": "https://dawnwalkergameguide.wiki/map?marker=quest-f853d839494cd8a137e342ae50d97971 · https://www.powerpyx.com/the-blood-of-dawnwalker-walkthrough-all-quests/",
+      "segments": 2,
+      "places": [
+        "c30a0d5b4f3e89c0211a2f8c1741ea79",
+        "5d17f5654f9cfde0fc8b119954f4c551",
+        "95db63e04329044e786d6e93b62464c8",
+        "4a8a3d604fc04e6d56943a94cba2f778",
+        "d17523aa40c0597d7ab8a48745e7e6af",
+        "6ad574d64820febd21ccca8cb8abf2cd"
+      ]
+    },
+    {
+      "id": "vale-03-04",
+      "title": "Recupere o amuleto da toca",
+      "quest": "03.04 · Tristezas na toca · Burrow Sorrows",
+      "instruction": "Ao norte de Boarback Trail, siga o ruído e recupere o amuleto.",
+      "check": "O amuleto foi devolvido.",
+      "x": 4553.046,
+      "y": 7531.168,
+      "phase": "unknown",
+      "region": "Boar's Back",
+      "optional": true,
+      "requires": [
+        "vale-03-01"
+      ],
+      "source": "https://dawnwalkergameguide.wiki/map?marker=quest-500a68f54b3f20764ce073b6c08a28cc · https://www.powerpyx.com/the-blood-of-dawnwalker-walkthrough-all-quests/",
+      "segments": 2,
+      "places": [
+        "dd94c6bb4ba8c341befb24a5f613b0a3",
+        "5fdcc56d444385ee0582dcafa44899fb",
+        "dcd573fe49452d70a120e5b19f57a575",
+        "fa4e142d493c32374095f6bcb3bd204f"
+      ]
+    },
+    {
+      "id": "vale-03-05",
+      "title": "Abra a gaiola",
+      "quest": "03.05 · Pequena dançarina · Tiny Dancer",
+      "instruction": "Investigue o som na cidade e procure a chave da gaiola. Antes de sair, abra o baú do andar superior para obter Coat of Darkened Scales.",
+      "check": "A dançarina está livre e você conferiu o baú do andar superior.",
+      "x": 6958.434,
+      "y": 8325.529,
+      "phase": "unknown",
+      "region": "Svartrau City",
+      "optional": true,
+      "requires": [
+        "vale-03-01"
+      ],
+      "source": "https://dawnwalkergameguide.wiki/map?marker=quest-31dcacff406d08012173d78eecdc6b8f · https://www.powerpyx.com/the-blood-of-dawnwalker-walkthrough-all-quests/",
+      "segments": 2,
+      "missable": {
+        "id": "aviso-vale-03-05",
+        "title": "Baú no andar de cima",
+        "detail": "Abra o baú da casa antes de encerrar a visita.",
+        "spoiler": "Ele contém Coat of Darkened Scales."
+      }
+    },
+    {
+      "id": "vale-03-06",
+      "title": "Peça a recompensa especial",
+      "quest": "03.06 · Cartas para Lunka · Letters to Lunka",
+      "instruction": "Fale com a Tsarina, envie a carta e peça a recompensa especial pelos cinco pedidos. Confira se recebeu um dia de volta. Verifique a carta após 16 segmentos.",
+      "check": "Você enviou a carta e conferiu a mudança no calendário.",
+      "x": 6857.738,
+      "y": 7275.654,
+      "phase": "both",
+      "region": "Svartrau City",
+      "optional": true,
+      "requires": [
+        "vale-03-01",
+        "vale-03-02",
+        "vale-03-03",
+        "vale-03-04",
+        "vale-03-05"
+      ],
+      "source": "https://dawnwalkergameguide.wiki/map?marker=dbdffda14c54fa100b77d59a793b784a · https://www.powerpyx.com/the-blood-of-dawnwalker-walkthrough-all-quests/",
+      "requirements": [
+        "Se receber o dia de volta, ajuste o relógio pelo menu. Confira a resposta após 16 segmentos."
+      ],
+      "places": [
+        "dbdffda14c54fa100b77d59a793b784a",
+        "1fff1fee4bfcd171f7497192645a1213",
+        "8fd6a2394ed2b19368d226912f98e59c",
+        "006cd5214091a080aa395d8dac567626"
+      ],
+      "refundSegments": 16
+    },
+    {
+      "id": "vale-03-07",
+      "title": "Visite o empório de Vicho",
+      "quest": "03.07 · Um estudo em carmesim · A Study in Crimson",
+      "instruction": "Entre no empório de Vicho e descubra a origem do barulho.",
+      "check": "O médico tem uma entrega disponível.",
+      "x": 7086.125,
+      "y": 8242.562,
+      "phase": "night",
+      "region": "Svartrau City",
+      "optional": true,
+      "requires": [],
+      "source": "https://dawnwalkergameguide.wiki/map?marker=quest-65061c6745699965cdc78694cc8fd8d5 · https://www.powerpyx.com/the-blood-of-dawnwalker-walkthrough-all-quests/",
+      "segments": 4,
+      "missable": {
+        "id": "aviso-vale-03-07",
+        "title": "Visita noturna",
+        "detail": "Controle a fome antes de falar com o comerciante.",
+        "spoiler": "O retorno à fazenda ocorre durante o dia."
+      },
+      "places": [
+        "a1a8b58f4548cbb1dd11cea250dc8440"
+      ]
+    },
+    {
+      "id": "vale-03-08",
+      "title": "Leve os remédios à fazenda",
+      "quest": "03.08 · O bom samaritano · The Good Samaritan",
+      "instruction": "Pegue os remédios com o médico e examine a fazenda com Foco. Volte à casa de Vicho depois da conversa para conferir Vicho’s Cross.",
+      "check": "A investigação da fazenda terminou e você voltou a Vicho.",
+      "x": 7024.583,
+      "y": 8269.738,
+      "phase": "day",
+      "region": "Svartrau City",
+      "optional": true,
+      "requires": [
+        "vale-03-07"
+      ],
+      "source": "https://dawnwalkergameguide.wiki/map?marker=quest-2ed094ea4145cdd632c85991e5a65f6c · https://www.powerpyx.com/the-blood-of-dawnwalker-walkthrough-all-quests/",
+      "segments": 1,
+      "missable": {
+        "id": "aviso-vale-03-08",
+        "title": "Fazenda isolada",
+        "detail": "Faça a visita de dia. Confira os objetos da fazenda antes de sair.",
+        "spoiler": "Procure a aliança e os pertences do fazendeiro para a interação espiritual."
+      },
+      "places": [
+        "c99b7d4141f9c459777c85a009120930-0163996f7d"
+      ]
+    },
+    {
+      "id": "vale-03-09",
+      "title": "Ajude a idosa com a prata",
+      "quest": "03.09 · Problemas com prata · Trouble with Silver",
+      "instruction": "Procure a idosa no tumulto e resolva a abordagem.",
+      "check": "O tumulto terminou e o diário foi atualizado.",
+      "x": 6964.156,
+      "y": 8108.685,
+      "phase": "unknown",
+      "region": "Svartrau City",
+      "optional": true,
+      "requires": [],
+      "source": "https://dawnwalkergameguide.wiki/map?marker=quest-d1df52884a2b6e4d61221186c4654c56 · https://www.powerpyx.com/the-blood-of-dawnwalker-walkthrough-all-quests/",
+      "segments": 2,
+      "places": [
+        "6c0ba90a4f5a06a8abcc4884208111c2-fa585ac248",
+        "bcb2b30f49918a998ee54f9a0100e330"
+      ]
+    },
+    {
+      "id": "vale-03-10",
+      "title": "Entre na alfaiataria",
+      "quest": "03.10 · Tramas de rebelião · Weaves of Rebellion",
+      "instruction": "Entre pela varanda da alfaiataria e examine a oficina com Foco.",
+      "check": "A oficina foi investigada e a tarefa foi encerrada.",
+      "x": 6950.835,
+      "y": 8081.521,
+      "phase": "night",
+      "region": "Svartrau City",
+      "optional": true,
+      "requires": [],
+      "source": "https://dawnwalkergameguide.wiki/map?marker=quest-db292b0c4f1c898dc80d56bb08419bfa · https://www.powerpyx.com/the-blood-of-dawnwalker-walkthrough-all-quests/",
+      "places": [
+        "d2b675cc4b51f44b6c7e7ca022351059",
+        "eb49d36442418705768ca3bf8c7e76d1-bfc4b68b3f",
+        "ada6032344ff1747c2c0c2871ef315c6",
+        "4709e0384cfee41b0cf941a4f231b501",
+        "eb988fe943a94c13b4f2b4beeb70282b",
+        "359ddcab4b1fa5db8a4c89b8ab91198b",
+        "d66e08c24fc45a2e463eca975283d328"
+      ]
+    },
+    {
+      "id": "vale-03-11",
+      "title": "Verifique a entrada da casa",
+      "quest": "03.11 · Fé e punição · Faith and Punishment",
+      "instruction": "Vasculhe o sótão e depois confira a entrada da casa.",
+      "check": "A investigação do sótão e da entrada terminou.",
+      "x": 6928.915,
+      "y": 8326.517,
+      "phase": "night",
+      "region": "Svartrau City",
+      "optional": true,
+      "requires": [],
+      "source": "https://dawnwalkergameguide.wiki/map?marker=quest-9f8fe11c4db3049d7fc1b0bd1dcf75a3 · https://www.powerpyx.com/the-blood-of-dawnwalker-walkthrough-all-quests/",
+      "segments": 1,
+      "places": [
+        "60f915c6433f25ffe6452db8331b17f6",
+        "6609ff214c0e67322a1b078d5fefc172"
+      ]
+    },
+    {
+      "id": "vale-03-12",
+      "title": "Examine o primeiro sótão",
+      "quest": "03.12 · Obsessão sagrada · Enshrined Obsession",
+      "instruction": "Use Foco no sótão desta casa curiosa.",
+      "check": "Enshrined Obsession consta como concluída.",
+      "x": 6890.533,
+      "y": 8492.932,
+      "phase": "night",
+      "region": "Svartrau City",
+      "optional": true,
+      "requires": [],
+      "source": "https://dawnwalkergameguide.wiki/map?marker=quest-7640ea804a1acb9e408faba1aa08b14f · https://www.powerpyx.com/the-blood-of-dawnwalker-walkthrough-all-quests/",
+      "segments": 1,
+      "places": [
+        "332d698646e9cafecb5b35ab9a30701c",
+        "7279a1394f62e7fd1341358291fda7ce-7bd873ed2c",
+        "4f8f82d74c207b26b9aeae9cb27cf317"
+      ]
+    },
+    {
+      "id": "vale-03-13",
+      "title": "Investigue a segunda casa",
+      "quest": "03.13 · Fazendo mágica · Working Her Magic",
+      "instruction": "Investigue a segunda casa e verifique o sótão. Confira o manual Burning Blood.",
+      "check": "Working Her Magic consta como concluída.",
+      "x": 7137.045,
+      "y": 8283.536,
+      "phase": "night",
+      "region": "Svartrau City",
+      "optional": true,
+      "requires": [],
+      "source": "https://dawnwalkergameguide.wiki/map?marker=quest-6bdea2904b9928a1a748489f15138cb5 · https://www.powerpyx.com/the-blood-of-dawnwalker-walkthrough-all-quests/",
+      "segments": 1,
+      "places": [
+        "711b2a014205ed499f5289a3d1245232",
+        "6a9a10534283f2f1993383a0d6cafb2f"
+      ]
+    },
+    {
+      "id": "vale-03-14",
+      "title": "Desça às ruínas sob a casa",
+      "quest": "03.14 · Em nome do pai · In the Name of the Father",
+      "instruction": "Investigue a casa e desça às ruínas.",
+      "check": "A tarefa do herói foi liberada.",
+      "x": 7385.926,
+      "y": 8329.706,
+      "phase": "unknown",
+      "region": "Svartrau City",
+      "optional": true,
+      "requires": [],
+      "source": "https://dawnwalkergameguide.wiki/map?marker=quest-2cf297054e038edcabbcd29bda242177 · https://www.powerpyx.com/the-blood-of-dawnwalker-walkthrough-all-quests/",
+      "segments": 2,
+      "places": [
+        "fb8aa3324fb3d677a805f39c5bf503ea",
+        "37d8889543e6b2e0af7ea0aa7b6344c1"
+      ]
+    },
+    {
+      "id": "vale-03-15",
+      "title": "Recupere a armadura antiga",
+      "quest": "03.15 · O fim de um herói · A Hero's End",
+      "instruction": "Continue pelas ruínas e recupere a armadura do guerreiro antigo. Procure Ancient Hero’s Armour e The Hand of Fate nas ruínas.",
+      "check": "Você conferiu a armadura e o restante da recompensa.",
+      "x": 6953.347,
+      "y": 8247.16,
+      "phase": "unknown",
+      "region": "Svartrau City",
+      "optional": true,
+      "requires": [
+        "vale-03-14"
+      ],
+      "source": "https://dawnwalkergameguide.wiki/map?marker=quest-ffe7ecfd47f31bfe4dcffd868bed0928 · https://www.powerpyx.com/the-blood-of-dawnwalker-walkthrough-all-quests/",
+      "segments": 3,
+      "places": [
+        "6612996e489cabd02d5ee4bd0674d4ca",
+        "e9b7cb5142daedfde5a95d82e3a60176-c6fa8e017b",
+        "9be589eb4b44dbcf2c5ad0ad09aae523-cca8a860bb",
+        "b09ee02241b29ea141e8cf860310a753-011fdd8cb6"
+      ]
+    },
+    {
+      "id": "vale-04-01",
+      "title": "Sincronize a torre de Maragir",
+      "quest": "04.01 · Torre de Maragir · Maragir Wealds Tower",
+      "instruction": "Revele os pontos de Maragir e ative o santuário mais próximo. Veja os manuais de Vera, especialmente Herbal Remedies I e II. Confira o baú do ninho ao norte do santuário Maragir Wealds Watchtower para Evil Eye.",
+      "check": "Os pontos da região apareceram no mapa.",
+      "x": 9662.437,
+      "y": 4976.654,
+      "phase": "night",
+      "region": "Maragir Wealds",
+      "optional": true,
+      "requires": [],
+      "source": "https://dawnwalkergameguide.wiki/map?marker=f40c0d3a470eddb7c7e979a8443f5792 · https://www.powerpyx.com/the-blood-of-dawnwalker-walkthrough-all-quests/",
+      "places": [
+        "f40c0d3a470eddb7c7e979a8443f5792",
+        "b152040245daeb3eca1ae0b938a7d9fc",
+        "869f42514f1651946585ec9360acbc3c",
+        "ec67f7c44e1e1307914c0ab3d671f0e3"
+      ]
+    },
+    {
+      "id": "vale-04-02",
+      "title": "Procure a filha do armeiro",
+      "quest": "04.02 · Amantes desafortunados · Star-Crossed Lovers",
+      "instruction": "Fale com o armeiro e procure a filha dele na floresta. Volte ao armeiro para completar a entrega. Dois segmentos na busca e um no retorno.",
+      "check": "Você comunicou o resultado ao armeiro.",
+      "x": 9114.912,
+      "y": 5480.693,
+      "phase": "unknown",
+      "region": "Maragir Wealds",
+      "optional": true,
+      "requires": [],
+      "source": "https://dawnwalkergameguide.wiki/map?marker=quest-8c8cc67441f8858c2863ec9a1b163c07 · https://www.powerpyx.com/the-blood-of-dawnwalker-walkthrough-all-quests/ · https://www.powerpyx.com/blood-of-dawnwalker-star-crossed-lovers-walkthrough/",
+      "places": [
+        "b82569f945f18eb87f4759bb4ccd9bf0-2afe7f2a51",
+        "04f6fd704a1cd66de10930af67c2bdeb"
+      ],
+      "segments": 3
+    },
+    {
+      "id": "vale-04-03",
+      "title": "Investigue o esconderijo de Pieter",
+      "quest": "04.03 · Passado enterrado · Buried Past",
+      "instruction": "Procure o comerciante junto ao poço e investigue o esconderijo de Pieter.",
+      "check": "A pista do comerciante foi resolvida.",
+      "x": 9086.202,
+      "y": 5604.042,
+      "phase": "unknown",
+      "region": "Maragir Wealds",
+      "optional": true,
+      "requires": [],
+      "source": "https://dawnwalkergameguide.wiki/map?marker=quest-f5981d16474c628ee75a7488fa6428fa · https://www.powerpyx.com/the-blood-of-dawnwalker-walkthrough-all-quests/",
+      "places": [
+        "daf808454516e5b27f537a9362f9b3d3-c5653667ad",
+        "daf808454516e5b27f537a9362f9b3d3-6fe94b7861",
+        "4a642bfa4e795bbb87f6eea8519e4661",
+        "2b947db54f4d18a53b3227a0792b52a0-364d95d102",
+        "2b947db54f4d18a53b3227a0792b52a0-fca4eb3bc1",
+        "19c211734d48722a0ed1c798055cf869"
+      ]
+    },
+    {
+      "id": "vale-04-04",
+      "title": "Recolha o primeiro fragmento",
+      "quest": "04.04 · Forjar de novo · Não perturbe · Forge It Anew: Do Not Disturb",
+      "instruction": "Recolha o componente e guarde-o até reunir os três fragmentos de São Mihai.",
+      "check": "Do Not Disturb saiu das pendências da forja.",
+      "x": 9092.128,
+      "y": 4493.814,
+      "phase": "unknown",
+      "region": "Maragir Wealds",
+      "optional": true,
+      "requires": [],
+      "source": "https://dawnwalkergameguide.wiki/map?marker=quest-1211ca304cebe35b12b2f5bb7c20e70c · https://www.powerpyx.com/the-blood-of-dawnwalker-walkthrough-all-quests/"
+    },
+    {
+      "id": "vale-04-05",
+      "title": "Leia a nota do transporte",
+      "quest": "04.05 · Negócios sangrentos · Ambrus's Transports: Bloody Business",
+      "instruction": "Intercepte o transporte e leia a nota do líder.",
+      "check": "A Corte registrou Bloody Business.",
+      "x": 9037.685,
+      "y": 5158.764,
+      "phase": "unknown",
+      "region": "Maragir Wealds",
+      "optional": true,
+      "requires": [],
+      "source": "https://dawnwalkergameguide.wiki/map?marker=quest-5373cb7143f1cadc812323bbf9f1a634 · https://www.powerpyx.com/the-blood-of-dawnwalker-walkthrough-all-quests/",
+      "segments": 3,
+      "places": [
+        "743e7b3544667cff4f4ac784c8ffec12"
+      ]
+    },
+    {
+      "id": "vale-04-06",
+      "title": "Inspecione a adega",
+      "quest": "04.06 · Vendo vermelho · Ambrus's Cellars: Seeing Red",
+      "instruction": "Desça à adega e confira as caixas.",
+      "check": "A Corte registrou Seeing Red.",
+      "x": 8945.161,
+      "y": 6459.256,
+      "phase": "unknown",
+      "region": "Maragir Wealds",
+      "optional": true,
+      "requires": [],
+      "source": "https://dawnwalkergameguide.wiki/map?marker=quest-30651faf45ba78668acda0aede2c80b3 · https://www.powerpyx.com/the-blood-of-dawnwalker-walkthrough-all-quests/",
+      "segments": 3,
+      "places": [
+        "8097583d4ee3ab0d75f465857d6c4b6b",
+        "e2c3deec49f974f15eed6d93e27805f1",
+        "19baa6b04ce8fcfe0ba881a97fb9a83b",
+        "e4f7e2904b5eceb19632d1b1b48cc262",
+        "bfe3a72d4de35e451df4b390bcc52b8f",
+        "b5eabebb475787a3ed9777a0197048e3",
+        "f08221a040950cc4b7f30683acd572fa"
+      ]
+    },
+    {
+      "id": "vale-04-07",
+      "title": "Liberte os presos da caverna",
+      "quest": "04.07 · Voltas e reviravoltas · Ambrus's Dungeons: Twists and Turns",
+      "instruction": "Entre na caverna e solte os prisioneiros.",
+      "check": "As celas estão vazias.",
+      "x": 9161.76,
+      "y": 4742.111,
+      "phase": "unknown",
+      "region": "Maragir Wealds",
+      "optional": true,
+      "requires": [],
+      "source": "https://dawnwalkergameguide.wiki/map?marker=quest-b3f1d49a4766333aea714bb521ddd960 · https://www.powerpyx.com/the-blood-of-dawnwalker-walkthrough-all-quests/",
+      "segments": 3,
+      "places": [
+        "e20f38f34b2527b140d82f9ccb192cbd"
+      ]
+    },
+    {
+      "id": "vale-04-08",
+      "title": "Leia o registro dos prisioneiros",
+      "quest": "04.08 · Juiz e executor · Ambrus's Dungeons: Judge and Executioner",
+      "instruction": "Primeiro, leia o registro de prisioneiros na tenda da subida, em frente à entrada do posto. Liberte ambos e marque o acampamento para voltar um dia depois.",
+      "check": "Você leu o livro da tenda antes de resolver a disputa e libertou os dois.",
+      "x": 8642.766,
+      "y": 7903.16,
+      "phase": "unknown",
+      "region": "St. Tyna's Grove",
+      "optional": true,
+      "requires": [],
+      "source": "https://dawnwalkergameguide.wiki/map?marker=quest-903c07bc44d3f17fba47e985fa6d4294 · https://www.powerpyx.com/the-blood-of-dawnwalker-walkthrough-all-quests/",
+      "segments": 3,
+      "missable": {
+        "id": "aviso-vale-04-08",
+        "title": "Registro dos presos",
+        "detail": "Leia o livro na tenda antes de decidir sobre a cela.",
+        "spoiler": "A leitura permite investigar Branko antes da escolha."
+      },
+      "places": [
+        "b22930734f06a805a5e340b3b0460a2d",
+        "391fb7434fbe11b90c289ba0b477c1fc-bba10a65e1",
+        "f85c36f740aeadc7697bc8aa28a3f3dc",
+        "735b1a7543e705faf3a0eca884eae1e7",
+        "c3116fa746db8dbc8ac216bbbe8f2db4",
+        "2477203d44e7d09f65fe438c1e7074f3",
+        "d814c18743bc6eaa61e98b845373c78a",
+        "4a9b7105435d0448e54b75a68be830ef"
+      ]
+    },
+    {
+      "id": "vale-04-09",
+      "title": "Confira a segunda adega",
+      "quest": "04.09 · Sem convite · Ambrus's Cellars: Uninvited",
+      "instruction": "Confira as caixas na adega e veja a ira de Ambrus.",
+      "check": "A Corte registrou Uninvited.",
+      "x": 9842.722,
+      "y": 7971.489,
+      "phase": "unknown",
+      "region": "St. Tyna's Grove",
+      "optional": true,
+      "requires": [],
+      "source": "https://dawnwalkergameguide.wiki/map?marker=quest-e020c48f4df5bc3bd50c15ad559718b6 · https://www.powerpyx.com/the-blood-of-dawnwalker-walkthrough-all-quests/",
+      "segments": 3,
+      "places": [
+        "7e5fd4ed4632d1be975cacb3eb743a7c",
+        "02c1d5ff42eb2750d5e7839bc27086f2"
+      ]
+    },
+    {
+      "id": "vale-04-10",
+      "title": "Intercepte a escolta na estrada",
+      "quest": "04.10 · Travessia de sorte · Ambrus's Prisoners: Lucky Crossing",
+      "instruction": "Intercepte a escolta na estrada.",
+      "check": "A Corte registrou Lucky Crossing.",
+      "x": 7744.564,
+      "y": 6717.023,
+      "phase": "unknown",
+      "region": "Svartrau City",
+      "optional": true,
+      "requires": [],
+      "source": "https://dawnwalkergameguide.wiki/map?marker=quest-f02952264e5a753ea0e434af490511d6 · https://www.powerpyx.com/the-blood-of-dawnwalker-walkthrough-all-quests/",
+      "segments": 3,
+      "places": [
+        "53edadc2442b6b29e475a69ce5888bc8",
+        "2e7669c243ccdf113088aaa508ffa416",
+        "600ba37842f5df06cdd3c49dfdfea5ac",
+        "925a49c7447dd70e746ad8b357f00d51",
+        "eed1393b46fddf9ec7fe509b59091574"
+      ]
+    },
+    {
+      "id": "vale-04-11",
+      "title": "Procure o morador no andar superior",
+      "quest": "04.11 · Algo fermentando · Ambrus's Cellars: Trouble Brewing",
+      "instruction": "Na casa da cidade, confira os barris e procure o morador no andar superior.",
+      "check": "Você terminou Trouble Brewing e conferiu o andar de cima.",
+      "x": 6869.552,
+      "y": 8339.876,
+      "phase": "unknown",
+      "region": "Svartrau City",
+      "optional": true,
+      "requires": [],
+      "source": "https://dawnwalkergameguide.wiki/map?marker=quest-fd5de114424cafb3a1a1ebb95be63535 · https://www.powerpyx.com/the-blood-of-dawnwalker-walkthrough-all-quests/",
+      "segments": 3,
+      "places": [
+        "06fe0f8f4469a538fc1d7293994fc75f-1736cc0446",
+        "0190a5ec45a5ec1ebcb0e09a51b4dc1d-f3c0e8af21",
+        "3408fc56407c7af8b9d5cd81446967fe",
+        "45157f314d7f1774a550adb7cd35db55"
+      ]
+    },
+    {
+      "id": "vale-04-12",
+      "title": "Encontre Iulian no pavilhão",
+      "quest": "04.12 · O desafio dourado · The Gilded Gauntlet",
+      "instruction": "Com ira máxima, investigue a cena e visite Iulian no pavilhão. Salve e aceite a tarefa opcional.",
+      "check": "O encontro no pântano está disponível.",
+      "x": 9092.096,
+      "y": 5644.527,
+      "phase": "unknown",
+      "region": "Maragir Wealds",
+      "optional": false,
+      "requires": [],
+      "source": "https://dawnwalkergameguide.wiki/map?marker=quest-d49e07d5409b3a3b0e80a2ad913f494b · https://www.powerpyx.com/the-blood-of-dawnwalker-walkthrough-all-quests/ · https://www.powerpyx.com/blood-of-dawnwalker-the-gilded-gauntlet-walkthrough/",
+      "missable": {
+        "id": "aviso-vale-04-12",
+        "title": "Compromisso de Iulian",
+        "detail": "Salve antes da conversa e separe a próxima noite para o duelo.",
+        "spoiler": "O aliado tem prazo próprio, mesmo quando o duelo continua disponível."
+      },
+      "places": [
+        "a1e32b3943f8c12d1102379ddff56629",
+        "a49bfb95476bea7c5bd274a0c5006f8b"
+      ],
+      "segments": 1
+    },
+    {
+      "id": "vale-04-13",
+      "title": "Termine o ritual com Iulian",
+      "quest": "04.13 · Um brinde agridoce · The Bittersweet Toast",
+      "instruction": "Encontre Iulian no pântano. Acenda a fogueira e conclua o ritual sem sair. Preserve Codrin.",
+      "check": "O diário aponta para o duelo.",
+      "x": 8532.28,
+      "y": 4667.968,
+      "phase": "both",
+      "region": "Maragir Wealds",
+      "optional": true,
+      "requires": [
+        "vale-04-12"
+      ],
+      "source": "https://dawnwalkergameguide.wiki/map?marker=objective-0becef5d48b7d55359387a98b40628bd · https://www.powerpyx.com/the-blood-of-dawnwalker-walkthrough-all-quests/",
+      "places": [
+        "f01daee94588fb2830c766afd3d7cc8e",
+        "f8a8185a44091fb59f49bdaeb0794de9",
+        "e698b5ea4c42972e980d6498a75ff296-d0af9b1577"
+      ]
+    },
+    {
+      "id": "vale-04-14",
+      "title": "Toque o sino à noite",
+      "quest": "04.14 · Sino de Maragir · The Gilded Gauntlet",
+      "instruction": "Na primeira noite disponível, toque o sino com pelo menos dois segmentos até o amanhecer. Respeite o prazo de Iulian e conclua o duelo. Confira Ambrus’s Cuirass nas recompensas.",
+      "check": "O confronto de Ambrus terminou e você conferiu o saque.",
+      "x": 9006.573,
+      "y": 5959.425,
+      "phase": "night",
+      "region": "Maragir Wealds",
+      "optional": false,
+      "requires": [
+        "vale-04-12"
+      ],
+      "source": "https://dawnwalkergameguide.wiki/map?marker=objective-cda0512f44186c1133147c93f24aea65 · https://www.powerpyx.com/the-blood-of-dawnwalker-walkthrough-all-quests/",
+      "segments": 2,
+      "requirements": [
+        "Os dois segmentos previstos cobrem o sino. Confira o custo total do encontro."
+      ],
+      "places": [
+        "c85805384da464579fa39c9ed5d50e8e",
+        "5345012247bb575bf880a9b95cb35ec1",
+        "cdddb4c4454eca0d2e82e791d99a2ab2",
+        "3c4f0b734b14c4a9d2fbc08d166f112a",
+        "e6ed894a46dc0346d39dc28647a6b0b6",
+        "c8e461234dcc0533f415a28d272a0aa8"
+      ]
+    },
+    {
+      "id": "vale-05-01",
+      "title": "Fale com Albertus",
+      "quest": "05.01 · Um monge e um santo · A Monk and a Saint",
+      "instruction": "Receba a carta ou indicação de Anca. Fale com Albertus em Middens. Adie a investigação da cripta.",
+      "check": "O diário indicou a catedral para investigação.",
+      "x": 6625.941,
+      "y": 8042.561,
+      "phase": "both",
+      "region": "Svartrau City",
+      "optional": true,
+      "requires": [],
+      "source": "https://dawnwalkergameguide.wiki/map?marker=e55e94be448ed81e2f381d8c331562c2 · https://www.powerpyx.com/the-blood-of-dawnwalker-walkthrough-all-quests/",
+      "requirements": [
+        "Se a carta ainda não chegou, faça atividades da Corte até infâmia 4. Evite a cripta e o uivo noturno."
+      ],
+      "missable": {
+        "id": "aviso-vale-05-01",
+        "title": "Entrada pela carta",
+        "detail": "Fale com Albertus antes de investigar o poço ou a cripta.",
+        "spoiler": "Night Terrors é uma abertura alternativa à missão do diácono."
+      },
+      "places": [
+        "e55e94be448ed81e2f381d8c331562c2",
+        "d4fb0a5747d281755f514ba4bc40a2eb",
+        "76b589c4475763b95cfdc4abae2cc50e"
+      ]
+    },
+    {
+      "id": "vale-05-02",
+      "title": "Procure o diácono de dia",
+      "quest": "05.02 · Um presente duvidoso · A Dubious Gift",
+      "instruction": "Entre na catedral de dia e fale primeiro com o diácono. Adie o poço noturno e a cripta.",
+      "check": "O pedido do abrigo foi registrado.",
+      "x": 7295.209,
+      "y": 8378.287,
+      "phase": "day",
+      "region": "Svartrau City",
+      "optional": true,
+      "requires": [
+        "vale-05-01"
+      ],
+      "source": "https://dawnwalkergameguide.wiki/map?marker=objective-7fb1da744be1674360ccdc9ea7a2083d · https://www.powerpyx.com/the-blood-of-dawnwalker-walkthrough-all-quests/",
+      "missable": {
+        "id": "aviso-vale-05-02",
+        "title": "Entrada diurna",
+        "detail": "Fale com o diácono antes da infâmia máxima.",
+        "spoiler": "O acesso diurno pode ser fechado pelos editos."
+      },
+      "requirements": [
+        "O pino indica a entrada da catedral compartilhada com A Monk and a Saint. Registre o custo de A Dubious Gift uma única vez na etapa seguinte."
+      ],
+      "segments": 0
+    },
+    {
+      "id": "vale-05-03",
+      "title": "Investigue o abrigo",
+      "quest": "05.03 · O abrigo · A Dubious Gift",
+      "instruction": "Procure o responsável no abrigo e investigue a ala abandonada. Conclua o pedido do diácono antes de procurar a cripta.",
+      "check": "A Dubious Gift foi encerrada e a investigação da catedral pode continuar.",
+      "x": 7306.305,
+      "y": 8269.152,
+      "phase": "both",
+      "region": "Svartrau City",
+      "optional": true,
+      "requires": [
+        "vale-05-02"
+      ],
+      "source": "https://dawnwalkergameguide.wiki/map?marker=objective-f12e1b1141111fbfccb2708b2478053e · https://www.powerpyx.com/the-blood-of-dawnwalker-walkthrough-all-quests/",
+      "segments": 3
+    },
+    {
+      "id": "vale-05-03a",
+      "title": "Examine o monumento no pátio",
+      "quest": "05.03a · A Monk and a Saint",
+      "instruction": "Use Foco e siga os símbolos de São Mihai. Confira as pistas no pátio e na biblioteca conforme o diário.",
+      "check": "A investigação indica os afrescos.",
+      "x": 7255.364,
+      "y": 8344.765,
+      "phase": "both",
+      "region": "Svartrau City",
+      "optional": true,
+      "requires": [
+        "vale-05-03"
+      ],
+      "source": "https://dawnwalkergameguide.wiki/map?marker=objective-a1faecb340c81d4fbf4703b2ae5dce6d · https://www.powerpyx.com/the-blood-of-dawnwalker-walkthrough-all-quests/"
+    },
+    {
+      "id": "vale-05-03b",
+      "title": "Examine o afresco",
+      "quest": "05.03b · A Monk and a Saint",
+      "instruction": "À noite, entre pela abertura do telhado. Siga o andaime à esquerda até a plataforma final e examine o afresco.",
+      "check": "A pista indica os túmulos ao norte.",
+      "x": 7246.471,
+      "y": 8425.595,
+      "phase": "night",
+      "region": "Svartrau City",
+      "optional": true,
+      "requires": [
+        "vale-05-03a"
+      ],
+      "source": "https://dawnwalkergameguide.wiki/map?marker=objective-6e3f012e48cdb2f91e87cc9501891173 · https://www.powerpyx.com/the-blood-of-dawnwalker-walkthrough-all-quests/",
+      "segments": 0
+    },
+    {
+      "id": "vale-05-03c",
+      "title": "Recupere a peça da catedral",
+      "quest": "05.03c · A Monk and a Saint",
+      "instruction": "Nos cinco túmulos ao norte, examine o segundo da direita. Desça à cripta, conclua o encontro e examine a sala.",
+      "check": "A peça quebrada de São Mihai está no inventário.",
+      "x": 7244.359,
+      "y": 8337.77,
+      "phase": "night",
+      "region": "Svartrau City",
+      "optional": true,
+      "requires": [
+        "vale-05-03b"
+      ],
+      "source": "https://dawnwalkergameguide.wiki/map?marker=objective-4ea27998404f3230ae2ea4bae7c9a959 · https://www.powerpyx.com/the-blood-of-dawnwalker-walkthrough-all-quests/ · https://www.powerpyx.com/blood-of-dawnwalker-forge-it-anew-walkthrough/",
+      "places": [
+        "783490424028a3b11efb7c9b303ac7f8"
+      ],
+      "segments": 2
+    },
+    {
+      "id": "vale-05-04",
+      "title": "Encontre Sara na praça",
+      "quest": "05.04 · A quem servir · Where Loyalty Lies",
+      "instruction": "Com Sara resgatada e infâmia 4, vá à praça de dia. Siga o contato até o esconderijo.",
+      "check": "O esconderijo Manumit está acessível.",
+      "x": 7106.467,
+      "y": 8384.208,
+      "phase": "day",
+      "region": "Svartrau City",
+      "optional": true,
+      "requires": [
+        "vale-02-06"
+      ],
+      "source": "https://dawnwalkergameguide.wiki/map?marker=objective-395068cc4b691a4984969188418475a5 · https://www.powerpyx.com/the-blood-of-dawnwalker-walkthrough-all-quests/",
+      "segments": 5,
+      "places": [
+        "07939cc04f00fc89288042a7ec236c0e",
+        "434e4ea0476d9432990143a05c929de0-c505930e62"
+      ]
+    },
+    {
+      "id": "vale-05-05",
+      "title": "Ajude Vladimir no esconderijo",
+      "quest": "05.05 · Velhos e novos amigos · Old Friends, New Friends",
+      "instruction": "Procure Vladimir após Where Loyalty Lies. Faça seu pedido antes de Rise at Dawn.",
+      "check": "Old Friends, New Friends consta como concluída.",
+      "x": 7026.74,
+      "y": 8581.032,
+      "phase": "both",
+      "region": "Svartrau City",
+      "optional": true,
+      "requires": [
+        "vale-05-04"
+      ],
+      "source": "https://dawnwalkergameguide.wiki/map?marker=5bdc8c8a491bb4ff2462e8ad8fd0a09e · https://www.powerpyx.com/the-blood-of-dawnwalker-walkthrough-all-quests/",
+      "segments": 3,
+      "places": [
+        "5bdc8c8a491bb4ff2462e8ad8fd0a09e",
+        "7c2037f54805dfcc9e2306bd81ed54c0-42dd3e41ef",
+        "3303703644df080bc0e3559df326f2ac-bb54bfb490",
+        "6ca31f11495c95f2bc2323aa4cdf939c-ac3bc7a74d",
+        "c07fd7c94cc743f770007da5aa310d17",
+        "ef7fb3e94a3164a5e9c43ba4c075639e",
+        "57ff6eac479ac7b8d8156bbd0d4f0b2b",
+        "d42d580443466a3956c6548b3fde035b",
+        "772451ea449bf059725364ac119b5f13"
+      ]
+    },
+    {
+      "id": "vale-05-06",
+      "title": "Encontre Anca na hospedaria",
+      "quest": "05.06 · Ecos de sinos silenciados · Echoes of Silenced Bells",
+      "instruction": "Fale com Anca nos portões de Laslea e siga até a velha hospedaria. Atravesse a névoa com ela.",
+      "check": "Anca aguarda junto aos portões do mosteiro.",
+      "x": 10253.221,
+      "y": 8811.587,
+      "phase": "both",
+      "region": "St. Tyna's Grove",
+      "optional": true,
+      "requires": [],
+      "source": "https://dawnwalkergameguide.wiki/map?marker=objective-ae4ae60141ed8241353af0bb886a2da5 · https://www.powerpyx.com/the-blood-of-dawnwalker-walkthrough-all-quests/",
+      "segments": 0,
+      "requirements": [
+        "Distribua os custos do mosteiro pelas respectivas confirmações."
+      ],
+      "places": [
+        "a1e7976941a822f5e45571bd85fec1b7",
+        "790151424e445bcae6bc3098b1748037"
+      ]
+    },
+    {
+      "id": "vale-05-06a",
+      "title": "Abra os portões do mosteiro",
+      "quest": "05.06a · Echoes of Silenced Bells",
+      "instruction": "Entre com Anca. Verifique a primeira freira e siga até o pátio.",
+      "check": "O pátio está acessível.",
+      "x": 9664.488,
+      "y": 9004.903,
+      "phase": "both",
+      "region": "St. Tyna's Grove",
+      "optional": true,
+      "requires": [
+        "vale-05-06"
+      ],
+      "source": "https://dawnwalkergameguide.wiki/map?marker=objective-87bd665a4056e880e98253bece5ae197 · https://www.powerpyx.com/the-blood-of-dawnwalker-walkthrough-all-quests/",
+      "segments": 1,
+      "places": [
+        "e25f4ad44c2d016f2ee9b086b2888e38"
+      ]
+    },
+    {
+      "id": "vale-05-06b",
+      "title": "Pegue as chaves do zelador",
+      "quest": "05.06b · Echoes of Silenced Bells",
+      "instruction": "Na parte norte, procure o galpão junto à capela. Leia Campana Loquitur no dormitório oeste.",
+      "check": "O molho de chaves e a leitura foram registrados.",
+      "x": 9439.113,
+      "y": 8842.26,
+      "phase": "both",
+      "region": "St. Tyna's Grove",
+      "optional": true,
+      "requires": [
+        "vale-05-06a"
+      ],
+      "source": "https://dawnwalkergameguide.wiki/map?marker=objective-83a926c747dfab79c0ab86ac8bae8347 · https://www.powerpyx.com/the-blood-of-dawnwalker-walkthrough-all-quests/",
+      "segments": 0
+    },
+    {
+      "id": "vale-05-06c",
+      "title": "Use o sinal da enfermaria",
+      "quest": "05.06c · Echoes of Silenced Bells",
+      "instruction": "Toque o sinal da enfermaria antes do sinal da igreja para abrir o desvio.",
+      "check": "A enfermaria pode ser investigada.",
+      "x": 9567.874,
+      "y": 8901.097,
+      "phase": "both",
+      "region": "St. Tyna's Grove",
+      "optional": true,
+      "requires": [
+        "vale-05-06b"
+      ],
+      "source": "https://dawnwalkergameguide.wiki/map?marker=objective-e1e364774d1f2b5a82510ab7adbd2d3e · https://www.powerpyx.com/the-blood-of-dawnwalker-walkthrough-all-quests/",
+      "segments": 0,
+      "missable": {
+        "id": "aviso-vale-05-06c",
+        "title": "Enfermaria",
+        "detail": "Visite os soldados antes de sair do pátio.",
+        "spoiler": "A conversa abre Most Precious Thing."
+      }
+    },
+    {
+      "id": "vale-05-07",
+      "title": "Atenda aos soldados da enfermaria",
+      "quest": "05.07 · O bem mais precioso · Echoes of Silenced Bells",
+      "instruction": "Na enfermaria, fale com os soldados e aceite o pedido da relíquia.",
+      "check": "O diário pede a relíquia da capela.",
+      "x": 9511.632,
+      "y": 9016.462,
+      "phase": "both",
+      "region": "St. Tyna's Grove",
+      "optional": true,
+      "requires": [
+        "vale-05-06c"
+      ],
+      "source": "https://dawnwalkergameguide.wiki/map?marker=objective-afb8f5d64f941e60131f46b1cda1b73b · https://www.powerpyx.com/the-blood-of-dawnwalker-walkthrough-all-quests/",
+      "places": [
+        "67024a9a411605d81951bfa1aafc01b2"
+      ]
+    },
+    {
+      "id": "vale-05-07a",
+      "title": "Confira a relíquia na capela",
+      "quest": "05.07a · Echoes of Silenced Bells",
+      "instruction": "Procure a relíquia na capela e volte aos soldados. Confira também o corpo sob a escada oeste para obter a tíbia do santo.",
+      "check": "Você conferiu os dois objetos antes de sair do pátio.",
+      "x": 9521.215,
+      "y": 8882.627,
+      "phase": "both",
+      "region": "St. Tyna's Grove",
+      "optional": true,
+      "requires": [
+        "vale-05-06c"
+      ],
+      "source": "https://dawnwalkergameguide.wiki/map?marker=objective-28d8a31c483af8e43faee79230f5b34b · https://www.powerpyx.com/the-blood-of-dawnwalker-walkthrough-all-quests/",
+      "segments": 0
+    },
+    {
+      "id": "vale-05-07b",
+      "title": "Abra a passagem na biblioteca",
+      "quest": "05.07b · Echoes of Silenced Bells",
+      "instruction": "Empurre a estante indicada por Anca e siga o caminho aberto a noroeste.",
+      "check": "A descida às catacumbas está disponível.",
+      "x": 9411.306,
+      "y": 8973.371,
+      "phase": "both",
+      "region": "St. Tyna's Grove",
+      "optional": true,
+      "requires": [
+        "vale-05-07a"
+      ],
+      "source": "https://dawnwalkergameguide.wiki/map?marker=objective-85bda693408e0c7e7a0a94a602a55e80 · https://www.powerpyx.com/the-blood-of-dawnwalker-walkthrough-all-quests/",
+      "segments": 0
+    },
+    {
+      "id": "vale-05-07c",
+      "title": "Procure os livros proibidos",
+      "quest": "05.07c · Echoes of Silenced Bells",
+      "instruction": "Verifique o caminho nas catacumbas, conclua o encontro e fale com Anca. Registre a ampulheta da opção escolhida.",
+      "check": "Echoes of Silenced Bells foi encerrada.",
+      "x": 9372.176,
+      "y": 8870.529,
+      "phase": "both",
+      "region": "St. Tyna's Grove",
+      "optional": true,
+      "requires": [
+        "vale-05-07b"
+      ],
+      "source": "https://dawnwalkergameguide.wiki/map?marker=objective-9728957744357bc2c2825cb2602eb64e · https://www.powerpyx.com/the-blood-of-dawnwalker-walkthrough-all-quests/",
+      "places": [
+        "abbd5c63417387eccdb245be0abe3552",
+        "fc0928a9453ae678b65c45aaf900aed8",
+        "9938168d4853b965fb31ee88dffce7f9"
+      ]
+    },
+    {
+      "id": "vale-05-08",
+      "title": "Estude os livros com Anca",
+      "quest": "05.08 · Entre as palavras · Between the Words",
+      "instruction": "Estude com Anca e prepare a bebida opcional. Registre o horário.",
+      "check": "A leitura acabou e você anotou o período de retorno.",
+      "x": 10259.676,
+      "y": 8775.104,
+      "phase": "both",
+      "region": "St. Tyna's Grove",
+      "optional": true,
+      "requires": [
+        "vale-05-07c"
+      ],
+      "source": "https://dawnwalkergameguide.wiki/map?marker=objective-d62b15b04a52cf7f1820b5b52163ed57 · https://www.powerpyx.com/the-blood-of-dawnwalker-walkthrough-all-quests/",
+      "segments": 4
+    },
+    {
+      "id": "vale-05-09",
+      "title": "Sincronize a torre do bosque",
+      "quest": "05.09 · Torre do bosque · St. Tyna's Grove Tower",
+      "instruction": "Revele St. Tyna’s Grove. Confira a carta de A Bulwark Against Darkness e guarde os componentes de armadura. Medicus I no baú da torre. Para Amalgam, veja o acampamento abandonado a noroeste. No acampamento de bandidos do bosque, procure a Bruxa e Forbidden Sigils.",
+      "check": "O mapa da área foi revelado e você conferiu o baú.",
+      "x": 10010.422,
+      "y": 7883.374,
+      "phase": "night",
+      "region": "St. Tyna's Grove",
+      "optional": true,
+      "requires": [],
+      "source": "https://dawnwalkergameguide.wiki/map?marker=693da2f94d8bba28f58213a8a97208fc · https://www.powerpyx.com/the-blood-of-dawnwalker-walkthrough-all-quests/",
+      "places": [
+        "693da2f94d8bba28f58213a8a97208fc",
+        "a2b93fd6435217f9b05499a55e556a8e",
+        "f032cd5740a50dcc9c03aeb649da28fd"
+      ]
+    },
+    {
+      "id": "vale-05-10",
+      "title": "Siga os sinos no bosque",
+      "quest": "05.10 · Peregrinação · Fanáticos · A Pilgrimage for Power: Fanatics",
+      "instruction": "Siga os sinos e examine os corpos com Foco.",
+      "check": "A peregrinação dos fanáticos foi encerrada.",
+      "x": 9570.517,
+      "y": 7505.208,
+      "phase": "unknown",
+      "region": "St. Tyna's Grove",
+      "optional": true,
+      "requires": [],
+      "source": "https://dawnwalkergameguide.wiki/map?marker=quest-bb7ffc9e4cde26338bd8d1aa91a514b7 · https://www.powerpyx.com/the-blood-of-dawnwalker-walkthrough-all-quests/",
+      "segments": 2,
+      "places": [
+        "0ee94e3645197e6fa6bc97b59140647c",
+        "e0be706e49ca9cb5834725acf6e86f57"
+      ]
+    },
+    {
+      "id": "vale-05-11",
+      "title": "Investigue a carroça",
+      "quest": "05.11 · Sangue perdido · Lost Blood",
+      "instruction": "Examine a carroça. Procure o comerciante no sudeste de Svartrau de dia. Retorne a ele após 16 segmentos.",
+      "check": "Você retornou ao comerciante após o intervalo de um dia.",
+      "x": 9296.364,
+      "y": 7934.469,
+      "phase": "unknown",
+      "region": "St. Tyna's Grove",
+      "optional": true,
+      "requires": [],
+      "source": "https://dawnwalkergameguide.wiki/map?marker=quest-d709d9cb4e8b8772ecf364b39b9c283f · https://www.powerpyx.com/the-blood-of-dawnwalker-walkthrough-all-quests/",
+      "segments": 3,
+      "places": [
+        "15c25204419a4f3410bc4eba81b82cfe",
+        "97804a164fd4e8a863b96988cd3b5669",
+        "86f75724419b562ff861dab9227f1094"
+      ]
+    },
+    {
+      "id": "vale-05-12",
+      "title": "Volte à hospedaria da encruzilhada",
+      "quest": "05.12 · Onde vivem velhos demônios · Where Old Devils Lie",
+      "instruction": "Após 16 segmentos desde a leitura, volte a Anca na Crossroads Inn e siga a pesquisa.",
+      "check": "Anca concluiu a pesquisa e abriu a próxima etapa.",
+      "x": 10237.774,
+      "y": 8793.532,
+      "phase": "both",
+      "region": "St. Tyna's Grove",
+      "optional": true,
+      "requires": [
+        "vale-05-08"
+      ],
+      "source": "https://dawnwalkergameguide.wiki/map?marker=fd3f086d47a155e71c88e0b60bd8eca5 · https://www.powerpyx.com/the-blood-of-dawnwalker-walkthrough-all-quests/",
+      "segments": 4,
+      "places": [
+        "fd3f086d47a155e71c88e0b60bd8eca5",
+        "2d621ebd4b71f0b9a86a9293bf96921d",
+        "f6432e0b4412eb30b566828acd091677",
+        "ec96d7154bf475bdf5b30084bafa79b2"
+      ]
+    },
+    {
+      "id": "vale-05-13",
+      "title": "Complete as provas das ruínas",
+      "quest": "05.13 · Mais forte que Aquiles · Stronger Than Achilles",
+      "instruction": "Comece cedo. Confira a sala de preparação e a câmara lateral antes de prosseguir. Complete as provas e use a habilidade indicada nas runas. Salve antes da fonte. Para priorizar a habilidade, escolha beber.",
+      "check": "As provas terminaram e a decisão da fonte foi registrada.",
+      "x": 11462.782,
+      "y": 7742.378,
+      "phase": "day",
+      "region": "Vale Sangora",
+      "optional": true,
+      "requires": [
+        "vale-05-12"
+      ],
+      "source": "https://dawnwalkergameguide.wiki/map?marker=objective-c32ceb7e4e62c8093f553983e88938eb · https://www.powerpyx.com/the-blood-of-dawnwalker-walkthrough-all-quests/",
+      "segments": 6,
+      "missable": {
+        "id": "aviso-vale-05-13",
+        "title": "Escolha na fonte",
+        "detail": "Salve antes da interação e confira a sala lateral.",
+        "spoiler": "Beber libera Font of Life. Destruir pode render Ancient Greaves."
+      },
+      "places": [
+        "3106ea674886986624485083edb34e79",
+        "7b00a46f428391ef3d799c8dbb5cfdea"
+      ]
+    },
+    {
+      "id": "vale-05-14",
+      "title": "Leve os componentes ao ferreiro",
+      "quest": "05.14 · Uma defesa contra a escuridão · A Bulwark Against Darkness",
+      "instruction": "Após receber a carta de infâmia 4, leve a lista e os componentes ao ferreiro uriashi. Confira as quatro peças aprimoradas da armadura do Árbitro. O custo de cinco segmentos cobre a tarefa. Registre à parte o tempo para obter os materiais.",
+      "check": "Você recebeu as peças da armadura do Árbitro.",
+      "x": 5820.97,
+      "y": 3738.423,
+      "phase": "both",
+      "region": "Briar Sloughs",
+      "optional": true,
+      "requires": [],
+      "source": "https://dawnwalkergameguide.wiki/map?marker=objective-93deee624637256699f279adc71bdafb · https://www.powerpyx.com/the-blood-of-dawnwalker-walkthrough-all-quests/ · https://www.powerpyx.com/blood-of-dawnwalker-a-bulwark-against-darkness-walkthrough/",
+      "places": [
+        "e0c304004b5679928e533999cd369be2",
+        "67cf24c64b1054bd693016ad15c68bad"
+      ],
+      "segments": 5
+    },
+    {
+      "id": "vale-06-01",
+      "title": "Investigue o beco nordeste",
+      "quest": "06.01 · Um amigo desses · A Friend Like This",
+      "instruction": "Use Foco no beco da muralha nordeste de Svartrau. Siga os indícios pelos telhados até o quarto. Primeiro interrogue Nish. Espere obter a pista da aldeia e poupe-o.",
+      "check": "A próxima missão de Lacra apareceu no diário.",
+      "x": 7297.635,
+      "y": 8232.503,
+      "phase": "both",
+      "region": "Svartrau City",
+      "optional": true,
+      "requires": [],
+      "source": "https://dawnwalkergameguide.wiki/map?marker=objective-73d864d64323d8a65ef436822984be4a · https://www.powerpyx.com/the-blood-of-dawnwalker-walkthrough-all-quests/",
+      "segments": 3,
+      "missable": {
+        "id": "aviso-vale-06-01",
+        "title": "Conversa com Nish",
+        "detail": "Interrogue primeiro e evite hostilidade na aldeia.",
+        "spoiler": "Isso preserva os pedidos da anciã e de Osha."
+      },
+      "places": [
+        "eb159db2430b4d945079a9a16ca94a67-93ce1ea466",
+        "81e246b84b2386f3b2e13499230a97e3",
+        "ecdefae0442b87b27e35f7b42779c07a",
+        "6d5d7d674a3f1fc19652f5991ff6f227",
+        "2317dc824d964544624917bfa4749a1f",
+        "cf395ae343784eb933a1c393426393ee",
+        "f7765f904e20387afbb2e39120aa3b6e-2315f8e1ad"
+      ]
+    },
+    {
+      "id": "vale-06-02",
+      "title": "Encontre Lacra em Crown Rock",
+      "quest": "06.02 · Canção da montanha · Song of the Mountain",
+      "instruction": "Procure Lacra perto de Crown Rock à noite. Entre pacificamente na aldeia e acompanhe a anciã.",
+      "check": "A anciã aceita conversar na aldeia.",
+      "x": 3285.891,
+      "y": 8455.497,
+      "phase": "night",
+      "region": "Rockfalls",
+      "optional": true,
+      "requires": [
+        "vale-06-01"
+      ],
+      "source": "https://dawnwalkergameguide.wiki/map?marker=objective-0225c72249c5ad7958f67199b3aea771 · https://www.powerpyx.com/the-blood-of-dawnwalker-walkthrough-all-quests/",
+      "segments": 4,
+      "places": [
+        "1a71fff04c4f9086c06e34ac654bc429",
+        "963dbcf94b4c82b72de9d4b892422cbe",
+        "fbfe0a6b4464c9223813d589880857ad"
+      ]
+    },
+    {
+      "id": "vale-06-03",
+      "title": "Aceite o pedido da anciã",
+      "quest": "06.03 · O pedido de uma mãe · A Mother’s Plea",
+      "instruction": "Converse com a anciã e aceite procurar Osha. Priorize o relógio azul.",
+      "check": "A busca por Osha está ativa.",
+      "x": 2415.279,
+      "y": 7583.389,
+      "phase": "both",
+      "region": "Rockfalls",
+      "optional": true,
+      "requires": [
+        "vale-06-02"
+      ],
+      "source": "https://dawnwalkergameguide.wiki/map?marker=468de23c48ff597af3ff24ac66852476 · https://www.powerpyx.com/the-blood-of-dawnwalker-walkthrough-all-quests/",
+      "segments": 3,
+      "missable": {
+        "id": "aviso-vale-06-03",
+        "title": "Pedido urgente",
+        "detail": "Resolva o pedido sem intercalar atividades com ampulheta.",
+        "spoiler": "A entrada hostil impede esta sequência."
+      },
+      "places": [
+        "468de23c48ff597af3ff24ac66852476",
+        "fa1d8bbd44706650bcae429d321f1ce3",
+        "eed25f7d4d1edae15bfb7eb0e02cad4b-aac56d1927",
+        "eed25f7d4d1edae15bfb7eb0e02cad4b-efe9bf4d51",
+        "aecda3834ecf826e1527b2aa6aebeea2-f2d5e8197f",
+        "3361059c4746de4430d4b2b7537bf3d9-27e211bd30"
+      ]
+    },
+    {
+      "id": "vale-06-04",
+      "title": "Inspecione o obelisco",
+      "quest": "06.04 · O obelisco · A Mother's Plea",
+      "instruction": "Inspecione o obelisco e siga as pistas do diário até os arredores de Svartrau.",
+      "check": "As pistas apontam para os arredores de Svartrau.",
+      "x": 2847.836,
+      "y": 7577.317,
+      "phase": "both",
+      "region": "Rockfalls",
+      "optional": true,
+      "requires": [
+        "vale-06-03"
+      ],
+      "source": "https://dawnwalkergameguide.wiki/map?marker=objective-fe3d490a4eaf3deeb49d0b9dabf4dd84 · https://www.powerpyx.com/the-blood-of-dawnwalker-walkthrough-all-quests/"
+    },
+    {
+      "id": "vale-06-05",
+      "title": "Escolha a lembrança de Andrei",
+      "quest": "06.05 · O coração quer o que quer · The Heart Wants What It Wants",
+      "instruction": "Quando Osha perguntar pela lembrança, escolha o anel. Recupere a lembrança de Andrei e resolva o pedido de Osha. Volte imediatamente à anciã.",
+      "check": "O pedido de Osha terminou e você voltou à anciã.",
+      "x": 6857.812,
+      "y": 8153.206,
+      "phase": "unknown",
+      "region": "Svartrau City",
+      "optional": true,
+      "requires": [
+        "vale-06-04"
+      ],
+      "source": "https://dawnwalkergameguide.wiki/map?marker=quest-dee09ee446d3ba2117055bb175fdc1fc · https://www.powerpyx.com/the-blood-of-dawnwalker-walkthrough-all-quests/",
+      "segments": 4,
+      "missable": {
+        "id": "aviso-vale-06-05",
+        "title": "A lembrança",
+        "detail": "Quando perguntarem pela lembrança, escolha o anel.",
+        "spoiler": "A escolha permite seguir a opção de feitiço."
+      },
+      "places": [
+        "ec87a6db4d61e0337773aba88637790f-2dd0738879",
+        "448679264004f6fb3742d7a9ce348c71",
+        "b2acfff843571ba730ce4f95cd9c2ccc-bcbe72bce9",
+        "c981a14c44484049804f7c8524c3a672-bcbe72bce9",
+        "0b4349d14643f9a5b2a4109223818fc4-f5c72514bf",
+        "865c2dce4c0993177c3a00a4f2eac4ef-f02ccab4c7"
+      ]
+    },
+    {
+      "id": "vale-06-06",
+      "title": "Entre nas cavernas com Lacra",
+      "quest": "06.06 · À procura da colmeia · Hive and Seek",
+      "instruction": "Após a entrega, fale com Lacra em Uriash e siga às cavernas. Marque a hora de conclusão de Hive and Seek. Antes de sair, procure Isbrand’s Plate no baú da sala de Isbrand. Confira também o baú do ninho para Isbrand’s Greaves.",
+      "check": "A missão terminou e o baú junto a Isbrand foi aberto.",
+      "x": 2465.467,
+      "y": 7585.114,
+      "phase": "both",
+      "region": "Rockfalls",
+      "optional": true,
+      "requires": [
+        "vale-06-02"
+      ],
+      "source": "https://dawnwalkergameguide.wiki/map?marker=83757af449d848b76ef018819b190a96 · https://www.powerpyx.com/the-blood-of-dawnwalker-walkthrough-all-quests/",
+      "segments": 4,
+      "missable": {
+        "id": "aviso-vale-06-06",
+        "title": "Baú junto a Isbrand",
+        "detail": "Abra o baú antes da conversa seguinte.",
+        "spoiler": "Ele contém Isbrand’s Plate."
+      },
+      "places": [
+        "83757af449d848b76ef018819b190a96"
+      ]
+    },
+    {
+      "id": "vale-06-07",
+      "title": "Sincronize a torre de Rockfalls",
+      "quest": "06.07 · Torre de Rockfalls · Rockfalls Tower",
+      "instruction": "Ative a torre e procure os mapas Pond Islet e Split Rock nos acampamentos próximos. Manual Aether Flow no baú da torre.",
+      "check": "A torre revelou os arredores.",
+      "x": 5393.155,
+      "y": 10058.134,
+      "phase": "night",
+      "region": "The Silts",
+      "optional": true,
+      "requires": [],
+      "source": "https://dawnwalkergameguide.wiki/map?marker=e205cad14dc4c444601da990e8eed09e · https://www.powerpyx.com/the-blood-of-dawnwalker-walkthrough-all-quests/",
+      "places": [
+        "e205cad14dc4c444601da990e8eed09e",
+        "34abab9e4d653172f4ec97964e25fa2f",
+        "b8bf8e194be3f92333c84c872bf9e60e"
+      ]
+    },
+    {
+      "id": "vale-06-08",
+      "title": "Leia a nota do estudioso",
+      "quest": "06.08 · A sepultura das terras altas · The Highland Grave",
+      "instruction": "Leia a nota do estudioso. Procure o deslizamento e inspecione a porta reforçada. Confira Ring of Quick Strikes e Blasphemous Echo.",
+      "check": "A sepultura foi investigada e a recompensa recolhida.",
+      "x": 2880.919,
+      "y": 8614.768,
+      "phase": "unknown",
+      "region": "Rockfalls",
+      "optional": true,
+      "requires": [],
+      "source": "https://dawnwalkergameguide.wiki/map?marker=quest-5d99ee8d43481288c8d7cb90060140d5 · https://www.powerpyx.com/the-blood-of-dawnwalker-walkthrough-all-quests/",
+      "segments": 1,
+      "places": [
+        "96c8a2614bc3c35f1204f1a84c425831",
+        "9261cf534f1b3df178282a9d0db59251",
+        "8fe18c3c4cd9b01ad040d18c954df297",
+        "3e05b8c64c793499022e569068f2a292",
+        "32468a10424a8974b7270ba50c721355",
+        "d512030340c23e7ec604d4a4b970b0d8-a4f046022a",
+        "617662b24a5629eb4c8abc9ce75a4320",
+        "55f3efe540543aec537bfcaa62a4a06f"
+      ]
+    },
+    {
+      "id": "vale-06-09",
+      "title": "Recolha o segundo fragmento",
+      "quest": "06.09 · Forjar de novo · Tomada hostil · Forge It Anew: Hostile Takeover",
+      "instruction": "Recolha o segundo componente de São Mihai.",
+      "check": "Hostile Takeover saiu das pendências da forja.",
+      "x": 3825.4,
+      "y": 7370.892,
+      "phase": "unknown",
+      "region": "Rockfalls",
+      "optional": true,
+      "requires": [],
+      "source": "https://dawnwalkergameguide.wiki/map?marker=quest-ea3965a74459da04826024a65832ace1 · https://www.powerpyx.com/the-blood-of-dawnwalker-walkthrough-all-quests/"
+    },
+    {
+      "id": "vale-06-10",
+      "title": "Suba à torre de Boar’s Back",
+      "quest": "06.10 · Torre de Boar’s Back · Boar's Back Tower",
+      "instruction": "Sincronize e procure o santuário de Parlita. Manual Medicus I na torre e Ring of Focus no baú a sudeste de Parlita.",
+      "check": "Os pontos da região estão visíveis.",
+      "x": 5272.284,
+      "y": 7882.189,
+      "phase": "night",
+      "region": "Rockfalls",
+      "optional": true,
+      "requires": [],
+      "source": "https://dawnwalkergameguide.wiki/map?marker=2516815646d7888246fc818a0a4dc8bb · https://www.powerpyx.com/the-blood-of-dawnwalker-walkthrough-all-quests/",
+      "places": [
+        "2516815646d7888246fc818a0a4dc8bb",
+        "2d7930e1473b32086e4df584ec35748b",
+        "a37b133941eb91fcdc4bb0b598420ad4",
+        "40c24f5f48f997544d789dbe5ada0399"
+      ]
+    },
+    {
+      "id": "vale-06-11",
+      "title": "Siga os rastros na montanha",
+      "quest": "06.11 · A fera de Balaur · The Beast of Balaur",
+      "instruction": "A oeste de Parlita, siga os rastros pela montanha. Salve antes da caverna.",
+      "check": "O encontro da caverna e a investigação em Parlita terminaram.",
+      "x": 4186.075,
+      "y": 5997.125,
+      "phase": "both",
+      "region": "Boar's Back",
+      "optional": true,
+      "requires": [],
+      "source": "https://dawnwalkergameguide.wiki/map?marker=objective-02240da04c99109179e23e8408c03230 · https://www.powerpyx.com/the-blood-of-dawnwalker-walkthrough-all-quests/",
+      "segments": 3,
+      "places": [
+        "026b88454cc1a02cfe236b85250c2e78"
+      ]
+    },
+    {
+      "id": "vale-06-12",
+      "title": "Localize a origem do grito",
+      "quest": "06.12 · Peregrinação · Criatura sombria · A Pilgrimage for Power: Dark-Thing",
+      "instruction": "Siga os sinos de vento e procure o grito. O atlas situa o início em Boar’s Back.",
+      "check": "A peregrinação da criatura foi encerrada.",
+      "x": 3175.949,
+      "y": 6598.833,
+      "phase": "unknown",
+      "region": "Boar's Back",
+      "optional": true,
+      "requires": [],
+      "source": "https://dawnwalkergameguide.wiki/map?marker=quest-cb90f3a74ee33d530c440e8ed71ca1de · https://www.powerpyx.com/the-blood-of-dawnwalker-walkthrough-all-quests/",
+      "segments": 2
+    },
+    {
+      "id": "vale-06-13",
+      "title": "Encontre Lacra no forte à noite",
+      "quest": "06.13 · Nossas raízes podres · Our Rotten Roots",
+      "instruction": "Após 16 segmentos desde Hive and Seek, encontre Lacra à noite no forte. Se ainda for cedo, antecipe atividades da Corte do capítulo 7.",
+      "check": "Our Rotten Roots terminou e o horário foi anotado.",
+      "x": 3183.887,
+      "y": 7442.634,
+      "phase": "night",
+      "region": "Rockfalls",
+      "optional": true,
+      "requires": [
+        "vale-06-06"
+      ],
+      "source": "https://dawnwalkergameguide.wiki/map?marker=objective-5aead01c4e4ae61cfa4e4a8f136d236e · https://www.powerpyx.com/the-blood-of-dawnwalker-walkthrough-all-quests/",
+      "segments": 4,
+      "places": [
+        "b5b1bf4544fc54509d2d308692e95df4"
+      ]
+    },
+    {
+      "id": "vale-07-01",
+      "title": "Ajude Vasil em Parlita",
+      "quest": "07.01 · Rosto conhecido · Bakir's Pillories: Familiar Face",
+      "instruction": "Procure o pelourinho na estrada ao sul de Parlita e ajude Vasil.",
+      "check": "O pelourinho foi aberto.",
+      "x": 5574.259,
+      "y": 6445.904,
+      "phase": "unknown",
+      "region": "Boar's Back",
+      "optional": true,
+      "requires": [],
+      "source": "https://dawnwalkergameguide.wiki/map?marker=quest-59fbc9fb47775ef961ed5f9086f84134 · https://www.powerpyx.com/the-blood-of-dawnwalker-walkthrough-all-quests/",
+      "segments": 3,
+      "requirements": [
+        "Nível 20 recomendado antes do confronto regional."
+      ],
+      "places": [
+        "37cf166148bff96557c83892ac3c49be-5fc37044e8",
+        "f74157e8473bc77ba725a4ae10e4c76f",
+        "433a52a1477d43165d26c4b44e53bcb6",
+        "7268f4d746a0caff961879afb1923af3",
+        "90f8d14b4f23dc9985de68ab1d3f1452-0cf1a1ab34",
+        "b2ba7f5845bc6a519435a0a67980b6d7",
+        "bdaba366449663ef5c6f4f9528f668c4"
+      ]
+    },
+    {
+      "id": "vale-07-02",
+      "title": "Examine o quintal da cabana",
+      "quest": "07.02 · Silêncio até o fim · Bakir's Headhunters: Silent to the Grave",
+      "instruction": "Confira o quintal da cabana na mata e use a interação opcional com o corpo.",
+      "check": "A Corte registrou Silent to the Grave.",
+      "x": 5452.102,
+      "y": 6642.292,
+      "phase": "unknown",
+      "region": "Boar's Back",
+      "optional": true,
+      "requires": [],
+      "source": "https://dawnwalkergameguide.wiki/map?marker=quest-a46e3d8841a57fe69310c9ae4ff696f4 · https://www.powerpyx.com/the-blood-of-dawnwalker-walkthrough-all-quests/",
+      "segments": 3,
+      "places": [
+        "235f4ab9493b610b1b1732aaf0548868",
+        "2c1e809e419d4c5f71eb26b7cb6b1bf7",
+        "49bb8764482f9db4675e4b9f00e1642c"
+      ]
+    },
+    {
+      "id": "vale-07-03",
+      "title": "Investigue a destilaria do celeiro",
+      "quest": "07.03 · Fins e meios · Bakir's Distilleries: Ends and Means",
+      "instruction": "Passe pelo pátio e investigue a destilaria no celeiro.",
+      "check": "A Corte registrou Ends and Means.",
+      "x": 5276.162,
+      "y": 6273.305,
+      "phase": "unknown",
+      "region": "Boar's Back",
+      "optional": true,
+      "requires": [],
+      "source": "https://dawnwalkergameguide.wiki/map?marker=quest-f62e99c44e7351fcc175c187ffa387f7 · https://www.powerpyx.com/the-blood-of-dawnwalker-walkthrough-all-quests/",
+      "segments": 3,
+      "places": [
+        "86d86e604abb903e5f94cebc7ba859ce"
+      ]
+    },
+    {
+      "id": "vale-07-04",
+      "title": "Entre na destilaria da caverna",
+      "quest": "07.04 · Ramificação · Bakir's Distilleries: Offshoot",
+      "instruction": "Siga da floresta até a destilaria na caverna.",
+      "check": "A Corte registrou Offshoot.",
+      "x": 5169.76,
+      "y": 8583.075,
+      "phase": "unknown",
+      "region": "Rockfalls",
+      "optional": true,
+      "requires": [],
+      "source": "https://dawnwalkergameguide.wiki/map?marker=quest-07a68d5b49a2a47ee2625bab04c1f2f7 · https://www.powerpyx.com/the-blood-of-dawnwalker-walkthrough-all-quests/",
+      "segments": 3,
+      "places": [
+        "fd2c112d47a10a4d4fce6f8a9fa923b8",
+        "62b06820453795b08c81b487c08e3c82",
+        "d2fbd8384fd51db4fac14cbb30dddfb8",
+        "27bb59bc4af1283963d984a3bcb946ee",
+        "595783b34a0ba8a12235daa47940e492",
+        "8020bc5f4cfbc0c629d58297679bca06",
+        "2116ff2a4e3a2d2c538964a0a564847f",
+        "fba57c424cd2be97454a628aba10f362"
+      ]
+    },
+    {
+      "id": "vale-07-05",
+      "title": "Procure a carga na estrada",
+      "quest": "07.05 · Carga curiosa · Bakir's Transports: Curious Shipment",
+      "instruction": "Procure o transporte móvel na estrada.",
+      "check": "A Corte registrou Curious Shipment.",
+      "x": 4064.145,
+      "y": 8035.032,
+      "phase": "unknown",
+      "region": "Rockfalls",
+      "optional": true,
+      "requires": [],
+      "source": "https://dawnwalkergameguide.wiki/map?marker=quest-9855635a43e3c7f74d287298b3882de0 · https://www.powerpyx.com/the-blood-of-dawnwalker-walkthrough-all-quests/",
+      "segments": 3,
+      "places": [
+        "1bc0d05d42ad38a95a8affa6e3684737",
+        "56388ee0493065f1594e07ac6c1973bc",
+        "11e9c8df4e0f55f3b7bfad8a2f1bbacf",
+        "87c1c0274cd85163213c3f874332c54c"
+      ]
+    },
+    {
+      "id": "vale-07-06",
+      "title": "Volte a Westridge no início da noite",
+      "quest": "07.06 · A noite dos horrores · The Night of Horrors",
+      "instruction": "Após 16 segmentos desde Our Rotten Roots, volte à torre de Westridge e fale com Lacra. Salve antes. Adie Midnight Reckoning. Reserve seis a sete segmentos conforme a escolha.",
+      "check": "A tarefa de Lacra acabou e você adiou a partida final.",
+      "x": 3269.93,
+      "y": 7419.27,
+      "phase": "night",
+      "region": "Rockfalls",
+      "optional": true,
+      "requires": [
+        "vale-06-13"
+      ],
+      "source": "https://dawnwalkergameguide.wiki/map?marker=e17f13be4a472c7ae281d8b8ec2cdfd6 · https://www.powerpyx.com/the-blood-of-dawnwalker-walkthrough-all-quests/",
+      "requirements": [
+        "Reserve 6 ou 7 segmentos. Confira a fome antes da conversa."
+      ],
+      "missable": {
+        "id": "aviso-vale-07-06",
+        "title": "Expedição noturna",
+        "detail": "Deixe passar 16 segmentos em outras tarefas. Chegue no início da noite.",
+        "spoiler": "A conversa com Lacra exige tempo suficiente para a expedição."
+      },
+      "places": [
+        "e17f13be4a472c7ae281d8b8ec2cdfd6"
+      ]
+    },
+    {
+      "id": "vale-07-07",
+      "title": "Procure o grupo diante da casa",
+      "quest": "07.07 · Questão de honra · Bakir's Headhunters: Matter of Honour",
+      "instruction": "Procure o grupo em frente à casa e conclua a atividade.",
+      "check": "A Corte registrou Matter of Honour.",
+      "x": 7431.28,
+      "y": 6798.753,
+      "phase": "unknown",
+      "region": "Svartrau City",
+      "optional": true,
+      "requires": [],
+      "source": "https://dawnwalkergameguide.wiki/map?marker=quest-a23618ee4e0d93dbd79221b46ee1c77a · https://www.powerpyx.com/the-blood-of-dawnwalker-walkthrough-all-quests/",
+      "segments": 3,
+      "places": [
+        "cf645b8b4321c68b9dd03db21873c850",
+        "3637420a481ec0cadbde9dbe9f5332ee"
+      ]
+    },
+    {
+      "id": "vale-07-08",
+      "title": "Ajude o prisioneiro do quintal",
+      "quest": "07.08 · Por amor · Bakir's Pillories: Out of Love",
+      "instruction": "Procure o prisioneiro no quintal da cidade.",
+      "check": "O pelourinho foi aberto.",
+      "x": 6914.629,
+      "y": 8258.191,
+      "phase": "unknown",
+      "region": "Svartrau City",
+      "optional": true,
+      "requires": [],
+      "source": "https://dawnwalkergameguide.wiki/map?marker=quest-3087bf9b4c35f14bd0fedda760f26c51 · https://www.powerpyx.com/the-blood-of-dawnwalker-walkthrough-all-quests/",
+      "segments": 3
+    },
+    {
+      "id": "vale-07-09",
+      "title": "Confira a destilaria do pátio",
+      "quest": "07.09 · Coação · Bakir's Distilleries: Coercion and Duress",
+      "instruction": "Confira o pátio e interaja com a destilaria.",
+      "check": "A Corte registrou Coercion and Duress.",
+      "x": 6772.537,
+      "y": 8572.727,
+      "phase": "unknown",
+      "region": "Svartrau City",
+      "optional": true,
+      "requires": [],
+      "source": "https://dawnwalkergameguide.wiki/map?marker=quest-ca8d028a4833d087a92fc89ef56062e8 · https://www.powerpyx.com/the-blood-of-dawnwalker-walkthrough-all-quests/",
+      "segments": 3,
+      "places": [
+        "a3f9379f43726e9c9ef81092d972fad0-3b662be3f5",
+        "d7aac1dd44308c6ca5149e94635f02e1"
+      ]
+    },
+    {
+      "id": "vale-07-10",
+      "title": "Localize os caçadores",
+      "quest": "07.10 · Fora do esconderijo · Bakir's Headhunters: Smoke Them Out",
+      "instruction": "Conclua a atividade dos caçadores e verifique a Corte.",
+      "check": "A Corte registrou Smoke Them Out.",
+      "x": 4085.996,
+      "y": 10433.315,
+      "phase": "unknown",
+      "region": "The Silts",
+      "optional": true,
+      "requires": [],
+      "source": "https://dawnwalkergameguide.wiki/map?marker=quest-1d979ec742808489e9e1daa255f8569f · https://www.powerpyx.com/the-blood-of-dawnwalker-walkthrough-all-quests/",
+      "segments": 3,
+      "places": [
+        "d10e9626499093c6f6cd0193789a9012",
+        "4bdb8c9c4bf141a0271ef5bfb23b9133",
+        "94df36804caea2a01e31749ca4b1db2e",
+        "61c2bb2a40ff4ce85b853e81584d6b32",
+        "959886ff40775853cb120ca1552ce997",
+        "2449b9564f84d95340360b8632304389"
+      ]
+    },
+    {
+      "id": "vale-07-11",
+      "title": "Siga a pista dos soldados",
+      "quest": "07.11 · Ouro de tolo · Bakir's Transports: Fools's Gold",
+      "instruction": "Deixe os soldados irem para receber o mapa Ill-Gotten Gains. Siga a nova pista.",
+      "check": "Você recebeu o mapa e verificou o tesouro de Ill-Gotten Gains.",
+      "x": 4838.603,
+      "y": 10330.692,
+      "phase": "unknown",
+      "region": "The Silts",
+      "optional": true,
+      "requires": [],
+      "source": "https://dawnwalkergameguide.wiki/map?marker=quest-e70a0d3249c34ce1ff28299530bdafff · https://www.powerpyx.com/the-blood-of-dawnwalker-walkthrough-all-quests/",
+      "segments": 3,
+      "places": [
+        "d8202f39408f954720a73fa898339727",
+        "f8a17cf840de02054c270590bcac2cd0",
+        "37a3247845167ab78b0475940037f659",
+        "88a5a80847436474a41d91aeed647111",
+        "c8f3f05548a2f6437873548c5f32d2ed",
+        "620d74394743b8becac1489090fa4cbe",
+        "3be32fa94b66549190a1978e80bd08c5"
+      ]
+    },
+    {
+      "id": "vale-07-12",
+      "title": "Procure o professor a noroeste",
+      "quest": "07.12 · Velho conhecido · Bakir's Pillories: Old Hand",
+      "instruction": "Proteja o prisioneiro. Procure o acampamento a noroeste, peça uma aula e conclua Catalin’s Tutor para liberar o professor.",
+      "check": "O professor está disponível após a aula.",
+      "x": 5969.882,
+      "y": 10021.377,
+      "phase": "unknown",
+      "region": "The Silts",
+      "optional": true,
+      "requires": [],
+      "source": "https://dawnwalkergameguide.wiki/map?marker=quest-6211a05547ac0abd58363bbc73620adc · https://www.powerpyx.com/the-blood-of-dawnwalker-walkthrough-all-quests/",
+      "segments": 3,
+      "places": [
+        "e825dec14a16ab861a6a8eb3a1bd0e3d-2065b80ff7",
+        "bf7eafab4704807173d6e097c8f30593",
+        "ac66ad2d49fd517fb33cfd8432685a8e"
+      ]
+    },
+    {
+      "id": "vale-07-13",
+      "title": "Inscreva-se na competição",
+      "quest": "07.13 · O jogo lunar · The Lunar Game",
+      "instruction": "Com ira máxima, procure Farkas fora da mansão. Inicie a competição à tarde, após cinco segmentos diurnos. Aceite ajudá-lo.",
+      "check": "Farkas pediu ajuda com o anel.",
+      "x": 6124.311,
+      "y": 10111.809,
+      "phase": "day",
+      "region": "The Silts",
+      "optional": false,
+      "requires": [],
+      "source": "https://dawnwalkergameguide.wiki/map?marker=quest-e9d7fad140420c9503180fa8436d44d6 · https://www.powerpyx.com/the-blood-of-dawnwalker-walkthrough-all-quests/",
+      "segments": 6,
+      "places": [
+        "7fbf3c8f482451d3be28e4b008a372e7",
+        "520e4ad747d22e746e3bfba18aea68f6",
+        "169aa55b4cbd1840dfd46c92f44fb9a4",
+        "79670a1e463a907f5ce14b99a74487d0",
+        "05e093d74bdbac8c4d558484a4ca8458"
+      ]
+    },
+    {
+      "id": "vale-07-14",
+      "title": "Procure o anel roxo",
+      "quest": "07.14 · O anel · The Ring",
+      "instruction": "Procure o anel de pedra roxa. Salve antes de decidir o que mostrar a Farkas.",
+      "check": "O destino do anel foi escolhido.",
+      "x": 5914.722,
+      "y": 9899.348,
+      "phase": "both",
+      "region": "The Silts",
+      "optional": true,
+      "requires": [
+        "vale-07-13"
+      ],
+      "source": "https://dawnwalkergameguide.wiki/map?marker=objective-fa4ed54742f6672e38ad2ab5e469954e · https://www.powerpyx.com/the-blood-of-dawnwalker-walkthrough-all-quests/",
+      "requirements": [
+        "O custo varia entre 1 e 3 segmentos."
+      ],
+      "missable": {
+        "id": "aviso-vale-07-14",
+        "title": "Decisão sobre o anel",
+        "detail": "Salve antes de fazer a entrega.",
+        "spoiler": "Cumprir o pedido de Farkas pode mudar o destino de Dusan."
+      },
+      "places": [
+        "5ea380c245012b8afe869b9eaa6f730e",
+        "80e9e31c4587d59efe0ed2af97ab059d"
+      ]
+    },
+    {
+      "id": "vale-07-14b",
+      "title": "Conclua a disputa da mansão",
+      "quest": "07.14b · The Lunar Game",
+      "instruction": "Retome o objetivo de Bakir. Antes de sair, confira Vrakhiric Bracers na sala do tesouro.",
+      "check": "A Corte mostra a conclusão de Bakir.",
+      "x": 6124.311,
+      "y": 10111.809,
+      "phase": "both",
+      "region": "The Silts",
+      "optional": false,
+      "requires": [
+        "vale-07-13"
+      ],
+      "source": "https://dawnwalkergameguide.wiki/map?marker=quest-e9d7fad140420c9503180fa8436d44d6 · https://www.powerpyx.com/the-blood-of-dawnwalker-walkthrough-all-quests/",
+      "segments": 0
+    },
+    {
+      "id": "vale-08-01",
+      "title": "Encontre Crake junto à igreja",
+      "quest": "08.01 · O que caça à noite · What Hunts the Night",
+      "instruction": "Apresente-se a Crake após Where Loyalty Lies. Encontre o grupo à noite diante da igreja de St. Teotim.",
+      "check": "A investigação noturna terminou.",
+      "x": 6523.434,
+      "y": 8181.429,
+      "phase": "night",
+      "region": "Svartrau City",
+      "optional": true,
+      "requires": [
+        "vale-05-04"
+      ],
+      "source": "https://dawnwalkergameguide.wiki/map?marker=objective-5c9fc83e40b95074854a86b072523025 · https://www.powerpyx.com/the-blood-of-dawnwalker-walkthrough-all-quests/",
+      "segments": 8,
+      "places": [
+        "044558544a44fd5f352c03adaf74b736",
+        "2cfd5bb241cb1a059f521096a651ba7d-d406d1cd7a",
+        "e460cde44c3eb41c955a8494178ca1e1",
+        "5c947acf49af6d73e1fd4e8d28e93a5c",
+        "a096d94c4c4cdc982e3cda882560385a"
+      ]
+    },
+    {
+      "id": "vale-08-02",
+      "title": "Examine o piso junto à chaminé",
+      "quest": "08.02 · O que move os mortos · What Moves the Dead",
+      "instruction": "Siga Crake e Mevasser. Examine a gravura e, ao chegar à casa, o piso perto da chaminé. Reserve de quatro a seis segmentos e registre o custo real.",
+      "check": "What Moves the Dead terminou e você voltou ao esconderijo.",
+      "x": 6803.032,
+      "y": 8096.46,
+      "phase": "both",
+      "region": "Svartrau City",
+      "optional": true,
+      "requires": [
+        "vale-08-01"
+      ],
+      "source": "https://dawnwalkergameguide.wiki/map?marker=objective-8193d1dd43cc376b3d6d75b28fca2731 · https://www.powerpyx.com/the-blood-of-dawnwalker-walkthrough-all-quests/",
+      "requirements": [
+        "Confira se a ampulheta indica 4, 5 ou 6 segmentos."
+      ],
+      "places": [
+        "eb49d36442418705768ca3bf8c7e76d1-ef4f570f8f"
+      ]
+    },
+    {
+      "id": "vale-08-03",
+      "title": "Procure a cabana de Ascar",
+      "quest": "08.03 · Sombras distantes · Distant Shadows",
+      "instruction": "Após What Moves the Dead, peça a tarefa a Crake no esconderijo. Vá a Tantari de dia e procure a cabana de Ascar. Acompanhe o retorno.",
+      "check": "Você voltou acompanhado e falou com Drogos.",
+      "x": 8901.23,
+      "y": 9656.688,
+      "phase": "day",
+      "region": "Tantari Woods",
+      "optional": true,
+      "requires": [
+        "vale-08-02"
+      ],
+      "source": "https://dawnwalkergameguide.wiki/map?marker=objective-0859addd4a97b51f2b4f119193904074 · https://www.powerpyx.com/the-blood-of-dawnwalker-walkthrough-all-quests/",
+      "segments": 3,
+      "requirements": [
+        "Quando Drogos falar, escolha ir conversar com Marat."
+      ],
+      "missable": {
+        "id": "aviso-vale-08-03",
+        "title": "Prazo de Marat",
+        "detail": "Quando Drogos pedir ajuda, aceite ir conversar imediatamente.",
+        "spoiler": "Você terá 16 segmentos para resolver A Closer Look."
+      },
+      "places": [
+        "3a1717a54b0a507cdd4c97b22886b08e-60d344fa18",
+        "dec2399441e5f73ba1d14689dce2d060-04cf302820",
+        "92db60d34b7a6df72a4a9dab7f35c4c8",
+        "d771128545c7bd6c316470b718e02ce9",
+        "8fce95fe4215befd279f958dc1d923c6",
+        "936a055c4d7c0454241976aca1db6763-19d6ab1789",
+        "fe04d6d849ae67d6d6e176bf818a6832"
+      ]
+    },
+    {
+      "id": "vale-08-04",
+      "title": "Localize Marat imediatamente",
+      "quest": "08.04 · Um olhar mais atento · A Closer Look",
+      "instruction": "Fale com Drogos e procure Marat imediatamente. Prazo de 16 segmentos.",
+      "check": "A conversa ocorreu dentro do prazo de 16 segmentos.",
+      "x": 6762.607,
+      "y": 8852.484,
+      "phase": "both",
+      "region": "Svartrau City",
+      "optional": true,
+      "requires": [
+        "vale-08-03"
+      ],
+      "source": "https://dawnwalkergameguide.wiki/map?marker=objective-bf587cab4117789317248bb70ca7655e · https://www.powerpyx.com/the-blood-of-dawnwalker-walkthrough-all-quests/",
+      "segments": 1,
+      "places": [
+        "0b96ec1045fce42b5fba0aa34454cea8",
+        "201e8c62402dd9a4f81adfabba6a21c9",
+        "df956ed24c6f099582494b870e3bb8be",
+        "8cfe42354bafe503798f6c868c42ede3"
+      ]
+    },
+    {
+      "id": "vale-08-05",
+      "title": "Entre na torre de Aurelius",
+      "quest": "08.05 · Quem puxa os fios · Who Pulls the Strings",
+      "instruction": "Entre na torre de Aurelius e conclua a investigação. Preserve Crake. Rise at Dawn exige pelo menos 32 segmentos de espera. Adie o compromisso final.",
+      "check": "A missão terminou e o novo prazo foi anotado.",
+      "x": 4851.699,
+      "y": 11039.373,
+      "phase": "both",
+      "region": "The Silts",
+      "optional": true,
+      "requires": [
+        "vale-08-02"
+      ],
+      "source": "https://dawnwalkergameguide.wiki/map?marker=objective-897cf26f4ef59e00788562a7a318963d · https://www.powerpyx.com/the-blood-of-dawnwalker-walkthrough-all-quests/",
+      "segments": 7,
+      "missable": {
+        "id": "aviso-vale-08-05",
+        "title": "Pendências no esconderijo",
+        "detail": "Conclua os pedidos de Vladimir e Drogos antes da conversa final.",
+        "spoiler": "Rise at Dawn pode encerrar Old Friends, New Friends."
+      },
+      "places": [
+        "4f782ae4410c29079823f68110008c1e",
+        "e005e66a4ff62bb4a22268921d0f8269"
+      ]
+    },
+    {
+      "id": "vale-08-06",
+      "title": "Suba pelo interior da torre",
+      "quest": "08.06 · Lar, doce lar · Home Sweet Home",
+      "instruction": "Entre pelo térreo da Silts Tower e suba por dentro. Salve antes de confirmar a porta do último andar.",
+      "check": "Você salvou e confirmou a porta superior.",
+      "x": 4853.94,
+      "y": 11058.52,
+      "phase": "both",
+      "region": "The Silts",
+      "optional": true,
+      "requires": [],
+      "source": "https://dawnwalkergameguide.wiki/map?marker=705eb6784365a2b9e36733a006ab996b · https://www.powerpyx.com/the-blood-of-dawnwalker-walkthrough-all-quests/",
+      "segments": 4,
+      "missable": {
+        "id": "aviso-vale-08-06",
+        "title": "Porta do último andar",
+        "detail": "Crie um save separado antes de confirmar os quatro segmentos.",
+        "spoiler": "A torre oferece uma saída antecipada. O poço permite continuar a campanha."
+      },
+      "places": [
+        "705eb6784365a2b9e36733a006ab996b"
+      ]
+    },
+    {
+      "id": "vale-08-06a",
+      "title": "Conclua a primeira sequência",
+      "quest": "08.06a · Home Sweet Home",
+      "instruction": "Fale com a família. Avance pelos dois grupos e pelo encontro final da sequência. Examine recipientes com Foco.",
+      "check": "Você voltou ao início da sequência.",
+      "x": 4088.72,
+      "y": 1928.488,
+      "phase": "both",
+      "region": "Vale Sangora",
+      "optional": true,
+      "requires": [
+        "vale-08-06"
+      ],
+      "source": "https://dawnwalkergameguide.wiki/map?marker=objective-fb65dd874a002f4dcf20e28434cd2dfd · https://www.powerpyx.com/the-blood-of-dawnwalker-walkthrough-all-quests/",
+      "segments": 0
+    },
+    {
+      "id": "vale-08-06b",
+      "title": "Examine o poço",
+      "quest": "08.06b · Home Sweet Home",
+      "instruction": "No segundo grupo da repetição, use Foco no poço. Siga a voz e atravesse a caverna.",
+      "check": "A igreja ficou acessível.",
+      "x": 4449.34,
+      "y": 1969.823,
+      "phase": "both",
+      "region": "Vale Sangora",
+      "optional": true,
+      "requires": [
+        "vale-08-06a"
+      ],
+      "source": "https://dawnwalkergameguide.wiki/map?marker=objective-f93b9e704354525ab3208a88844daad9 · https://www.powerpyx.com/the-blood-of-dawnwalker-walkthrough-all-quests/",
+      "segments": 0
+    },
+    {
+      "id": "vale-08-06c",
+      "title": "Reconstrua o sermão",
+      "quest": "08.06c · Home Sweet Home",
+      "instruction": "Interaja com Alin, Esme e Coen, nessa ordem. Passe pela porta liberada.",
+      "check": "A passagem foi aberta.",
+      "x": 4081.916,
+      "y": 2671.322,
+      "phase": "both",
+      "region": "Vale Sangora",
+      "optional": true,
+      "requires": [
+        "vale-08-06b"
+      ],
+      "source": "https://dawnwalkergameguide.wiki/map?marker=objective-f0fd524c4d27091de3bdcb9c6938b10a · https://www.powerpyx.com/the-blood-of-dawnwalker-walkthrough-all-quests/",
+      "segments": 0
+    },
+    {
+      "id": "vale-08-06d",
+      "title": "Retorne ao estudo da torre",
+      "quest": "08.06d · Silts Tower",
+      "instruction": "Examine o toco vermelho e avance até o rio. De volta à torre, conclua o encontro e procure o anel do astrólogo.",
+      "check": "Astrologer’s Ring foi conferido no retorno.",
+      "x": 4853.94,
+      "y": 11058.52,
+      "phase": "night",
+      "region": "The Silts",
+      "optional": true,
+      "requires": [
+        "vale-08-06c"
+      ],
+      "source": "https://dawnwalkergameguide.wiki/map?marker=705eb6784365a2b9e36733a006ab996b · https://www.powerpyx.com/the-blood-of-dawnwalker-walkthrough-all-quests/",
+      "segments": 0
+    },
+    {
+      "id": "vale-08-07",
+      "title": "Investigue a casa de Oghasti",
+      "quest": "08.07 · A erva do ouriço · The Hedgehog Herb",
+      "instruction": "Use Foco na casa, examine a caixa e as sementes, investigue o corpo e plante a semente no vaso. Alimente a planta e anote a ampulheta. Volte após 16 segmentos. Aproveite o intervalo para outros pedidos.",
+      "check": "A semente foi plantada e alimentada. A colheita fica registrada separadamente.",
+      "x": 5325.861,
+      "y": 9607.762,
+      "phase": "unknown",
+      "region": "The Silts",
+      "optional": true,
+      "requires": [],
+      "source": "https://dawnwalkergameguide.wiki/map?marker=quest-d3d52ba541f7b25fe20a4da433a23f86 · https://www.powerpyx.com/the-blood-of-dawnwalker-walkthrough-all-quests/ · https://www.powerpyx.com/blood-of-dawnwalker-the-hedgehog-herb-walkthrough/",
+      "requirements": [
+        "Confira o custo de 2 ou 3 segmentos."
+      ],
+      "places": [
+        "f6630f73417a93d8988b239f57f99d9c",
+        "6ffe2a674d70d6ee2e66659a12b0d98a",
+        "07347d24498e1b15ab7a42ab349a6294",
+        "f3270019409f400fe7761987e019c44c",
+        "5ec3d72d413d3189eb59c7baf667b7e4",
+        "b6cdfa084ae8a1f20aa22ba5cb57a7ed",
+        "64bac53d493900a25b1e87bb356c91d6",
+        "6b61a88d4183390c0a67c29c5c53accf",
+        "b899d3a04cf4f616e0e3d6b910e32ba6"
+      ]
+    },
+    {
+      "id": "vale-08-08",
+      "title": "Complete o ritual do círculo",
+      "quest": "08.08 · O preço da magia · The Price of Magic",
+      "instruction": "Use Foco no círculo de pedras e complete o ritual defensivo.",
+      "check": "O amuleto foi criado e o bracelete está guardado.",
+      "x": 6308.103,
+      "y": 11062.727,
+      "phase": "both",
+      "region": "The Silts",
+      "optional": true,
+      "requires": [],
+      "source": "https://dawnwalkergameguide.wiki/map?marker=objective-8b21877a4cf153627144538b14701a59 · https://www.powerpyx.com/the-blood-of-dawnwalker-walkthrough-all-quests/",
+      "segments": 3,
+      "requirements": [
+        "Mantenha o bracelete sem equipar até visitar a livraria de Henrik."
+      ],
+      "missable": {
+        "id": "aviso-vale-08-08",
+        "title": "Bracelete misterioso",
+        "detail": "Guarde o bracelete sem equipar até visitar a livraria de Henrik.",
+        "spoiler": "Equipá-lo cedo pode mudar a interação da livraria."
+      },
+      "places": [
+        "a8cd12754ee9fbf20da8daaee00310dd",
+        "671923844ad221209521329cd3b89ef4",
+        "0922310141f7542a6b1bfea5a0d78499",
+        "244d251c41a35ae010c4b59f3641949b",
+        "6e16da184a1b201788f4d4bb1cba73ca"
+      ]
+    },
+    {
+      "id": "vale-09-01",
+      "title": "Confira a caixa no quintal",
+      "quest": "09.01 · Gosto de poder · Xanthe's Recruiters: Taste of Power",
+      "instruction": "No quintal da cidade, fale com a guarda e examine a caixa dourada.",
+      "check": "A Corte registrou Taste of Power.",
+      "x": 7039.025,
+      "y": 8278.012,
+      "phase": "unknown",
+      "region": "Svartrau City",
+      "optional": true,
+      "requires": [],
+      "source": "https://dawnwalkergameguide.wiki/map?marker=quest-5b38f3a24aaa605a609e3fb78c2d1302 · https://www.powerpyx.com/the-blood-of-dawnwalker-walkthrough-all-quests/",
+      "segments": 3,
+      "requirements": [
+        "Nível 25 recomendado antes de Howling Keep."
+      ],
+      "missable": {
+        "id": "aviso-vale-09-01",
+        "title": "Relicário da guarda",
+        "detail": "Confira a opção de coletar o sangue antes de destruir o recipiente.",
+        "spoiler": "O sangue pode liberar uma habilidade exclusiva."
+      }
+    },
+    {
+      "id": "vale-09-02",
+      "title": "Visite o segundo recrutador",
+      "quest": "09.02 · Um pouco mais · Xanthe's Recruiters: Just a Bit More",
+      "instruction": "Fale com a guarda e confira a caixa ao terminar.",
+      "check": "A Corte registrou Just a Bit More.",
+      "x": 6928.928,
+      "y": 9814.967,
+      "phase": "unknown",
+      "region": "The Silts",
+      "optional": true,
+      "requires": [],
+      "source": "https://dawnwalkergameguide.wiki/map?marker=quest-ea94196f4256bb5d274555916b992cda · https://www.powerpyx.com/the-blood-of-dawnwalker-walkthrough-all-quests/",
+      "segments": 3,
+      "missable": {
+        "id": "aviso-vale-09-02",
+        "title": "Segundo relicário",
+        "detail": "Salve antes de escolher o destino do conteúdo.",
+        "spoiler": "Destruir o recipiente impede a coleta."
+      },
+      "places": [
+        "578e59a04ea9051399c469b86ca5ce19",
+        "d5005922415292a6c78ff88a888488cf-ceeae08539",
+        "2accf0af4488e50c59d7f68a0fa753c3"
+      ]
+    },
+    {
+      "id": "vale-09-03",
+      "title": "Recolha as anotações da escavação",
+      "quest": "09.03 · Segredos revelados · Xanthe's Excavations: Unsealed Secrets",
+      "instruction": "Use Foco e recolha as anotações amarelas da escavação.",
+      "check": "O diário confirmou a leitura das pistas.",
+      "x": 7729.435,
+      "y": 11576.385,
+      "phase": "unknown",
+      "region": "The Silts",
+      "optional": true,
+      "requires": [],
+      "source": "https://dawnwalkergameguide.wiki/map?marker=quest-49857ab34e39b9e17c905486459e9951 · https://www.powerpyx.com/the-blood-of-dawnwalker-walkthrough-all-quests/",
+      "segments": 3,
+      "places": [
+        "03e30a78470270edc0bce08d6a4ea478",
+        "a23ab30d4f835220110c14ab83f9f6d8",
+        "24f81c4d47c1ed420750d6ad025090b1",
+        "463faf524c36509357f5c98be285edda",
+        "f55ad83f4cb439e0cb395090ba51acea"
+      ]
+    },
+    {
+      "id": "vale-09-04",
+      "title": "Procure o texto na sala final",
+      "quest": "09.04 · Presença malévola · Xanthe's Excavations: Malevolent Presence",
+      "instruction": "Siga pelas ruínas e procure o texto na sala do fantasma. Confira Mindbrace Amulet após a escavação.",
+      "check": "A escavação acabou e o amuleto foi conferido.",
+      "x": 8209.669,
+      "y": 11046.522,
+      "phase": "unknown",
+      "region": "The Silts",
+      "optional": true,
+      "requires": [],
+      "source": "https://dawnwalkergameguide.wiki/map?marker=quest-526a2c034f23a8b9578b26bab1900119 · https://www.powerpyx.com/the-blood-of-dawnwalker-walkthrough-all-quests/",
+      "segments": 3,
+      "places": [
+        "77bdf02b4ca5eedfffe0a7a3fceb77d6",
+        "f484f1304b50d7050d3220af03e76c74",
+        "32beef3f4ff3a885e3f6a09be1487068"
+      ]
+    },
+    {
+      "id": "vale-09-05",
+      "title": "Inspecione o acampamento",
+      "quest": "09.05 · Brecha · Xanthe's Blood Guards: Loophole",
+      "instruction": "Confira o acampamento e o registro da Corte.",
+      "check": "A Corte registrou Loophole.",
+      "x": 7314.939,
+      "y": 10256.747,
+      "phase": "unknown",
+      "region": "The Silts",
+      "optional": true,
+      "requires": [],
+      "source": "https://dawnwalkergameguide.wiki/map?marker=quest-0eeae5fa42d4d42a043cbfbcb7ce9ea3 · https://www.powerpyx.com/the-blood-of-dawnwalker-walkthrough-all-quests/",
+      "segments": 3,
+      "places": [
+        "a5a03db645b500af5c5e7281967b87ee"
+      ]
+    },
+    {
+      "id": "vale-09-06",
+      "title": "Examine a carga da patrulha",
+      "quest": "09.06 · Glória passada · Xanthe's Transports: Past Glory",
+      "instruction": "Siga a estrada e examine a carga da patrulha. Confira Ring of the Night nas recompensas.",
+      "check": "O anel da noite foi conferido.",
+      "x": 7143.993,
+      "y": 10400.557,
+      "phase": "unknown",
+      "region": "The Silts",
+      "optional": true,
+      "requires": [],
+      "source": "https://dawnwalkergameguide.wiki/map?marker=quest-d0785652453fea7cf40d649bd3086685 · https://www.powerpyx.com/the-blood-of-dawnwalker-walkthrough-all-quests/",
+      "segments": 3,
+      "places": [
+        "a14cb5f141388941cb9b7dbbbb9a4616",
+        "a09fd72a41051deb0a932bb5fc198e82",
+        "b45b7dec44fde70b9234dab35cb16958",
+        "4e3a16614a5cd76d933d08a6b0e52e76"
+      ]
+    },
+    {
+      "id": "vale-09-07",
+      "title": "Sincronize a torre de Tantari",
+      "quest": "09.07 · Torre de Tantari · Tantari Tower",
+      "instruction": "Sincronize e marque o santuário próximo. Confira o mapa do tesouro de Tantari Woods. Manual Unholy Fervour no baú da torre e Knightly Ring na caça ao tesouro de Tantari Woods.",
+      "check": "O mapa da mata foi revelado.",
+      "x": 8030.495,
+      "y": 10342.792,
+      "phase": "night",
+      "region": "The Silts",
+      "optional": true,
+      "requires": [],
+      "source": "https://dawnwalkergameguide.wiki/map?marker=f8a85c9f4c12a223e3a986b8048fd85a · https://www.powerpyx.com/the-blood-of-dawnwalker-walkthrough-all-quests/",
+      "places": [
+        "f8a85c9f4c12a223e3a986b8048fd85a",
+        "2e085d8541d3404c67eb729e57039bdc",
+        "e5ad48eb46e847a5ccc98d869cffb063",
+        "f5ce58a44d95137bcff43a8775d09fc6",
+        "6ce4ecb34d8545d5c33daa805837f187"
+      ]
+    },
+    {
+      "id": "vale-09-08",
+      "title": "Siga as pistas do mensageiro",
+      "quest": "09.08 · Não mate o mensageiro · Don't Kill the Messenger",
+      "instruction": "Siga o rastro até o soldado e confira o diário após o encontro.",
+      "check": "O encontro terminou e o diário foi atualizado.",
+      "x": 9422.055,
+      "y": 10995.971,
+      "phase": "unknown",
+      "region": "Tantari Woods",
+      "optional": true,
+      "requires": [],
+      "source": "https://dawnwalkergameguide.wiki/map?marker=quest-5a4195544acd93f8ddc79896e58a4474 · https://www.powerpyx.com/the-blood-of-dawnwalker-walkthrough-all-quests/",
+      "segments": 2,
+      "places": [
+        "767b28b0457fe25d022835af1b69df2c",
+        "8321c82d48eac80f52452bac674e24d8",
+        "62d9b3814e7a496d06e9079b205fd7cf",
+        "f85750d2499241530b5379af8f42cd81",
+        "921e36194a7c05a8ff93a59eb30a29ac",
+        "85796c95409dd0eac4e8d6946ce6dd3b",
+        "a82eca524bcb99e32814c2ba06f1f913",
+        "94ec645a4f8ad86eccfa589785ac0637",
+        "765f97bd445c6af3f984a9a5047a4234",
+        "3b847580466ef6a08b0f7e86816f2644-87c96d5b08",
+        "1924f80d41cbdc344b4ed8bb011a2369"
+      ]
+    },
+    {
+      "id": "vale-09-09",
+      "title": "Reúna o terceiro fragmento",
+      "quest": "09.09 · Forjar de novo · Ordem executiva · Forge It Anew: Executive Order",
+      "instruction": "Recupere o componente da última pista. Confira se tem três fragmentos e a peça da catedral antes de visitar Nareh.",
+      "check": "Os três componentes e a peça da catedral estão disponíveis.",
+      "x": 10850.377,
+      "y": 9149.463,
+      "phase": "unknown",
+      "region": "Tantari Woods",
+      "optional": true,
+      "requires": [],
+      "source": "https://dawnwalkergameguide.wiki/map?marker=quest-89e320ab4d9e0d8a741ac6b8fa578f43 · https://www.powerpyx.com/the-blood-of-dawnwalker-walkthrough-all-quests/",
+      "requirements": [
+        "Confira o total nas confirmações da forja. Evite cobrar duas vezes os mesmos segmentos.",
+        "A coleta e a ação da Corte podem compartilhar o mesmo custo. Confira a ampulheta antes de registrar novamente em 09.11."
+      ],
+      "places": [
+        "f115e29e4e3685eddd623a8d900d409c"
+      ]
+    },
+    {
+      "id": "vale-09-09a",
+      "title": "Entregue as peças a Nareh",
+      "quest": "09.09a · Forge It Anew",
+      "instruction": "Vá ao eremitério com a peça quebrada e os três fragmentos. Leia o nome da relíquia antes de confirmar.",
+      "check": "Nareh recebeu as peças e indicou a prova.",
+      "x": 5820.97,
+      "y": 3738.423,
+      "phase": "both",
+      "region": "Briar Sloughs",
+      "optional": true,
+      "requires": [
+        "vale-04-04",
+        "vale-06-09",
+        "vale-09-09",
+        "vale-05-03c"
+      ],
+      "source": "https://dawnwalkergameguide.wiki/map?marker=objective-155c1e6b44c44b2a2ed3c294ba24a0af · https://www.powerpyx.com/the-blood-of-dawnwalker-walkthrough-all-quests/",
+      "missable": {
+        "id": "aviso-vale-09-09a",
+        "title": "Entrega permanente",
+        "detail": "Confira a relíquia escolhida e prefira a tíbia se estiver disponível.",
+        "spoiler": "A peça entregue é consumida."
+      }
+    },
+    {
+      "id": "vale-09-09b",
+      "title": "Conclua a prova da forja",
+      "quest": "09.09b · Forge It Anew",
+      "instruction": "Suba atrás do eremitério, libere a passagem pelas vinhas e ative o orbe vermelho nas ruínas. Confira a recompensa de São Mihai.",
+      "check": "A recompensa de Forge It Anew apareceu no inventário.",
+      "x": 5181.981,
+      "y": 3069.09,
+      "phase": "both",
+      "region": "Vale Sangora",
+      "optional": true,
+      "requires": [
+        "vale-09-09a"
+      ],
+      "source": "https://dawnwalkergameguide.wiki/map?marker=objective-2b7a365147cdb5e9b4ce44ad00cd019c · https://www.powerpyx.com/the-blood-of-dawnwalker-walkthrough-all-quests/ · https://www.powerpyx.com/blood-of-dawnwalker-forge-it-anew-walkthrough/",
+      "segments": 3
+    },
+    {
+      "id": "vale-09-10",
+      "title": "Abra a caixa dourada",
+      "quest": "09.10 · Volte para casa · Xanthe's Recruiters: Come Home",
+      "instruction": "Fale com a guarda e examine a caixa dourada. Salve antes de escolher o conteúdo.",
+      "check": "A Corte registrou Come Home.",
+      "x": 8702.364,
+      "y": 9795.903,
+      "phase": "unknown",
+      "region": "Tantari Woods",
+      "optional": true,
+      "requires": [],
+      "source": "https://dawnwalkergameguide.wiki/map?marker=quest-686a34124b4ae24433b0bdb18952759f · https://www.powerpyx.com/the-blood-of-dawnwalker-walkthrough-all-quests/",
+      "segments": 3,
+      "places": [
+        "ce886a324383c3bd4681e8b85171a562",
+        "b66927244a2bba786b8ca99acee4809b"
+      ]
+    },
+    {
+      "id": "vale-09-11",
+      "title": "Solte o prisioneiro da árvore",
+      "quest": "09.11 · Sede insaciável · Xanthe's Blood Guards: Unquenchable Thirst",
+      "instruction": "Verifique o prisioneiro preso à árvore antes de sair do acampamento.",
+      "check": "O prisioneiro está livre.",
+      "x": 8843.808,
+      "y": 10343.423,
+      "phase": "unknown",
+      "region": "Tantari Woods",
+      "optional": true,
+      "requires": [],
+      "source": "https://dawnwalkergameguide.wiki/map?marker=quest-3cb2e2e84e5370c49a3bdcbacf2f48b1 · https://www.powerpyx.com/the-blood-of-dawnwalker-walkthrough-all-quests/",
+      "segments": 3,
+      "places": [
+        "23a9c2084ee319f40773e7aa9cc3ea4b"
+      ]
+    },
+    {
+      "id": "vale-09-12",
+      "title": "Vasculhe o acampamento",
+      "quest": "09.12 · Ensinar pela dor · Xanthe's Blood Guards: Teach with Pain",
+      "instruction": "Conclua o acampamento e recolha o saque.",
+      "check": "A Corte registrou Teach with Pain.",
+      "x": 10401.077,
+      "y": 10072.74,
+      "phase": "unknown",
+      "region": "Tantari Woods",
+      "optional": true,
+      "requires": [],
+      "source": "https://dawnwalkergameguide.wiki/map?marker=quest-4dc9b59f4cb63cba98809a9cbbd4db03 · https://www.powerpyx.com/the-blood-of-dawnwalker-walkthrough-all-quests/",
+      "segments": 3
+    },
+    {
+      "id": "vale-09-13",
+      "title": "Abra o baú das ruínas",
+      "quest": "09.13 · Adaga ensanguentada · Xanthe's Excavations: Bloodied Dagger",
+      "instruction": "Após o chefe das ruínas, use Foco à esquerda e pegue o item ritual. Interaja com o corpo diante do baú para obter as botas lendárias. Confira Ancient Footwear no baú.",
+      "check": "As botas antigas estão no inventário.",
+      "x": 10035.219,
+      "y": 9711.606,
+      "phase": "unknown",
+      "region": "Tantari Woods",
+      "optional": true,
+      "requires": [],
+      "source": "https://dawnwalkergameguide.wiki/map?marker=quest-82e81dfe4d53fad9e9776d82d7b39873 · https://www.powerpyx.com/the-blood-of-dawnwalker-walkthrough-all-quests/",
+      "segments": 3,
+      "places": [
+        "4e9a2d4e4140264a2493ef98b4b0fd5a",
+        "3001087c49f91351d7ee1386f53d982e",
+        "96a031ee44021f97104de9aedbc0160a",
+        "91cb096e4a7d2f12783c4792f0f4fed1"
+      ]
+    },
+    {
+      "id": "vale-09-14",
+      "title": "Procure a escolta móvel",
+      "quest": "09.14 · A escolhida · Xanthe's Transports: Chosen One",
+      "instruction": "Procure o transporte móvel ao longo da estrada.",
+      "check": "A Corte registrou Chosen One.",
+      "x": 9688.343,
+      "y": 9653.74,
+      "phase": "unknown",
+      "region": "Tantari Woods",
+      "optional": true,
+      "requires": [],
+      "source": "https://dawnwalkergameguide.wiki/map?marker=quest-6183ecb4401b7d7b61d2aca3eb59bc03 · https://www.powerpyx.com/the-blood-of-dawnwalker-walkthrough-all-quests/",
+      "segments": 3,
+      "places": [
+        "0b47b45a4d154ffec51dda81d0cc9c04",
+        "8885cf7b4156251085bd4fa0431e42e9",
+        "ea224b084742c73791e707879503c50b"
+      ]
+    },
+    {
+      "id": "vale-09-15",
+      "title": "Localize a patrulha na estrada",
+      "quest": "09.15 · Bela donzela · Xanthe's Transports: Fair Maiden",
+      "instruction": "Percorra a estrada marcada e confira os prisioneiros.",
+      "check": "A Corte registrou Fair Maiden.",
+      "x": 9673.007,
+      "y": 10563.993,
+      "phase": "unknown",
+      "region": "Tantari Woods",
+      "optional": true,
+      "requires": [],
+      "source": "https://dawnwalkergameguide.wiki/map?marker=quest-e25981eb444049347e951fade563e0ed · https://www.powerpyx.com/the-blood-of-dawnwalker-walkthrough-all-quests/",
+      "segments": 3,
+      "places": [
+        "588df28d49ee1380fe092f986171e9b6",
+        "f11bf3184f74e8ab75521dad958f9f99",
+        "2882301443106c12473e8d85894c3cdf",
+        "02907d654f3d2345e4c912b25258bbd0"
+      ]
+    },
+    {
+      "id": "vale-09-16",
+      "title": "Confira a carga do último transporte",
+      "quest": "09.16 · Dois cães · Xanthe's Transports: When Two Dogs...",
+      "instruction": "Verifique a carga da patrulha e o nível de ira. Confira Ancient Hero’s Vambraces.",
+      "check": "A Corte registrou When Two Dogs e você verificou a ira de Xanthe.",
+      "x": 9025.772,
+      "y": 10049.593,
+      "phase": "unknown",
+      "region": "Tantari Woods",
+      "optional": true,
+      "requires": [],
+      "source": "https://dawnwalkergameguide.wiki/map?marker=quest-1889511c4a638c25aa3361ac78da07ed · https://www.powerpyx.com/the-blood-of-dawnwalker-walkthrough-all-quests/",
+      "segments": 3,
+      "places": [
+        "e25b7fca4e7f60928416748e0d3ef062",
+        "c57fe72c47c21a89906bde9d4ac6ff8b",
+        "6954ef99486af8489af1ea911457edd5-80ff225724"
+      ]
+    },
+    {
+      "id": "vale-09-17",
+      "title": "Entre na mansão de Howling Keep",
+      "quest": "09.17 · O ciclo do amor · The Cycle of Love",
+      "instruction": "Com a ira de Xanthe no máximo, salve e acompanhe o objetivo até a mansão de Howling Keep. Procure The Relic of St. Dasius nos cômodos da mansão antes de sair.",
+      "check": "Você concluiu o confronto de Xanthe e conferiu a relíquia.",
+      "x": 8796.688,
+      "y": 10235.378,
+      "phase": "unknown",
+      "region": "Tantari Woods",
+      "optional": false,
+      "requires": [],
+      "source": "https://dawnwalkergameguide.wiki/map?marker=quest-f85ae05242227b554ecc48814914b86e · https://www.powerpyx.com/the-blood-of-dawnwalker-walkthrough-all-quests/",
+      "segments": 4,
+      "missable": {
+        "id": "aviso-vale-09-17",
+        "title": "Último confronto regional",
+        "detail": "Confira as tarefas da Corte e as compras antes de entrar.",
+        "spoiler": "Com infâmia alta, o acesso a serviços da cidade muda."
+      },
+      "places": [
+        "c92389104d200a5b8a6322ae712af748"
+      ]
+    },
+    {
+      "id": "vale-10-01",
+      "title": "Compareça à negociação",
+      "quest": "10.01 · Um pacto com o diabo · A Deal with the Devil",
+      "instruction": "Após os três confrontos e infâmia máxima, confira a mensagem do dia seguinte. Salve antes de confirmar a negociação em Shrike’s Crag.",
+      "check": "O diário liberou o sinal noturno.",
+      "x": 5190.375,
+      "y": 7853.986,
+      "phase": "both",
+      "region": "Rockfalls",
+      "optional": false,
+      "requires": [
+        "vale-04-14",
+        "vale-07-14b",
+        "vale-09-17"
+      ],
+      "source": "https://dawnwalkergameguide.wiki/map?marker=2d7930e1473b32086e4df584ec35748b · https://www.powerpyx.com/the-blood-of-dawnwalker-walkthrough-all-quests/",
+      "segments": 4,
+      "requirements": [
+        "Priorize o final pelo acordo. Mantenha um save de mundo aberto. Reserve três dias para a conclusão."
+      ],
+      "missable": {
+        "id": "aviso-vale-10-01",
+        "title": "Save de mundo aberto",
+        "detail": "Conclua os pedidos restantes e mantenha um save separado antes de confirmar a partida.",
+        "spoiler": "Os caminhos finais de Lacra, Crake e da incursão solitária são alternativas à rota escolhida."
+      }
+    },
+    {
+      "id": "vale-10-02",
+      "title": "Acenda o sinal à noite",
+      "quest": "10.02 · Sinal noturno · A Deal with the Devil",
+      "instruction": "Suba à torre à noite e use o braseiro. Para o acordo, peça a volta da família, diga que a oferta parece razoável e confirme que aceita. Evite as opções com espada. Retorne à entrada, consulte o diário e siga a indicação do esconderijo. Mantenha o save de mundo aberto.",
+      "check": "A campanha chegou aos créditos.",
+      "x": 5276.076,
+      "y": 7923.215,
+      "phase": "night",
+      "region": "Rockfalls",
+      "optional": false,
+      "requires": [
+        "vale-10-01"
+      ],
+      "source": "https://dawnwalkergameguide.wiki/map?marker=objective-72a12b75469777a9a611da8086e4c965 · https://www.powerpyx.com/the-blood-of-dawnwalker-walkthrough-all-quests/",
+      "segments": 0
+    }
+  ]
+}

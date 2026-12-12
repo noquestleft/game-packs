@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>GTA 6 · Mapa base (reuso)</title>
+<link rel="stylesheet" href="leaflet.css">
+<style>
+  html,body{margin:0;height:100%;font:14px/1.4 system-ui,sans-serif;background:#0d0912;color:#eee}
+  #map{position:absolute;inset:0;background:#0d0912}
+  .painel{position:absolute;top:12px;left:56px;z-index:1000;background:#171020ee;border:1px solid #3a2b4c;border-radius:10px;padding:10px 12px;max-width:290px;max-height:80vh;overflow:auto}
+  .painel h1{font-size:14px;margin:0 0 8px}
+  .painel label{display:flex;gap:6px;align-items:center;font-size:12px;padding:2px 0;cursor:pointer}
+  .dica{font-size:11px;color:#a496b8;margin:8px 0 0}
+  .sw{position:absolute;bottom:20px;left:56px;z-index:1000;display:flex;gap:6px}
+  .sw button{background:#171020ee;color:#eee;border:1px solid #3a2b4c;border-radius:8px;padding:6px 10px;font-size:12px;cursor:pointer}
+  .sw button.on{border-color:#ff3d7f;color:#ff9cc0}
+  .pop{min-width:180px}
+  .pop b{display:block;margin-bottom:4px}
+  .pop small{color:#8f7fa6;text-transform:uppercase;font-size:10px;letter-spacing:.06em}
+  .mis{filter:drop-shadow(0 0 4px #ff3d7f)}
+  .add{position:absolute;top:12px;right:12px;z-index:1000;background:#ff3d7f;color:#190a12;border:0;
+       border-radius:9px;padding:9px 12px;font-weight:600;font-size:12px;cursor:pointer}
+  .add.on{background:#fff}
+  #coord{position:absolute;bottom:20px;right:12px;z-index:1000;font:11px ui-monospace,monospace;
+       color:#a496b8;background:#171020cc;padding:4px 8px;border-radius:6px}
+</style>
+</head>
+<body>
+<div id="map"></div>
+
+<div class="painel">
+  <h1>Pontos do mapa</h1>
+  <div id="filtros"></div>
+  <p class="dica">Marque/desmarque categorias. Missões próprias vêm de <code>missoes.json</code>.</p>
+</div>
+
+<div class="sw" id="sw"></div>
+<button id="addBtn" class="add">＋ missão (clique no mapa)</button>
+
+<script src="leaflet.js"></script><script src="map-icons.js"></script><script>
+// ---------------------------------------------------------------
+// 1. Sistema de coordenadas do mapa (igual ao original do gatormap)
+// ---------------------------------------------------------------
+const crs = L.extend({}, L.CRS.Simple, {
+  transformation: new L.Transformation(1 / 32, 512, -1 / 32, 512)
+});
+
+const map = L.map('map', {
+  crs, minZoom: -1, maxZoom: 7, zoomSnap: .25, zoomDelta: .5,
+  maxBounds: [[-12000, -13500], [13000, 7000]], maxBoundsViscosity: .6
+});
+map.setView([-2600, -2000], 2);
+window.__map = map; // atalho para debug / integração
+map.attributionControl.addAttribution('Mapa: Open GTA 6 Map (CC BY 4.0) + Rockstar/GTADB · dados: Gator Map');
+
+// ---------------------------------------------------------------
+// 2. Camadas de imagem (pirâmide local de tiles)
+// ---------------------------------------------------------------
+function piramide(dir, ext, attr) {
+  return L.layerGroup([
+    L.tileLayer(`tiles/${dir}/{z}/{x}_{y}.${ext}`, {
+      tileSize: 1024, minNativeZoom: 0, maxNativeZoom: 2,
+      minZoom: -1, maxZoom: 2.49, noWrap: true, keepBuffer: 2, attribution: attr
+    }),
+    L.tileLayer(`tiles/${dir}5/{z}/{x}_{y}.${ext}`, {
+      tileSize: 2048, minNativeZoom: 3, maxNativeZoom: 5,
+      minZoom: 2.5, maxZoom: 7, noWrap: true, keepBuffer: 1, attribution: attr
+    })
+  ]);
+}
+
+const oficial = L.tileLayer('tiles/oficial/{z}/{z},{y},{x}.jpg', {
+  tileSize: 256, minNativeZoom: 0, maxNativeZoom: 6,
+  minZoom: -1, maxZoom: 7, noWrap: true, errorTileUrl:
+    'data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7'
+});
+
+const bases = {
+  oficial: L.layerGroup([oficial]),
+  jogo:    piramide('j', 'webp', ''),
+  real:    piramide('r', 'webp', ''),
+  dia:     piramide('o', 'webp', ''),
+  noite:   piramide('n', 'webp', ''),
+  yanis:   piramide('t', 'jpg', '')
+};
+let baseAtual = bases.oficial.addTo(map);
+
+const sw = document.getElementById('sw');
+for (const [nome, camada] of Object.entries(bases)) {
+  const b = document.createElement('button');
+  b.textContent = nome;
+  b.className = camada === baseAtual ? 'on' : '';
+  b.onclick = () => {
+    map.removeLayer(baseAtual);
+    baseAtual = camada.addTo(map);
+    [...sw.children].forEach(c => c.classList.remove('on'));
+    b.classList.add('on');
+  };
+  sw.appendChild(b);
+}
+
+// ---------------------------------------------------------------
+// 3. Marcadores (dados do gatormap) + missões próprias
+// ---------------------------------------------------------------
+const ICONES = {
+  flamingo: '#ff6fae', card: '#ffd166', waink: '#7ae582', magazine: '#c77dff',
+  meditation: '#4cc9f0', underwater: '#2a9df4', kenton: '#f4a261', playlist: '#e76f51',
+  hoop: '#fb8500', bret: '#a3b18a', stunt: '#ef476f', race: '#06d6a0', drone: '#8ecae6',
+  range: '#adb5bd', arcade: '#8338ec', gang: '#e63946', bank: '#f77f00', smash: '#ffb703',
+  store: '#ff006e', fence: '#b5838d', lab: '#90be6d', easteregg: '#cdb4db', other: '#9d8189',
+  package: '#e9c46a', meteorite: '#6a4c93', treasure: '#d4a373', bottle: '#457b9d',
+  bookswap: '#b5179e', mural: '#f72585', streetart: '#7209b7', vehicle: '#4895ef',
+  carpart: '#6c757d', bridge: '#4361ee', knife: '#e85d04', basejump: '#00b4d8',
+  parachute: '#0077b6', fishing: '#0096c7', hunting: '#7f5539', event: '#ff3d7f',
+  safe: '#495057', towatm: '#868e96', payday: '#f08c00', weapon: '#dc2f02',
+  safehouse: '#5c940d', shop: '#0ca678', food: '#e8590c', hotel: '#6741d9',
+  transport: '#1971c2', civic: '#495057', leisure: '#c2255c', nature: '#2b8a3e',
+  building: '#343a40', lootbox: '#f59f00', watch: '#c0a080', scoop: '#74c0fc'
+};
+const NOMES = {};
+
+function ponto(it) {
+  const [id, k, nome, tipo, desc, x, y, img, zona] = it;
+  if (typeof x !== 'number') return;
+  return { id, k, nome, tipo, desc, x, y, img, zona };
+}
+
+const grupos = {};
+let dados = [];
+
+const SHOT_URL = 'https://fbritoferreira.github.io/gta6/screenshots/';
+
+function popupHTML(p) {
+  return `<div class="pop"><small>${NOMES[p.k] || p.k}</small><b>${p.nome}</b>
+    ${p.tipo ? `<div>${p.tipo}</div>` : ''}${p.desc ? `<div>${p.desc}</div>` : ''}
+    ${p.img ? `<img src="${SHOT_URL}${p.img}" style="max-width:100%;margin-top:6px" loading="lazy">` : ''}
+    <div style="color:#6d5f80;font-size:10px;margin-top:4px">${p.id} · ${p.zona || ''}</div></div>`;
+}
+
+const canvas = L.canvas({ padding: .5 });
+
+// Use one reusable image per category to keep the full atlas on a single canvas.
+const categoryImages = new Map();
+const AtlasPoint = L.CircleMarker.extend({
+  _updatePath() {
+    const image = categoryImages.get(this.options.kind);
+    if (!image || !image.naturalWidth || !this._renderer._drawing || this._empty()) return;
+    const ctx = this._renderer._ctx;
+    const r = this._radius;
+    ctx.drawImage(image, this._point.x-r, this._point.y-r, 2*r, 2*r);
+  }
+});
+for (const [kind,color] of Object.entries(pointColors)) {
+  const img = new Image();
+  categoryImages.set(kind,img);
+
+  const svg = '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32"><circle cx="16" cy="16" r="15" fill="#16262c" stroke="'+color+'" stroke-width="2"/><g transform="translate(5 5) scale(.92)" color="'+color+'">'+glyphs[kind]+'</g></svg>';
+  img.src='data:image/svg+xml,'+encodeURIComponent(svg);
+}
+function desenhar(p) {
+  if (!grupos[p.k]) {
+    grupos[p.k] = L.layerGroup().addTo(map);
+  }
+  new AtlasPoint([p.y, p.x], {kind:p.k,
+    renderer: canvas, radius: 9,
+    color: '#0b0710', weight: 1,
+    fillColor: ICONES[p.k] || '#9d8189', fillOpacity: .95
+  }).bindPopup(popupHTML(p)).addTo(grupos[p.k]);
+}
+
+fetch('data/ogm.json').then(r => r.json()).then(og => {
+  og.kinds.forEach(k => NOMES[k.k] = k.n);
+  dados = og.items.map(ponto).filter(Boolean);
+
+  // filtros
+  const box = document.getElementById('filtros');
+  og.kinds.forEach(k => {
+    const l = document.createElement('label');
+    l.innerHTML = `<input type="checkbox" checked> <span style="color:${pointColors[k.k]};width:17px;height:17px">${mapGlyph(k.k)}</span> ${k.n}`;
+    l.querySelector('input').onchange = e => {
+      if (e.target.checked) grupos[k.k]?.addTo(map);
+      else grupos[k.k] && map.removeLayer(grupos[k.k]);
+    };
+    box.appendChild(l);
+  });
+  Promise.all([...categoryImages.values()].map(img => img.decode())).then(() => dados.forEach(desenhar));
+});
+
+// missões próprias -------------------------------------------------
+function pinMissao(m) {
+  const mk = L.marker([m.y, m.x], {
+    icon: L.divIcon({ className: '', html: `<div style="width:26px;height:26px;border-radius:50%;
+      background:#ff3d7f;color:#190a12;font-weight:700;display:grid;place-items:center;
+      border:2px solid #190a12;box-shadow:0 0 10px #ff3d7f">${m.numero || '★'}</div>`,
+      iconSize: [26, 26], iconAnchor: [13, 13] })
+  });
+  mk.bindPopup(`<div class="pop"><small>Missão</small><b>${m.titulo}</b><div>${m.desc || ''}</div>
+    <div style="color:#6d5f80;font-size:10px;margin-top:4px">x ${m.x} · y ${m.y}</div></div>`);
+  return mk.addTo(map);
+}
+
+let minhas = [];
+fetch('missoes.json').then(r => r.json()).then(lista => {
+  minhas = lista;
+  lista.forEach(pinMissao);
+}).catch(() => {});
+
+// adicionar missão clicando no mapa
+let marcando = false, contador = 0;
+const addBtn = document.getElementById('addBtn');
+addBtn.onclick = () => {
+  marcando = !marcando;
+  addBtn.classList.toggle('on', marcando);
+  addBtn.textContent = marcando ? 'clique no mapa para marcar' : '＋ missão (clique no mapa)';
+};
+
+// coordenadas ao mover o mouse, missão ao clicar
+const coord = document.createElement('div');
+coord.id = 'coord';
+document.body.appendChild(coord);
+map.on('mousemove', e => { coord.textContent = `x ${Math.round(e.latlng.lng)} · y ${Math.round(e.latlng.lat)}`; });
+
+map.on('click', e => {
+  if (!marcando) return;
+  const x = Math.round(e.latlng.lng), y = Math.round(e.latlng.lat);
+  const titulo = prompt('Título da missão:', 'Nova missão');
+  if (!titulo) return;
+  const m = { numero: ++contador, titulo, desc: '', x, y };
+  minhas.push(m);
+  pinMissao(m).openPopup();
+  console.log(JSON.stringify(minhas, null, 2));
+});
+
+// etiquetas de bairros/lugares (opcional)
+let etiquetas = L.layerGroup();
+fetch('data/ogm.json').then(r => r.json()).then(og => {
+  (og.labels || []).forEach(([tipo, nome, x, y]) => {
+    const grande = tipo !== 'l';
+    L.marker([y, x], {
+      interactive: false, pane: 'shadowPane',
+      icon: L.divIcon({ className: '', html: `<div style="white-space:nowrap;font:${grande ? '600 13px' : '500 11px'} system-ui;
+        color:#fff;text-shadow:0 1px 3px #000,0 0 8px #000;opacity:.85">${nome}</div>`, iconSize: [0, 0] })
+    }).addTo(etiquetas);
+  });
+  etiquetas.addTo(map);
+});
+</script>
+</body>
+</html>

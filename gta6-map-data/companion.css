@@ -20,3 +20,12 @@ section a{color:#a6ded1}section{overflow-wrap:anywhere}#sync{display:block;paddi
 #secrets p{font-size:.96rem}
 #egg-search{padding:.6rem;font:inherit}
 .mystery-pin{display:grid;place-items:center;border-radius:50%;background:#c7b5ff;color:#201736;border:2px solid #241d32;font:bold 22px system-ui}
+#nearby{border-color:#baabff;background:#22293f;margin:.8rem 0;border-radius:0 10px 10px 0}
+#nearby small,#nearby b{display:block;color:#d0c7ff}
+#nearby b{margin-top:.3rem;font-size:1.07rem}
+#nearby p{margin:.45rem 0}
+#nearby button{margin:.2rem .32rem .2rem 0;font-size:.93rem}
+#nearby button:first-of-type{background:#c7b5ff;color:#201736;font-weight:bold}
+#nearby button:last-of-type{background:transparent;border-color:transparent;color:#cbd0dc}
+#nearby-options label{flex-wrap:wrap}
+#nearby-options select{min-width:0}

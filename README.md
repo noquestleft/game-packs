@@ -39,3 +39,11 @@ The walkthrough sources below contain spoilers. Coordinates come from the privat
 - [Lake Bonner](https://gtadojo.com/guides/how-to-find-killer-karen)
 - [Jose and the two bunkers](https://www.windowscentral.com/gaming/how-to-start-and-complete-the-gta-6-presidential-bunker-and-brainwashing-secret-mission-to-get-a-permanent-max-focus-boost)
 - [Project Rumba](https://www.gtafinder.com/gta-6/guides/presidential-bunker)
+
+### Nearby suggestions
+
+The campaign card recommends the next eligible step of a guided mystery or a standalone clue. A chapter is the earliest editorial review, not proof of an in-game unlock. The guide never reads the console. The first story card suppresses automatic detours. Pending deadlines take priority.
+
+The default origin is the current mission reference. Use the map center scan to explore off-route locations. This captures a point once, so moving the map to inspect a clue does not change the origin. Scan again after moving. Optional time, character and equipment filters reset on mission change or reload and never change progression.
+
+Distances are Euclidean in atlas coordinates. The editorial limits are 800 units for routes and 320 for standalone hints. In-progress routes can also appear as explicitly labeled resumptions away from the objective. The automatic shortlist uses 35 curated standalone hints. The full 244-point atlas remains opt-in. Run `node tests/check.mjs` to check prerequisites, exclusions, map references and progress gates.

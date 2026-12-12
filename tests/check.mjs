@@ -116,6 +116,38 @@ vm.runInContext(
   `
 assert.equal(new Set(detours.map(d=>d[0])).size,sidequests.length);
 assert.equal(goals.length,35);
+{
+ const around=(id,chapter,marks=[],conditions={})=>{
+   const p=points.get(id);
+   return nearbySecrets({mission:{chapter},center:[p[3],p[4]],routes:mysteryRoutes,points,
+     eggs:[],conditions,available:r=>!r.requires||marks.includes(r.requires),
+     seen:(r,i)=>marks.includes(r.id+'/'+i)});
+ };
+ const has=(items,id)=>items.some(p=>p.route.id===id);
+ assert.ok(!has(around('random-event-815',1),'lights'));
+ assert.equal(around('random-event-819',2)[0].pin,'random-event-819');
+ assert.ok(!has(around('random-event-815',2,[],{time:'day'}),'lights'));
+ assert.ok(!has(around('random-event-815',2,[],{light:true}),'lights'));
+ assert.ok(!has(around('easter-egg-073',2,[],{boat:true}),'beacon'));
+ assert.ok(!has(around('easter-egg-123',3,[],{tool:true}),'estate'));
+ assert.ok(!has(around('easter-egg-123',3,[],{time:'late'}),'estate'));
+ assert.ok(has(around('easter-egg-123',3,[],{time:'night'}),'estate'));
+ assert.ok(!has(around('hidden-package-112',3),'rumba'));
+ assert.ok(has(around('hidden-package-112',3,['side-president-russos-bunkers']),'rumba'));
+ assert.ok(!has(around('vice-city-portal-001',1,[],{lucia:true}),'signal'));
+ assert.ok(!has(around('vice-city-portal-002',1),'signal'));
+ assert.equal(around('vice-city-portal-002',1,['signal/0'])[0].step,1);
+ for(const [mark,shown] of [['later/',false],['unavailable/',false],['cutoff/',false],['',true]]){
+   state.cursor=missions.findIndex(m=>m.id==='2-8');
+   checked.clear();
+   if(mark)checked.add(mark+'side-ufo-abduction');
+   render();
+   const found=byId('nearby').children.some(n=>n.textContent?.includes('Luzes na estrada'));
+   assert.equal(found,shown,mark);
+ }
+ checked.clear();state.cursor=0;
+ console.log('Nearby routes, prerequisites, manual filters and deferred missions OK');
+}
 assert.equal(mysteryRoutes.length,6);
 assert.equal(Object.keys(eggIndex).length,244);
 for(const id of Object.keys(eggIndex))assert.equal(points.get(id)[1],"easteregg");

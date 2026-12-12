@@ -240,6 +240,32 @@ const mysteryRoutes = [
   },
 ];
 const eggHints = {
+  1: "Dê a volta na cabana e procure uma mensagem pintada na parede.",
+  16: "Examine o interior da garagem. Observe como o espaço foi preparado.",
+  18: "Confira a garagem da casa no pino e observe a decoração.",
+  20: "Olhe dentro do galpão próximo e preste atenção ao detalhe na cabeça do animal.",
+  30: "Observe o nome e o modelo do barco no pino.",
+  79: "Examine o grafite na parede e leia a mensagem inteira.",
+  84: "No teclado, alterne as faixas de demonstração até reconhecer a introdução.",
+  111: "Examine a estrutura do outdoor e a área ao redor com os binóculos.",
+  112: "Procure a identificação da emissora na fachada dos estúdios.",
+  120: "Confira os grafites nas paredes e nos banheiros.",
+  122: "Separe um dólar para a luneta. Examine a baía lentamente.",
+  132: "Observe as etiquetas e a fita na sala do trailer.",
+  142: "Confira a inscrição no painel da grade.",
+  153: "Procure a mensagem pintada sobre o oceano.",
+  163: "Olhe a cama no apartamento do primeiro andar.",
+  175: "Vá ao cômodo dos fundos da loja e examine o bloco dentro da caixa preta.",
+  195: "No térreo, pare perto da porta da sala 03 e escute a conversa.",
+  197: "Observe o nome da turnê no cartaz.",
+  202: "Vá ao quintal e procure o telefone no chão diante da piscina de água turva. Veja o vídeo.",
+  204: "Entre na Key Lento Surf and Souvenir e examine as miniaturas nos fundos.",
+  215: "Observe os moradores e o estado dos cômodos da casa.",
+  216: "Olhe de cima para a disposição das boias na piscina.",
+  219: "No quarto andar do conjunto, procure o pôster de videogame em um dos apartamentos.",
+  221: "Jogue na máquina de fliperama da loja e observe as paredes.",
+  226: "No terraço, procure uma gaiola junto aos recipientes de comida e água.",
+  231: "No ferro-velho, confira a parte de trás do carro rosa.",
   44: "Procure um bloco suspenso. Quebre-o e confira o que apareceu no guarda-roupa.",
   65: "Entre na garagem da casa, sente-se ao piano e toque até ouvir a segunda melodia.",
   72: "Nade para oeste do pino. Pare e aguarde. Ao ouvir um latido, ative a concentração.",
@@ -309,18 +335,184 @@ const hiddenGuide = (() => {
         checked.delete(prefix + r.side);
     }
     pins.clearLayers();
+    center = null;
+    choice = 0;
     record(key(r, i), flag);
   }
+  const nearby = byId("nearby");
+  let center = null,
+    choice = 0,
+    dismissed = false;
+  const hintIds = Object.keys(eggHints).map(
+    (n) => "easter-egg-" + n.padStart(3, "0"),
+  );
+  const conditions = ["lucia", "boat", "tool", "light"];
+  for (const field of [...conditions, "time"])
+    byId("nearby-" + field).onchange = () => scan(center);
+  function suggest() {
+    nearby.replaceChildren();
+    nearby.hidden = true;
+    if (dismissed) return;
+    const mission = missions[state.cursor];
+    // Avoid suggesting a diversion during the opening tutorial.
+    if (!center && mission?.id === "1-1") return;
+    const candidates = nearbySecrets({
+      mission,
+      conditions: {
+        time: byId("nearby-time").value,
+        ...Object.fromEntries(
+          conditions.map((k) => [k, byId("nearby-" + k).checked]),
+        ),
+      },
+      center,
+      routes: mysteryRoutes,
+      points,
+      seen: (r, i) => checked.has(key(r, i)),
+      available: (r) =>
+        !done(r) &&
+        (!r.requires || checked.has("cutoff/" + r.requires)) &&
+        (!r.side ||
+          (cutoffStatus(r.side) === "open" &&
+            !checked.has("later/" + r.side) &&
+            sidequests
+              .find((q) => q.id === r.side)
+              ?.requires.every((dep) => checked.has("cutoff/" + dep)))),
+      eggs: hintIds.filter((id) => !checked.has(id)),
+    });
+    if (!candidates.length) {
+      if (
+        center ||
+        byId("nearby-time").value ||
+        conditions.some((k) => byId("nearby-" + k).checked)
+      ) {
+        nearby.hidden = false;
+        nearby.append(
+          node("b", "Nenhuma sugestão guiada por aqui"),
+          node("p", "Confira os filtros ou mova o mapa e busque novamente."),
+        );
+      }
+      return;
+    }
+    if (choice >= candidates.length) choice = 0;
+    const item = candidates[choice],
+      r = item.route;
+    nearby.hidden = false;
+    const origin = center
+      ? "centro escolhido"
+      : mission?.precision === "area"
+        ? "centro aproximado da região"
+        : mission?.precision === "reference"
+          ? "ponto de referência"
+          : "pino da missão";
+    nearby.append(
+      node(
+        "small",
+        item.near
+          ? "Perto do " + origin
+          : item.pin
+            ? "Roteiro em andamento · longe do pino atual"
+            : "Roteiro em andamento · etapa sem pino",
+      ),
+    );
+    if (!center && mission) {
+      const urgent = hasOpenDeadline();
+      nearby.append(
+        node(
+          "small",
+          urgent
+            ? "Priorize as pendências da missão antes deste desvio."
+            : "Desvio opcional · faça quando estiver em exploração livre.",
+        ),
+      );
+    }
+    if (r) {
+      nearby.append(
+        node(
+          "b",
+          (item.resume ? "Retomar · " : "Mistério · ") +
+            r.title +
+            " · " +
+            (item.step + 1) +
+            "/" +
+            r.steps.length,
+        ),
+        node(
+          "p",
+          (item.alternate ? "Referência alternativa" : item.place) +
+            " · " +
+            routeConditions[r.id](item.step),
+        ),
+        button("Abrir roteiro", () => hiddenGuide.openRoute(r.id)),
+      );
+    } else {
+      nearby.append(
+        node("b", "Easter egg · " + eggIndex[item.pin][0]),
+        node("p", "Abra a pista para ver a dica sem revelar o nome."),
+        button("Abrir pista", () => {
+          byId("egg-reveal").checked = false;
+          hiddenGuide.showEgg(item.pin);
+        }),
+      );
+    }
+    if (item.pin)
+      nearby.append(
+        button("Ver ponto", () =>
+          locate(
+            item.pin,
+            item.alternate
+              ? "Referência alternativa"
+              : item.place || "Pista opcional",
+          ),
+        ),
+      );
+    if (candidates.length > 1)
+      nearby.append(
+        button(
+          "Outra sugestão · " + (choice + 1) + "/" + candidates.length,
+          () => {
+            pins.clearLayers();
+            choice = (choice + 1) % candidates.length;
+            suggest();
+          },
+        ),
+      );
+    nearby.append(
+      button("Ocultar nesta missão", () => {
+        dismissed = true;
+        pins.clearLayers();
+        suggest();
+      }),
+    );
+  }
+  function scan(position) {
+    center = position;
+    choice = 0;
+    dismissed = false;
+    pins.clearLayers();
+    suggest();
+    (nearby.hidden ? root : nearby).scrollIntoView({ block: "center" });
+  }
+  byId("scan-map").onclick = () => {
+    const pos = map.getCenter();
+    scan([pos.lng, pos.lat]);
+  };
+  byId("scan-mission").onclick = () => scan(null);
   function draw() {
     if (lastCursor !== state.cursor) {
       pins.clearLayers();
       byId("egg-select").replaceChildren();
       lastCursor = state.cursor;
+      byId("nearby-time").value = "";
+      for (const key of conditions) byId("nearby-" + key).checked = false;
+      center = null;
+      choice = 0;
+      dismissed = false;
       selected = "";
       all = false;
       byId("egg-reveal").checked = false;
       byId("egg-search").value = "";
     }
+    suggest();
     const chapter = missions[state.cursor]?.chapter || 5;
     const routes = mysteryRoutes.filter((r) => all || r.chapter <= chapter);
     const list = byId("mystery-select"),
@@ -473,11 +665,12 @@ const hiddenGuide = (() => {
       box.append(
         node("p", "Referência próxima em linha reta · " + nearest.name),
       );
+    if (hint) box.append(node("p", hint));
     const d = node("details", "");
     d.append(
       node("summary", "Revelar pista e nome original"),
       node("p", p[2]),
-      node("p", hint || raw || "O atlas só informa a posição."),
+      node("p", raw || "O atlas só informa a posição."),
     );
     box.append(d);
     box.append(
@@ -509,6 +702,8 @@ const hiddenGuide = (() => {
     };
   byId("mystery-return").onclick = () => {
     pins.clearLayers();
+    center = null;
+    choice = 0;
     render();
     byId("map").scrollIntoView({ block: "center" });
   };
@@ -534,6 +729,7 @@ const hiddenGuide = (() => {
       list.scrollIntoView({ block: "center" });
     },
     openRoute(id) {
+      pins.clearLayers();
       selected = id;
       root.open = true;
       draw();

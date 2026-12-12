@@ -1,15 +1,15 @@
-# No Quest Left · Private game packs
+# No Quest Left · Game packs
 
-These playable snapshots retain their original Brazilian Portuguese content and legacy source files. Use English for documentation, new code and reviews. The portal language selector applies to the demo only.
+These playable snapshots retain their original Brazilian Portuguese content and legacy source files. Use English for documentation, new code and reviews. The [web portal](https://github.com/noquestleft/noquestleft) supports English, Brazilian Portuguese and Spanish. Switching languages there does not translate these standalone legacy apps.
 
 ## Install on a new machine
 
-Use Node.js 22 or later, Git, tar and GitHub CLI with read access to all three repositories. Start in an empty folder. Keep these repositories and the resulting servers private.
+Use Node.js 22 or later, Git and tar. Start in an empty folder. Keep the local servers off the public internet.
 
 ```sh
-gh repo clone noquestleft/noquestleft
-gh repo clone noquestleft/game-packs
-gh repo clone noquestleft/assets
+git clone https://github.com/noquestleft/noquestleft
+git clone https://github.com/noquestleft/game-packs
+git clone https://github.com/noquestleft/assets
 node game-packs/install.mjs .
 cd noquestleft
 npm run local
@@ -23,7 +23,7 @@ The pack includes no player state, account credentials or personalized map corre
 
 - [Dawnwalker atlas](https://dawnwalkergameguide.wiki/map), [region outlines](https://dawnwalker.org/maps/vale-sangora) and [walkthrough](https://www.powerpyx.com/the-blood-of-dawnwalker-walkthrough-all-quests/). The guided campaign contains 163 steps. Individual source references are preserved in the campaign.
 - [Gator Map](https://gatormap.com/), [mission list](https://www.pcgamer.com/games/grand-theft-auto/gta-6-mission-list/) and [completion checklist](https://www.powerpyx.com/gta-6-100-completion-checklist-guide/). The 91 mission cards and 100 editorial side entries include approximate locations and stages. These are not a guarantee of full in-game completion.
-- Leaflet 1.9.4 is distributed under its [BSD license](LEAFLET-LICENSE.txt). Third-party map, game and guide materials retain their respective rights. Redistribution permissions remain unverified. Do not include these snapshots in public builds.
+- Leaflet 1.9.4 is distributed under its [BSD license](LEAFLET-LICENSE.txt). Third-party map, game and guide materials retain their respective rights. Redistribution permissions remain unverified. The engine distribution excludes these snapshots.
 
 ## Leonida secrets
 
@@ -31,7 +31,7 @@ Open **Missões secretas e easter eggs** below the mission summary. Six guided r
 
 The 244 atlas entries are individual points, including overlapping clues and multiple stages of a single event. Sorting uses straight-line distance from the current mission reference, which may be approximate. Reveal original names to search the raw atlas notes. Some notes are in Spanish or English and some points only have a location. Rebuild the local index with `node gta6-map-data/build-egg-index.cjs` after updating the atlas.
 
-The walkthrough sources below contain spoilers. Coordinates come from the private Gator Map snapshot. Controls, triggers and time windows have not been verified on a console.
+The walkthrough sources below contain spoilers. Coordinates come from the Gator Map snapshot. Controls, triggers and time windows have not been verified on a console.
 
 - [Tower sequence](https://www.guiasgta6.com/en/easter-eggs/gta-6-vice-city-portal-tommy-vercetti/)
 - [Kelly County encounter](https://gtavicecityhub.com/missions/ufo-abduction)
@@ -47,3 +47,9 @@ The campaign card recommends the next eligible step of a guided mystery or a sta
 The default origin is the current mission reference. Use the map center scan to explore off-route locations. This captures a point once, so moving the map to inspect a clue does not change the origin. Scan again after moving. Optional time, character and equipment filters reset on mission change or reload and never change progression.
 
 Distances are Euclidean in atlas coordinates. The editorial limits are 800 units for routes and 320 for standalone hints. In-progress routes can also appear as explicitly labeled resumptions away from the objective. The automatic shortlist uses 35 curated standalone hints. The full 244-point atlas remains opt-in. Run `node tests/check.mjs` to check prerequisites, exclusions, map references and progress gates.
+
+## Games and attribution
+
+No Quest Left is an independent fan project. The official game sites are [Grand Theft Auto VI by Rockstar Games](https://www.rockstargames.com/VI) and [The Blood of Dawnwalker by Rebel Wolves and Bandai Namco](https://www.bandainamcoent.com/games/dawnwalker).
+
+Community sources include [Gator Map](https://gatormap.com/), [Dawnwalker Game Guide](https://dawnwalkergameguide.wiki/map) and [Dawnwalker.org](https://dawnwalker.org/maps/vale-sangora). The engine’s MIT license does not cover third-party artwork, map layers, icons or guide materials. Redistribution permissions for those materials remain unverified. Check the terms of each source before reuse. For attribution corrections or removal requests, contact noquestleft@gmail.com.
